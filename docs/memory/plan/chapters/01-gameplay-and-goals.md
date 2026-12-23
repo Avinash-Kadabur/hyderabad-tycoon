@@ -231,7 +231,7 @@ Upgraded homes hold more people, pay more tax, look nicer and unlock businesses 
 
 ### How eras work (feature 10)
 
-**Recommended (owner decision 1): today's city, with five history chapters.** Chapters open in order as your city grows. Each one has a short story told by the advisor on 3 cards made from in-game pictures and text, 3 starred goals, that era's landmarks, and a building style. To keep the art small, the first version has one modern style plus the Old City style, used on landmarks and public buildings only. Home styles may come later. A chapter opens when its tier is reached **and** the previous chapter has at least one star.
+**Decided by the owner on 23 December 2026: today's city, with five history chapters.** Chapters open in order as your city grows. Each one has a short story told by the advisor on 3 cards made from in-game pictures and text, 3 starred goals, that era's landmarks, and a building style. To keep the art small, the first version has one modern style plus the Old City style, used on landmarks and public buildings only. Home styles may come later. A chapter opens when its tier is reached **and** the previous chapter has at least one star.
 
 | Chapter | Opens at | Story years | Example goals (each gives a star) | Unlocks |
 |---|---|---|---|---|
@@ -447,6 +447,7 @@ The save must hold: `formatVersion`, `mode`, `difficulty`, calendar month, rando
    - **A city that travels through time:** you start as a small 1591 town and the whole city moves through eras, as in an island-ruler game with four eras. Malls, the Metro and the airport wait until the last era, hours in.
    - **Separate history maps:** short stand-alone scenarios set in each era, next to a modern career city. They need much more art and many more maps.
    - **Recommended: today's city with history chapters.** The get-rich fun starts at once, and it needs far less art (our rough guess) because there's only one city and the styles go on landmarks and public buildings.
+   - **Decided on 23 December 2026: today's city with history chapters.**
 2. **How hands-on are your businesses?**
    - **Light:** you place a business, upgrade it, pick a price level (budget, standard or premium) and tap the odd seasonal special. It runs itself.
    - **Medium:** you also choose staff and opening hours, which change costs and customers.

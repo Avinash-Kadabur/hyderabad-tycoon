@@ -192,7 +192,7 @@ Counts are base pictures; lit and shadow passes are made automatically.
   - Offices: an office above a shop, a four-storey glass front, a glass IT tower.
   - Factories: a tin-roofed workshop, a saw-tooth shed with a chimney.
   - All 1×1 at first; merging lots is a later rule (chapter 2).
-- **Eras** (feature 10). This follows chapter 1's decision 1. With the recommended choice (today's city with history chapters), history styles go only on landmarks and public buildings at first: the modern style plus an Old City style. Each style is a palette set plus 2 or 3 parts on sockets (parapets and jaali for the Qutb Shahi style, colonnades and green shutters for the Nizam style, tiled roofs for the Cantonment). **Era homes are a later extra:** homes 1 to 3 and one shop in older styles, so an Old City neighbourhood can look old (the 76 pictures in the table above). If the owner picks the city that travels through time instead, era homes are needed from the start. The era list and what unlocks when are chapter 8.
+- **Eras** (feature 10). This follows chapter 1's decision 1, which the owner made on 23 December 2026: today's city with history chapters. So history styles go only on landmarks and public buildings at first: the modern style plus an Old City style. Each style is a palette set plus 2 or 3 parts on sockets (parapets and jaali for the Qutb Shahi style, colonnades and green shutters for the Nizam style, tiled roofs for the Cantonment). **Era homes are a later extra:** homes 1 to 3 and one shop in older styles, so an Old City neighbourhood can look old (the 76 pictures in the table above). The era list and what unlocks when are chapter 8.
 - **Your businesses must read as yours, by shape and colour.** Each owned business flies a small pennant with your company emblem on its `socket_flag`, visible at 31 points and lit at night. Marigold gold is used only on things you own. Each business grows through three looks; the chai stall goes from cart, to kiosk, to small café.
   - Metro lines you own get your livery stripe on the trains and your badge on the stations.
   - Your airport stake shows your badge on the terminal.
@@ -202,7 +202,7 @@ Counts are base pictures; lit and shadow passes are made automatically.
   - MMTS trains run on a rail kit in the ground atlas (straight, curve, junction, level crossing) with a platform station.
   - Trams run on track pieces laid over roads, with stops and optional wire poles.
   - The 8 vehicles: Metro car, MMTS car, tram, bus, auto, car, truck and plane. Buses get a made-up livery; the auto is modelled from reference photos, since it is a vehicle type, not a brand. Movement is chapter 4.
-- **Landmarks** are built from simple shapes. The Charminar: a square block about 20 m a side with one big arch per side, four fluted minarets with small domes, and a clock on each face, on a 2×2 footprint. Who makes these models is decision 2. No AI image or AI 3D generator is ever used.
+- **Landmarks** are built from simple shapes. The Charminar: a square block about 20 m a side with one big arch per side, four fluted minarets with small domes, and a clock on each face, on a 2×2 footprint. Claude makes these models with Blender scripts, and you review every picture (decision 2, made on 23 December 2026). No AI image or AI 3D generator is ever used.
 - **Construction** for the short build timers: a plot with string lines and bricks; bamboo scaffolding with green shade net; then the building revealed from the bottom up. One set covers every building of a size.
 
 ## 5. Life and effects
@@ -390,6 +390,8 @@ Such a script places boxes, arches and domes in code, the same way step 1's art 
 - (C) Claude makes a rough first version and you refine it by hand.
 
 *Recommended: A.* No image generator or AI 3D generator is involved; every shape is plain code you can read, like step 1. A Charminar takes a few evenings (6 to 12 hours) this way, instead of weeks of learning Blender first. You can switch to C for any model you want to shape yourself.
+
+*Decided on 23 December 2026: A.* Claude scripts the models and you review every picture.
 
 ## 12. Risks and how we avoid them
 

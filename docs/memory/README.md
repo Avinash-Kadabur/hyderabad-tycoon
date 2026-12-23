@@ -17,24 +17,23 @@ Last updated: 23 December 2026.
 - **The owner's decisions so far** are in [decisions.md](decisions.md). The biggest one: the player is both the
   mayor and a business owner who gets rich.
 - **The plan has started:** chapters 1 (Gameplay and goals) and 3 (The look) are written, reviewed by two critics
-  and fact-checked. They're waiting for the owner's review, along with four decisions. See
-  [plan/README.md](plan/README.md).
+  and fact-checked. The owner made their two main decisions on 23 December 2026 (in
+  [decisions.md](decisions.md)). See [plan/README.md](plan/README.md).
 
 ## Next steps
 
-1. **The owner reviews chapters 1 and 3** and answers the decisions listed in [plan/README.md](plan/README.md).
-2. **Finish the plan** (details in [plan/README.md](plan/README.md)):
+1. **Finish the plan** (details in [plan/README.md](plan/README.md)):
    1. Write the other chapters the same way: 2 (Simulation and money), 4 (Characters), 5 (Controls and
       onboarding), 6 (Sound), 7 (Engine and tech) and 8 (The Hyderabad layer), then 9 (How to build it step by
       step), which needs all the others.
-   2. Fact-check the 24 game notes.
+   2. Fact-check the 24 game notes (optional: each chapter already checks the facts it relies on).
    3. Join the chapters into one plan, `plan/PLAN.md`: what the game will look and feel like, every system, the
       tech, what we keep from step 1, and a roadmap where every step is playable and nicer than the last.
    4. Critique it from two sides, then fix it: does it match what the owner asked for, and can it be built and
       run smoothly on a cheap phone with free art?
    5. Check every fact the plan depends on (free-art licences, Phaser, browser saving rules, app-store rules and
       fees) against official sources.
-3. **Start building,** one playable step at a time. The first step is chapter 3's art test ("step 0: the spike").
+2. **Start building,** one playable step at a time. The first step is chapter 3's art test ("step 0: the spike").
 
 ## Working with the owner
 

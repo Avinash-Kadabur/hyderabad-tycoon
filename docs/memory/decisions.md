@@ -69,6 +69,18 @@ Hyderabad's landmarks.
 - Real public landmarks are fine; real companies and brands get made-up names.
 - Borrow mechanics and lessons from other games, never their names, characters, art, music or maps.
 
+## Plan decisions
+
+Made on 23 December 2026, after plan chapters 1 and 3:
+
+- **History works as a modern city with five history chapters.** You play in today's city from minute one.
+  History arrives as story chapters that add landmarks (such as Charminar and Golconda) and old building styles,
+  on landmarks and public buildings first. Not chosen: starting in 1591 and moving through time, or separate
+  history maps. See [plan chapter 1](plan/chapters/01-gameplay-and-goals.md).
+- **Claude may build the 3D models and landmarks by writing Blender scripts.** The scripts place simple shapes
+  (boxes, arches, domes) in code, the same way step 1's art was drawn in code, and the owner reviews every
+  picture. No AI image generator or AI 3D generator is used. See [plan chapter 3](plan/chapters/03-the-look.md).
+
 ## Proposed by the research (to confirm in the plan)
 
 Plan chapters 1 and 3 turn these proposals into a concrete design: see [plan/README.md](plan/README.md).
