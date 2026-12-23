@@ -2,6 +2,10 @@
 
 A cute, cozy city-builder set in Hyderabad. The design and roadmap are in [docs/GAME_DESIGN.md](docs/GAME_DESIGN.md).
 
+## Project memory
+
+Start every session by reading [docs/memory/README.md](docs/memory/README.md). It says where the project stands, what comes next, and where to find the owner's decisions and the research notes. Keep it up to date as things change.
+
 ## Commands
 
 - `npm install`, then `npm run dev`: play locally at the printed address. Add `?demo` to start with a small neighbourhood built.
