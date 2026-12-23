@@ -7,6 +7,8 @@ its characters, its gameplay and money, its controls and sound, what it does bes
 for our game, with sources.
 
 **Status:** not fact-checked yet. The plan step will check the game summaries and every fact the plan relies on.
+Facts checked so far are in the "Checked facts" table at the end of each plan chapter in
+[../plan/chapters/](../plan/chapters/).
 
 ## The biggest lessons
 
@@ -20,8 +22,9 @@ for our game, with sources.
 4. **Charm comes from a strict palette, variety and small animations, not expensive detail** (Two Point,
    Parkitect, Townscaper, Islanders, Dorfromantik, Mini Motorways, Manor Lords).
 5. **Stay on Phaser and invest in real artwork.** The first Pocket City was made with Phaser and hand-drawn
-   isometric tiles. Free CC0 3D models (KayKit, Kenney, Quaternius) can be rendered to isometric pictures in
-   Blender and recoloured to one palette.
+   isometric tiles (not confirmed yet). Free CC0 3D models (KayKit, Kenney) can be rendered to isometric
+   pictures in Blender and recoloured to one palette. (Quaternius has since moved to its own licence, which
+   forbids sharing its model files.)
 6. **Give the game a signature system:** for Hyderabad, water and the monsoon (Timberborn does this with droughts).
 7. **Homes upgrade when their needs are met, which unlocks new buildings** (Anno).
 8. **Phone players hate ads, pay-to-progress and timers you pay to skip, and they want goals**

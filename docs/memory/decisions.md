@@ -71,9 +71,12 @@ Hyderabad's landmarks.
 
 ## Proposed by the research (to confirm in the plan)
 
+Plan chapters 1 and 3 turn these proposals into a concrete design: see [plan/README.md](plan/README.md).
+
 - **Engine and look:** stay on Phaser 4 and replace the drawn-in-code shapes with real artwork. Free CC0 3D
-  models (KayKit, Kenney, Quaternius) get rendered to isometric pictures in Blender and recoloured to one
-  palette. Landmarks get built from simple blocks in Blender. Real-time 3D with Three.js is the fallback. See
+  models (KayKit, Kenney) get rendered to isometric pictures in Blender and recoloured to one palette.
+  Quaternius was dropped: its models now use its own licence, which forbids sharing the model files.
+  Landmarks get built from simple blocks in Blender. Real-time 3D with Three.js is the fallback. See
   [research/topics/engine-and-open-source.md](research/topics/engine-and-open-source.md) and
   [research/topics/art-characters-and-crowds.md](research/topics/art-characters-and-crowds.md).
 - **Simulation:** the city runs as number maps (SimCity-style), with only a few animated people and vehicles on
