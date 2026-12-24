@@ -100,6 +100,24 @@ Made on 24 December 2026, after plan chapter 9:
   [plan chapter 9](plan/chapters/09-how-to-build-it.md).
 - **Web only until the full game is released,** then phone apps (Android and iPhone).
 
+Made on 25 December 2026, after reading `PLAN.md`:
+
+- **Every recommended default is accepted.** In short: light business control; a detailed miniature look picked
+  from real test pictures in step 0; Mahanagar at 50,000 people; a balanced budget (taxes about 1.3 times
+  upkeep); one cheap 3 GB Android test phone plus a borrowed older iPhone; all rights reserved for now; five real
+  places of worship that you choose to build, all equal and protected; two Hyderabadi reviewers the owner knows;
+  the advisor is called Maina; everyday clothes for the first 8 looks, with the reviewers' comparison in step 12;
+  every build waits for a ✓ tap; a simple sideways layout from the start; changes nobody can see, hear or touch
+  go live once their checks pass. The full list is in [plan/README.md](plan/README.md).
+- **Hospitals and fire stations come after 1.0,** in chapter 9's step 22.
+- **The rooftop kite shows only in January,** so no festival owns anything all year.
+- **Six of the plan reviewers' seven proposals are accepted:** a 1.0 test stage with friends, an early art-risk
+  test, cuts kept ready in case 1.0 runs long, easier art work (models as scripts, Claude checks its own renders,
+  a gallery page for approving pictures on the phone, test cities), smoother motion on cheap phones, and the
+  smaller ideas (an "Always day" setting, all music styles loaded once on High, reviewers' work in about six
+  rounds). Each is sized and added to chapter 9 before the step that needs it. **Not chosen:** bringing people
+  and autos forward to step 4. See [plan/PLAN.md](plan/PLAN.md).
+
 ## Proposed by the research (to confirm in the plan)
 
 The plan's chapters (1 to 9) turn these proposals into a concrete design: see

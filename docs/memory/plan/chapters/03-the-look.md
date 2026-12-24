@@ -128,7 +128,7 @@ You run one command. Claude writes and maintains the scripts. Blender runs in th
 
 - **Packs:** masters at 2× are kept. Shipped packs: **0.75× (96-px tiles) for High**, **0.5× (64-px tiles) for Low**. At the default zoom a tile shows about 62 device pixels on a 2× screen, so 1× art (128 px) would be shrunk 2× and waste memory. At High's maximum zoom of 1.5, 0.75× art is stretched 2×, which soft rendered art tolerates. The slice compares 0.5×, 0.75× and 1× on your phone and may change this. No mipmaps (pre-shrunk copies): Phaser leaves them off because they bleed between atlas pictures, and they add 33% memory.
 - **Facings:** buildings face the screen's lower left or lower right, whichever is nearest the road. Backs get a gate, back door or balcony so they look lived-in. Landmarks: one facing. Vehicles: 4 rendered directions, so light stays on the correct side.
-- **Variants:** 3 palette sets per modern building, 2 per era building. Ground uses 3 variants by `variant()`.
+- **Variants:** 3 palette sets per modern building (2 in version 1.0; the third comes after 1.0), 2 per era building. Ground uses 3 variants by `variant()`.
 - **Atlas groups** (max 2048×2048, padding 2, extrude 1, trim on, **set `allowRotation: false`**, Phaser JSON-hash export):
   - `ground`: terrain, roads, water, rail and tram decals, construction, effects.
   - `town`: zoned buildings of every era, with lit passes.
@@ -154,13 +154,13 @@ Times are sessions with Claude; one session is about 3 hours.
 | Kit, recolour only | grass, kit trees, car, truck, lamp posts | 15 to 30 min | about 40 | 10 to 20 |
 | Kit plus our parts | roads, highway, flyover, water, rail, services, parks, Metro deck, depots, airport pieces | 1 to 2 h | about 65 | 65 to 130 |
 | Our own Hyderabad models | homes, era homes, shops, auto, stations, college, stadium, scaffold | 1 to 3 h | about 60 | 60 to 180 |
-| Landmarks | Charminar, Golconda Fort | 6 to 12 h | 12 (3 or 4 at first) | 72 to 144 |
+| Landmarks | Charminar, Golconda Fort | 6 to 12 h | 12 (3 in version 1.0) | 72 to 144 |
 | Small heritage pieces (chapter 8) | Clock Tower, Parade Ground, tamarind tree, reservoir dams, immersion pond, boat jetty | 1 to 3 h | about 6 | 6 to 18 |
 | Pipeline, tests, effects, festival decorations | | | | 20 to 30 |
 
 - **Spike:** about 10 pictures, 1 to 2 sessions.
 - **Look slice:** about 60 base pictures plus about 30 automatic lit and shadow passes, from about 20 models: roughly 30 to 45 hours including the pipeline.
-- **First full version** (all step-1 content, all zone levels, the chai stall's three looks, services, a bus and an auto): about 200 pictures, another 60 to 90 hours.
+- **First full version** (all step-1 content, all zone levels in two palettes, the chai stall's three looks, services, a bus and an auto): about 175 pictures, another 60 to 90 hours.
 - **Whole game:** about 580 base pictures plus about 400 automatic passes from about 180 models: **roughly 230 to 520 hours**, spread across the roadmap (chapter 9). At hobby pace that is many months, so chapter 9 orders it by what you see most.
 - Re-rendering everything after a palette change: under 30 minutes, unattended.
 
@@ -172,9 +172,9 @@ Counts are base pictures; lit and shadow passes are made automatically.
 |---|---|---|
 | Terrain and water | 3 grass, dry earth, dry grass, cracked lake bed; 16-piece water and bank set; lake-promenade steps; 4 boulder piles; 8 trees; decals (pothole, peeling paint, puddles, flower bed) | 40 |
 | Roads | Lane and main road (16 each), 4 junction squares where they meet, zebra crossings, 4 bridge pieces; highway, also used for the ring road (16); flyover over a junction (6) | 64 |
-| Zoned buildings | Homes 1 to 4, shops 1 to 3, offices 1 to 3, factories 1 to 2: 12 models, 2 facings, 3 palettes | 72 |
+| Zoned buildings | Homes 1 to 4, shops 1 to 3, offices 1 to 3, factories 1 to 2: 12 models, 2 facings, 3 palettes (2 in version 1.0; the third comes after 1.0) | 72 (48 in version 1.0) |
 | Era homes (later, optional) | Homes 1 to 3 and one shop for four older eras: 16 models, 2 facings, 2 palettes, plus 12 era parts | 76 |
-| Your businesses | Chai stall, tiffin centre, Irani café, biryani restaurant, cinema hall, hotel and mall, 3 looks each; pennant, company tower in 3 stages, livery stripes. The film studio, tech park and ₹100 crore projects come later, made like landmarks | about 50 |
+| Your businesses | Chai stall, tiffin centre, Irani café, biryani restaurant, cinema hall, hotel and mall, 3 looks each; pennant, company tower in 3 stages, livery stripes. In version 1.0 only the chai stall has 3 models; the other six have one model each, with add-on props for their upgrades, and their second and third models come after 1.0. The film studio, tech park and ₹100 crore projects come later, made like landmarks | about 50 |
 | Services | School, clinic, hospital, college, police, fire, gas power station, substation, lakeside water tank, borewell tank, sewage plant, drain outfall, stadium (4×4, made like a landmark) | 26 |
 | Transport | Metro deck (8), 2 stations, underground entrance, bus stop, depot, rail kit (8) and MMTS station, tram tracks (6), tram stop, tram depot, wire pole, express-bus stop and depot, auto stand, airport (12), 10 vehicles × 4 directions, with the scooter in 2 colour sets | 101 |
 | Parks | Lawn, park with fountain, playground, big garden; lake promenade pieces for shore tiles, with lamps, benches and trees but no statues of people (a park from Mohalla tier, chapter 8); wetland park on a lake edge | about 14 |
@@ -196,7 +196,7 @@ Counts are base pictures; lit and shadow passes are made automatically.
   - Factories: a tin-roofed workshop, a saw-tooth shed with a chimney.
   - All 1×1 at first; merging lots is a later rule (chapter 2).
 - **Eras** (feature 10). This follows chapter 1's decision 1, which the owner made on 23 December 2026: today's city with history chapters. So history styles go only on landmarks and public buildings at first: the modern style plus an Old City style. Each style is a palette set plus 2 or 3 parts on sockets (parapets and jaali for the Qutb Shahi style, colonnades and green shutters for the Nizam style, tiled roofs for the Cantonment). **Era homes are a later extra:** homes 1 to 3 and one shop in older styles, so an Old City neighbourhood can look old (the 76 pictures in the table above). The era list and what unlocks when are chapter 8.
-- **Your businesses must read as yours, by shape and colour.** Each owned business flies a small pennant with your company emblem on its `socket_flag`, visible at 31 points and lit at night. Marigold gold is used only on things you own. Each business grows through three looks; the chai stall goes from cart, to kiosk, to small café.
+- **Your businesses must read as yours, by shape and colour.** Each owned business flies a small pennant with your company emblem on its `socket_flag`, visible at 31 points and lit at night. Marigold gold is used only on things you own. Each business grows through three looks; the chai stall goes from cart, to kiosk, to small café. In version 1.0 only the chai stall gets three models; every other business keeps one model and shows its upgrades with add-on props, and its second and third models come after 1.0.
   - Metro lines you own get your livery stripe on the trains and your badge on the stations.
   - Your airport stake shows your badge on the terminal.
   - Your company tower in the IT district grows in three stages at big net-worth milestones, a trophy you can see from anywhere. Chapter 2 sets the milestones.
@@ -406,7 +406,7 @@ Such a script places boxes, arches and domes in code, the same way step 1's art 
 | A non-CC0 model slips in | CC0 only; `ASSETS.md` row and licence file per pack; a CI check; Quaternius left out |
 | Blender scripts' licence | GPL headers on `art/scripts/`; pictures stay ours |
 | Safari reloads from memory pressure | Page budget, no mipmaps, Low on first start for 2 GB phones, the 10-minute iPhone test |
-| Too much art for a hobby pace | Spike first, palette variants, era parts on sockets, one model per level, generic construction, 3 or 4 landmarks at first |
+| Too much art for a hobby pace | Spike first, palette variants, era parts on sockets, one model per level, generic construction, and a lean version 1.0: two palettes, one model for each business except the chai stall, and 3 landmarks |
 | The pipeline is too hard for a beginner | Claude writes the scripts; you run one command; acceptance tests catch mistakes |
 | Blurry or shimmering art | Pack chosen by side-by-side test, zoom caps, hiding props below 0.45, 2× masters kept |
 | Sorting glitches | Centre-based depth key; separate shadow layer; per-car trains; test scenes with a 2×2 building among towers and a Metro deck over a busy road |
@@ -459,6 +459,7 @@ Such a script places boxes, arches and domes in code, the same way step 1's art 
 - Quaternius was removed (its licence changed), GPL headers were added for Blender scripts, and committed WebP atlases were planned.
 - Added whole-game hours (about 200 to 400), corner-based shores, a see-through rule, photo mode and seasons.
 - Updated on 24 December 2026 to match chapters 2, 7 and 8: atlases get hashed file names and phones with 2 GB of memory or less start on Low (chapter 7), chapter 8's landmark-height proposal is noted under style rule 2 for the art test, and the picture list gains the highway, ring road, flyover, the missing services, express buses, depots, the auto stand, the wetland park, lake promenade pieces, chapter 8's small heritage pieces and its festival decorations (about 580 pictures and roughly 230 to 520 hours in all).
+- Brought in line with the owner's lean version 1.0 (decided 24 December 2026): on 25 December 2026, version 1.0 got two palettes (48 zoned-building pictures instead of 72, and about 175 pictures instead of 200 for the first full version), three models for the chai stall, one model with add-on props for each other business, and 3 landmarks. The third palette and the other businesses' second and third models are kept, marked as coming after 1.0.
 
 ## Sources
 

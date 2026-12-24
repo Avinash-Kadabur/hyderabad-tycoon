@@ -62,9 +62,10 @@ Decided by the owner:
 | 9 | How full should version 1.0 be? | **Decided on 24 December 2026:** lean; the owner and friends test 1.0, and their reviews shape what comes after |
 | 9 | Should the game become phone apps, and when? | **Decided on 24 December 2026:** web only until the full game is released, then apps |
 
-Waiting for the owner. Until then, the plan uses the recommended default:
+Decided by the owner on 25 December 2026, by accepting every recommended default (the chapters still show them
+as recommendations):
 
-| Chapter | Question | Recommended default |
+| Chapter | Question | Answer (the recommended default) |
 |---|---|---|
 | 1 | How hands-on are your businesses? | Light: place, upgrade and pick a price level; more depth can come later |
 | 3 | How realistic should the city look? | A detailed miniature; the owner picks from real test pictures in chapter 3's art test |
@@ -79,7 +80,12 @@ Waiting for the owner. Until then, the plan uses the recommended default:
 | 5 | Should every build wait for a ✓ tap? | Yes, always; a switch in Settings can later let small strokes build as soon as you lift your finger |
 | 5 | What happens when a phone is turned sideways? | A simple sideways layout from the first loop (one top row, the tools in a column on the right), the same one computers and tablets use |
 | 9 | Hospitals and fire stations come after 1.0, in step 22, though they are part of must-have feature 3. Is that OK? | Yes, as chapter 9 plans; fires start only 6 game months after the fire station unlocks |
+| 4 | Chapter 4's rooftop kite stays all year, a Sankranti sign that never goes away. What now? | Show it only in January, so no festival owns anything all year (chapter 8's rule) |
 | 9 | May changes nobody can see, hear or touch (tests, tools, notes) go live once their checks pass, without the owner playing them first? | Yes, with a short note for the owner; chapter 7's "you play every change" then means every change you can see, hear or touch |
+
+The plan's two reviewers made seven proposals (listed in [PLAN.md](PLAN.md)). On 25 December 2026 the owner
+accepted six and turned down one: people and autos stay where chapter 9 puts them, not in step 4. The six are
+sized and added to chapter 9 before the step that needs them.
 
 Settled on 24 December 2026 by the plan's rule that the chapter owning a topic wins. The owner can reverse
 either:
@@ -111,13 +117,15 @@ The decided ones are also recorded in [../decisions.md](../decisions.md).
 
 ## Still to do
 
-1. Bring chapters 3 and 4 in line with the lean version 1.0 (two palettes, one model plus add-on props for every
-   business but the chai stall, festival crowds just after 1.0). Until then, the lean decision and chapter 9
-   win.
+1. Size the six review proposals the owner accepted on 25 December 2026 and add them to chapter 9's steps
+   ([PLAN.md](PLAN.md) lists them). The early art-risk test and the art-work helpers belong in step 0.
 2. Check the rest of the facts the chapters mark "not confirmed yet". `PLAN.md`'s check covered the 48 that the
    plan relies on most.
 3. Fact-check the 24 game notes in [../research/games/](../research/games/). This is optional, because each
    chapter already checks the facts it relies on.
+
+Done on 25 December 2026: chapters 3 and 4 now follow the lean version 1.0 (two palettes, one model plus add-on
+props for every business but the chai stall, 3 landmarks, city buses in step 17 and festival crowds in step 19).
 
 ## Notes for the next chapters
 
@@ -154,10 +162,8 @@ The decided ones are also recorded in [../decisions.md](../decisions.md).
 
 These are left for the step that needs them, or for the owner:
 
-- Chapter 4 keeps "the odd kite stuck on a rooftop all year", a Sankranti sign that never goes away. Recommended:
-  show it only in January, so no festival owns anything all year (chapter 8's rule).
 - About 11 of chapter 3's pictures have no step yet: 6 of the 8 trees, 3 of the 4 boulder piles (including the
   balancing rock), the dry-grass tile and the big garden. Chapter 3's seasons (summer gulmohars and dry grass,
   winter haze) have no step either.
-- The whole game's art is roughly 230 to 520 hours in chapter 3 but 270 to 490 in chapter 9, and chapter 3 plans
-  3 or 4 landmarks at first, while chapters 8 and 9 ship 3 in 1.0.
+- The whole game's art is roughly 230 to 520 hours in chapter 3 but 270 to 490 in chapter 9, and chapter 3 counts
+  about 175 pictures in its first full version where chapter 9 counts about 320 for 1.0.

@@ -676,6 +676,8 @@ The Blender scripts, the `.blend` scene, the catalog and `docs/perf.md` all live
 - *Recommended: A.* Each app doubles the testing in the middle of a long project, for a game that already works on every phone through its link. B stays ready for when people ask.
 - **Decided on 24 December 2026: web only until the full game is released (step 27),** then the phone apps, with the costs and steps above.
 
+**Decided on 25 December 2026, after `PLAN.md`:** you accepted every waiting default in the plan's README, including hospitals and fire stations in step 22 (above) and the rooftop kite only in January, and six of the seven proposals in `PLAN.md`'s reviews. Not chosen: bringing people and autos forward to step 4. The six accepted proposals are sized and added to these steps before the step that needs them; the session totals above don't include them yet.
+
 ## 18. Risks and how we avoid them
 
 | Risk | How we avoid it |

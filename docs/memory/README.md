@@ -19,24 +19,23 @@ Last updated: 24 December 2026.
 - **The plan is written:** 9 chapters, each written, reviewed, fact-checked and checked against the others, and
   joined into one plan, [plan/PLAN.md](plan/PLAN.md) (about 13,000 words). Chapter 9 (How to build it step by
   step) is the build order. The owner made their two main decisions on 23 December 2026 and the two music
-  decisions and chapter 9's two on 24 December 2026 (all in [decisions.md](decisions.md)). Fourteen smaller ones
-  wait for the owner, each with a recommended default, and the plan's reviewers made some proposals that change
-  nothing until the owner says yes. See [plan/README.md](plan/README.md).
+  decisions and chapter 9's two on 24 December 2026, and on 25 December 2026 accepted every smaller default and
+  six of the plan reviewers' seven proposals (all in [decisions.md](decisions.md)). See
+  [plan/README.md](plan/README.md).
 - **Nothing new is built yet.** The game on the site is still step 1. Building starts with chapter 9's step 0.
 
 ## Next steps
 
-1. **The owner reads [plan/PLAN.md](plan/PLAN.md)** and answers what it asks: the waiting defaults (step 0's
-   first: how realistic the city looks, how tall landmarks are drawn, and whether to buy test phones), the
-   "Please confirm" on hospitals and fire stations, and yes or no to each of the reviewers' proposals.
-2. **Plan leftovers** (details in [plan/README.md](plan/README.md)). None of them blocks step 0:
-   1. Bring chapters 3 and 4 in line with the lean version 1.0 the owner chose. Until then, the lean decision and
-      chapter 9 win.
-   2. Check the rest of the facts the chapters mark "not confirmed yet" (`PLAN.md`'s check covered the 48 the
+1. **Add the six accepted review proposals to chapter 9** (they are listed in [plan/PLAN.md](plan/PLAN.md), in
+   "The reviews' proposals"): size each in sessions and put it in the step that needs it. The early art-risk
+   test and the art-work helpers belong in step 0, so do those first, at the start of step 0.
+2. **Plan leftovers** (details in [plan/README.md](plan/README.md)). Neither blocks step 0:
+   1. Check the rest of the facts the chapters mark "not confirmed yet" (`PLAN.md`'s check covered the 48 the
       plan relies on most).
-   3. Optional: fact-check the 24 game notes.
+   2. Optional: fact-check the 24 game notes.
 3. **Start building,** one playable step at a time, in chapter 9's order. The first is step 0, the spike: an art
-   and phone test that decides the look.
+   and phone test that decides the look. The owner's part: buy the cheap Android test phone, borrow an older
+   iPhone, and pick the look and the landmark height from the test pictures.
 
 ## Starting on a new computer
 

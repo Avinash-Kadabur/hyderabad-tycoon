@@ -138,7 +138,7 @@ Chapter 8's rules apply. English comes first. A bubble has at most one local wor
 | Line | Local word means | Shown when | English twin |
 |---|---|---|---|
 | "Nakko, so much traffic!" | nakko: no | Jams on its road: jammed | |
-| "Kaiku no bus?" | kaiku: why | Transport need missing, once city buses exist (later) | |
+| "Kaiku no bus?" | kaiku: why | Transport need missing, once city buses exist (Town tier, chapter 9's step 17) | |
 | "Nakko! No water in my tap." | nakko: no | No water | |
 | "Ayyo, the tap is dry!" | ayyo: oh no (Telugu) | No water | "Oh no, the tap is dry!" |
 | "Emaindi? No power!" | emaindi: what happened? (Telugu) | Power short | "What happened? No power!" |
@@ -180,7 +180,7 @@ Two more: "Taxes up again? Hmm." (home tax over 14%, from Village tier when the 
 | "Water in the tap again!" | | This home's no-water problem fixed this month | |
 | "Lights back on. The fan's spinning!" | | Power fixed this month | |
 | "A job near home, finally!" | | Can't-reach-jobs fixed | |
-| "New bus stop. No more walking!" | | A bus or tram stop opened within 4 tiles (later) | |
+| "New bus stop. No more walking!" | | A bus or tram stop opened within 4 tiles (bus stops from Town tier, chapter 9's step 17) | |
 | "Metro to the office. No traffic!" | | Metro station within 4 tiles (later) | |
 | "Low taxes! More for the family." | | Home tax below 10% | |
 | "Six! Into the next lane!" | | A kid playing cricket on an empty lot beside homes with Leisure met | |
@@ -199,10 +199,10 @@ Two more: "Taxes up again? Hmm." (home tax over 14%, from Village tier when the 
 - "A chai stall on this corner? Please?" (no Food within 4 tiles)
 - "A clinic for our lane, please!" (can't reach a clinic)
 - "Drains for our street, please!" (waterlogged twice this monsoon)
-- "A bus stop here, please!" (Transport missing, buses unlocked; later)
+- "A bus stop here, please!" (Transport missing, buses unlocked: Town tier, chapter 9's step 17)
 - "Anna, an auto stand by the station, please!" (anna: big brother, a friendly way to address anyone; a station without a stand, from Town; twin "An auto stand by the station, please!")
 
-That makes 60 lines, about 45 of them in the first loop, with 17 lines carrying local words: 8 Telugu (counting the "Anna" request) and 9 Dakhni or Urdu. Chapter 8 now lists ayyo, abba, mast and paani, with Shabaash (section 4), among the words to ask its reviewers about next. Chapter 8 already uses "Paani in my kitchen!" itself.
+That makes 60 lines, 58 of them in version 1.0: only "Our shop is being repaired" and the Metro line come after it (chapter 9's steps 22 and 24). Of the 60, 17 carry local words: 8 Telugu (counting the "Anna" request) and 9 Dakhni or Urdu. Chapter 8 now lists ayyo, abba, mast and paani, with Shabaash (section 4), among the words to ask its reviewers about next. Chapter 8 already uses "Paani in my kitchen!" itself.
 
 ### For the builder
 
@@ -367,7 +367,7 @@ If its venue isn't built, a festival gathers on the busiest street and in the ne
 
 **Cheap to draw.** A crowd is one group. A centre point moves along a route or round a circle, and each member keeps a fixed distance from it, so no person needs to think for themselves. Members come from the walker pool. People standing still change frame 4 times a second. Between zoom 0.40 and 0.6, groups of 5 or more become **crowd clusters**: one picture of 5 or 6 people.
 
-**Festival crowds ship for all five festivals in one step,** to keep chapter 8's equality rule. Until then, festivals use their decorations plus ordinary walkers saying festival bubbles.
+**Festival crowds ship for all five festivals in one step,** to keep chapter 8's equality rule. With the owner's lean version 1.0, that is chapter 9's step 19, just after 1.0. Until then, including in 1.0, festivals use their decorations plus ordinary walkers saying festival bubbles.
 
 ### For the builder
 
@@ -377,7 +377,7 @@ If its venue isn't built, a festival gathers on the busiest street and in the ne
 ## 8. Small life
 
 **Include:**
-- Sankranti kites in the sky (year 1's welcome kites from 0:00), and the odd kite stuck on a rooftop all year (a static decoration on `socket_roof`, picked by the look hash).
+- Sankranti kites in the sky (year 1's welcome kites from 0:00), and, in January only, the odd kite stuck on a rooftop (a static decoration on `socket_roof`, picked by the look hash). It goes at the end of January, so no festival owns anything all year (chapter 8's rule; the owner's decision of 25 December 2026).
 - Egrets on clean lake edges and green parakeets overhead (later).
 - A few pigeons on the square in front of the Charminar, never on the monument.
 - Kids playing street cricket on empty lots.
@@ -490,11 +490,11 @@ Step 1 has no people or vehicles, so most of this chapter is new.
 - `CityScene.update()` gains the mover, crowd and bubble updates.
 - The fixed `DEPTH` values give way to chapter 3's depth key.
 
-**First loop or later** (for chapter 9):
+**First loop or later** (the first loop is version 1.0, the end of chapter 9's step 18):
 
 | First loop | Later |
 |---|---|
-| Walkers in 8 looks, scooters (if chapter 3 agrees), autos, cars, trucks and summer tankers, home bubbles and requests, Maina (card, HTML picture and map sprite), the first family, chai and business queues, the Sankranti welcome kites, and festival crowds for all five festivals in one step | City buses (first loop if chapter 9 says so), trams, MMTS, Metro, planes, more looks, crowd clusters, sky birds, muggulu, citizen portraits beyond the first 8 |
+| Walkers in 8 looks, scooters (if chapter 3 agrees), autos, cars, trucks and summer tankers, home bubbles and requests, Maina (card, HTML picture and map sprite), the first family, chai and business queues, the Sankranti welcome kites, and simple city buses at Town tier (chapter 9's step 17) | Festival crowds for all five festivals in one step (chapter 9's step 19, just after 1.0), trams, MMTS, Metro, planes, more looks, crowd clusters, sky birds, muggulu, citizen portraits beyond the first 8 |
 
 **Test the risky parts first,** before any people art: `?stress` with 150 code-drawn capsule movers and depth sorting on both test phones, at zoom 0.40, the new worst case now that movers show below chapter 3's 0.45. Then a **mini-spike**: one body, one outfit and a 2-direction walk, rendered at 0.22, 0.26 and 0.30 units next to the level-1 cottage at the default zoom on the cheap Android. This settles readability, height and mirroring.
 
@@ -575,7 +575,8 @@ Step 1 has no people or vehicles, so most of this chapter is new.
 - **Vehicles:** a proposed scooter, buses only on real lines, a gentler auto minimum, queue pictures for jams, every owned vehicle counted, summer tankers, and transit that no longer tries to be both pure and jammed.
 - **Buildability:** world-space smoothing, one zoom gate at 0.40 with a fade, baked skin tones and a look matrix, a 1× `movers` page, fixed-size bubbles, storage for the advisor's history, behaviour when paused and in photo mode, return-trip movement rules, and the capsule stress test and mini-spike first.
 - **Not changed:** the owner's advocate thought walkers peak at about 9 points. In fact step 1's default zoom is about 0.45 to 0.54, so High's zoom of 1.5 gives about 18 points, as the draft said. Only Low's figure (12) was added. The advocate's tap-circle and card-portrait fixes were still adopted.
-- **First loop:** every character system is now tagged first loop or later, and all five festival crowds ship together.
+- **First loop:** every character system is now tagged first loop or later, and all five festival crowds ship together (after 1.0, in chapter 9's step 19).
+- Brought in line with the owner's lean version 1.0 (decided 24 December 2026): festival crowds, still all five together, now come just after 1.0 in chapter 9's step 19, and city buses and their three bus bubbles move into 1.0 at Town tier (step 17). Recounted on 25 December 2026, 58 of the 60 bubble lines are in 1.0.
 
 ## Sources
 

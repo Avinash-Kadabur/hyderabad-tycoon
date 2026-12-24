@@ -596,10 +596,11 @@ The details of every step are in [chapter 9](chapters/09-how-to-build-it.md).
 - **24 December 2026: 3 to 5 types of music.** Chapter 6 has five that take turns, and players can pick one in Settings. Any type that fails your listening test is dropped, keeping at least three.
 - **24 December 2026: a lean version 1.0.** You and your friends test 1.0, and their reviews shape what changes or comes back after it ([chapter 9](chapters/09-how-to-build-it.md)).
 - **24 December 2026: web only until the full game is released** (step 27), then the Android and iPhone apps.
+- **25 December 2026: every default below,** including hospitals and fire stations in step 22 and the rooftop kite only in January, and six of the reviews' seven proposals (the last part of this section).
 
-### Waiting for you, with the defaults
+### Decided on 25 December 2026: every recommended default
 
-Until you decide, the plan uses the recommended default. They are sorted by when the answer is needed.
+You accepted the recommended answer to each of these. They are sorted by when the answer is needed.
 
 - **Now, by step 3's release: who checks the Hyderabad content?** (chapter 8) Two Hyderabadi reviewers you know: ideally a Telugu speaker and a Dakhni or Urdu speaker, from more than one faith, with at least one woman.
 - **Step 0: how realistic should the city look?** (chapter 3) A detailed miniature, picked from real test pictures. You also pick the light (lower left or left), the palette, and how tall landmarks are drawn (default: chapter 8's 60 to 70% of true height).
@@ -614,6 +615,7 @@ Until you decide, the plan uses the recommended default. They are sorted by when
 - **Step 16: how tight should the city budget feel from Town tier on?** (chapter 2) Balanced: taxes about 1.3 times upkeep. Comfortable would be about 1.6 times, tight about 1.1.
 - **Step 19: what licence should the game's own code and art have?** (chapter 7) All rights reserved for now (no licence file); the free kits keep their own licences.
 - **Step 27: Mahanagar needs 60,000 people, but the map holds only about 57,700. What now?** (chapter 2) Lower Mahanagar to 50,000 people.
+- **The rooftop kite** (chapter 4) shows only in January, so no festival owns anything all year (chapter 8's rule).
 
 ### Settled by the rule that the chapter owning a topic wins
 
@@ -623,7 +625,7 @@ These were settled on 24 December 2026, and you can reverse either. **Lake edges
 
 Chapter 9 settled these while merging the chapters' orders, and you can reverse any of them:
 
-- **Hospitals and fire stations come after 1.0, in step 22. Please confirm this one.** They are part of feature 3, one of your must-haves, and cutting a feature needs your OK. Chapter 9 moved them because chapter 2 already tagged them "later". Fires start only 6 game months after the fire station unlocks, so older cities have time to build one.
+- **Hospitals and fire stations come after 1.0, in step 22. You confirmed this on 25 December 2026.** They are part of feature 3, one of your must-haves, and cutting a feature needs your OK. Chapter 9 moved them because chapter 2 already tagged them "later". Fires start only 6 game months after the fire station unlocks, so older cities have time to build one.
 - **City buses** come inside the first loop, in step 17, because level-4 homes need Transport and buses should come before the jams.
 - **Sharing widely waits for 1.1,** once the three places of worship, the Clock Tower and the Parade Ground are in. Family and friends play every step before.
 - **No second district:** the city stays on one 64×64 map. We look again only after the full game.
@@ -631,12 +633,12 @@ Chapter 9 settled these while merging the chapters' orders, and you can reverse 
 - **Small ones:** landmark height follows chapter 8's rule; a day of light lasts one game month; the clothes comparison moves to step 12; the advisor's tune waits at least 45 seconds between plays; night music switches at the next phrase.
 - **Festivals stay equal:** the festival challenge rotates through all five or names none; year 1's kites show no festival name until all five ship; a Sankranti-only doorstep rangoli animation is dropped unless every festival gets a matching touch; the music piece "Kite rooftops" becomes "Terrace breeze".
 
-### Proposed by the reviews, waiting for your OK
+### The reviews' proposals: decided on 25 December 2026
 
-The two reviews of this plan suggested changes the chapters don't include yet. They change planned work, so nothing changes until you say yes. Claude would size each first; the session totals above don't include them.
+The two reviews of this plan suggested changes the chapters don't include yet. You said yes to six and no to one ("People and autos sooner"). The six are accepted: Claude sizes each and adds it to chapter 9 before the step that needs it. The session totals above don't include them yet.
 
 - **A 1.0 test stage.** Between steps 18 and 19, you and your friends play the whole loop, Claude turns your notes into small 1.0.x fixes, and then we re-plan steps 19 to 29. It would be a third go or no-go checkpoint, and puts your lean-1.0 decision into the roadmap.
-- **People and autos sooner.** Bring a couple of walker looks and the auto forward to step 4 as simple moving pictures, so the street really lives from step 4. Default: keep chapter 9's order.
+- **People and autos sooner.** Bring a couple of walker looks and the auto forward to step 4 as simple moving pictures, so the street really lives from step 4. **Not chosen:** chapter 9's order stays.
 - **An early art-risk test.** At step 0, or step 3 at the latest: one auto, one walking person and a quick first Charminar, seen on both phones, with the hours recorded. These are the hardest pictures to make by script.
 - **Cuts ready before 1.0,** in case the re-estimates come out long. The review's examples: Chowmahalla and the bangle bazaar move to 1.1; one festival piece shared by all five, each with its own sting; Heritage and Folk start with one piece each.
 - **Easier art work.** Keep every model as a readable script, so Claude can change it; have Claude check its own renders before you see them; add a gallery page for approving pictures on your phone; and add test cities that jump straight to Town or the Great Rain.
@@ -647,11 +649,9 @@ The two reviews of this plan suggested changes the chapters don't include yet. T
 
 These are still open after chapter 9:
 
-- **The rooftop kite.** Chapter 4 keeps "the odd kite stuck on a rooftop all year", a Sankranti sign that never goes away. The recommendation is to show it only in January, so no festival owns anything all year (chapter 8's rule).
 - **Pictures with no step yet.** About 11 of chapter 3's pictures have no roadmap step: 6 of the 8 trees, 3 of the 4 boulder piles (including the balancing rock), the dry-grass tile and the big garden. Chapter 3's seasons (summer gulmohars and dry grass, winter haze) have no step either.
-- **Chapters 3 and 4** still describe the fuller 1.0 in places. Until they are brought in line, the lean decision and chapter 9 win.
 - **Facts marked "not confirmed yet"** in the chapters still need checking, such as the test phone's price and the Telugu words for lake and pond. The 24 game notes in the research folder can also be fact-checked, optionally.
-- **A small difference between chapters**, to tidy when they are next edited: the whole game's art is roughly 230 to 520 hours in chapter 3 but 270 to 490 in chapter 9, and chapter 3 plans 3 or 4 landmarks at first, while chapters 8 and 9 ship 3 in 1.0.
+- **A small difference between chapters**, to tidy when they are next edited: the whole game's art is roughly 230 to 520 hours in chapter 3 but 270 to 490 in chapter 9, and chapter 3 counts about 175 pictures in its first full version where chapter 9 counts about 320 for 1.0.
 
 ## The chapters
 
