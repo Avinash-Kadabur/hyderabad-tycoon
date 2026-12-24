@@ -83,7 +83,8 @@ Made on 23 December 2026, after plan chapters 1 and 3:
 
 ## Proposed by the research (to confirm in the plan)
 
-Plan chapters 1 and 3 turn these proposals into a concrete design: see [plan/README.md](plan/README.md).
+The plan's chapters (1 to 8 so far) turn these proposals into a concrete design: see
+[plan/README.md](plan/README.md).
 
 - **Engine and look:** stay on Phaser 4 and replace the drawn-in-code shapes with real artwork. Free CC0 3D
   models (KayKit, Kenney) get rendered to isometric pictures in Blender and recoloured to one palette.

@@ -23,6 +23,7 @@ It is a July evening in the game. Light monsoon rain slants across the screen, a
 
 1. **Detailed miniature.** Real things with real details (water tanks, balconies, shutters, awnings), simplified into clean low-poly shapes (models built from a few hundred flat faces) with flat colours. No photo textures.
 2. **Slightly chunky proportions.** Buildings and vehicles are about 15% fatter than real. Doors and windows are a bit oversized so they read at small sizes. Landmarks are bigger than their true size so they feel important.
+   - *Proposed by chapter 8:* draw the tallest landmarks at 60 to 70% of their true height, so they don't hide whole neighbourhoods, and keep them bigger than life only in footprint and next to their neighbours; the art test (step 0, section 9) tries both before you pick.
 3. **No black outlines.** Shapes are separated by light and colour. The slice tests an optional faint 1-pixel rim in the UI's plum ink.
 4. **One sun.** Light comes from the lower left of the screen, 50° high. Left walls are bright, right walls mid-tone, roofs brightest. Soft shading in corners and under eaves is painted into the pictures. Shadows are separate pictures on the ground (section 3). The phone does no lighting work.
 5. **One palette.** About 40 warm, slightly muted colours with a few saturated Hyderabad accents (section 6).
@@ -137,7 +138,7 @@ You run one command. Claude writes and maintains the scripts. Blender runs in th
 - **Names:** `kind-level-palette-facing-pass`, for example `home-l2-mda-sw`, `home-l2-mda-sw-lit`, `home-l2-sw-shadow`, `road-13`, `water-6`, `tree-neem-1`, `chaistall-t1-se`, `build-1x1-s2`.
 - **Manifest:** `public/art/manifest.json` maps id → `{ atlas, frame, anchorX, anchorY, footprint, sockets }`.
 - **Loading:**
-  - New `PreloadScene` with a progress bar: `this.load.atlas(key, 'art/<key>@0.75x.webp', 'art/<key>@0.75x.json')` under Vite's `BASE_URL`. Test one trimmed frame to confirm Phaser anchors against the untrimmed size.
+  - New `PreloadScene` with a progress bar. Atlas files have hashed names, such as `town@0.75x.<hash8>.webp` and its JSON, so phones never download an unchanged atlas again (chapter 7). `art:pack` also writes `public/art/index.json`, which maps `town@0.75x` to the real names. The scene reads it first, then calls `this.load.atlas(key, <webp>, <json>)` under Vite's `BASE_URL`. Test one trimmed frame to confirm Phaser anchors against the untrimmed size.
   - `addArt(layer, id, tx, ty)` in `src/render/art.ts` places, anchors and scales; it replaces `textureOriginY()` and `TILE_TALL`. **Any id missing from the manifest falls back to the step-1 code-drawn picture**, so every build stays playable.
   - **Layers:** ground (never sorted), puddle decals, shadows, objects (sorted), top effects.
   - **Depth key:** `(cx + cy) × 1000 + slot × 100 + tx`, where (cx, cy) is the footprint's centre (`x0 + y0 + size` for squares; this fixes ties between 2×2 and 1×1 buildings). Slots: 0 street props and movers, 1 buildings, 2 lit overlays, 3 Metro deck, 4 trains. Each train car is its own one-tile sprite. A mover's depth changes only when it enters a new tile.
@@ -151,15 +152,16 @@ Times are sessions with Claude; one session is about 3 hours.
 | Kind of model | Examples | Time each | Count (whole game) | Hours |
 |---|---|---|---|---|
 | Kit, recolour only | grass, kit trees, car, truck, lamp posts | 15 to 30 min | about 40 | 10 to 20 |
-| Kit plus our parts | roads, water, rail, services, parks, Metro deck, airport pieces | 1 to 2 h | about 45 | 45 to 90 |
-| Our own Hyderabad models | homes, era homes, shops, auto, stations, scaffold | 1 to 3 h | about 55 | 55 to 165 |
-| Landmarks | Charminar, Golconda gate | 6 to 12 h | 12 (3 or 4 at first) | 72 to 144 |
-| Pipeline, tests, effects | | | | 15 to 20 |
+| Kit plus our parts | roads, highway, flyover, water, rail, services, parks, Metro deck, depots, airport pieces | 1 to 2 h | about 65 | 65 to 130 |
+| Our own Hyderabad models | homes, era homes, shops, auto, stations, college, stadium, scaffold | 1 to 3 h | about 60 | 60 to 180 |
+| Landmarks | Charminar, Golconda Fort | 6 to 12 h | 12 (3 or 4 at first) | 72 to 144 |
+| Small heritage pieces (chapter 8) | Clock Tower, Parade Ground, tamarind tree, reservoir dams, immersion pond, boat jetty | 1 to 3 h | about 6 | 6 to 18 |
+| Pipeline, tests, effects, festival decorations | | | | 20 to 30 |
 
 - **Spike:** about 10 pictures, 1 to 2 sessions.
 - **Look slice:** about 60 base pictures plus about 30 automatic lit and shadow passes, from about 20 models: roughly 30 to 45 hours including the pipeline.
 - **First full version** (all step-1 content, all zone levels, the chai stall's three looks, services, a bus and an auto): about 200 pictures, another 60 to 90 hours.
-- **Whole game:** about 500 base pictures plus about 350 automatic passes from about 150 models: **roughly 200 to 400 hours**, spread across the roadmap (chapter 9). At hobby pace that is many months, so chapter 9 orders it by what you see most.
+- **Whole game:** about 580 base pictures plus about 400 automatic passes from about 180 models: **roughly 230 to 520 hours**, spread across the roadmap (chapter 9). At hobby pace that is many months, so chapter 9 orders it by what you see most.
 - Re-rendering everything after a palette change: under 30 minutes, unattended.
 
 ## 4. What gets drawn
@@ -168,24 +170,25 @@ Counts are base pictures; lit and shadow passes are made automatically.
 
 | Group | Contents | Pictures |
 |---|---|---|
-| Terrain and water | 3 grass, dry earth, dry grass, cracked lake bed; 16-piece water and bank set; ghat steps; 4 boulder piles; 8 trees; decals (pothole, peeling paint, puddles, flower bed) | 40 |
-| Roads | Lane and main road (16 each), 4 junction squares where they meet, zebra crossings, 4 bridge pieces | 42 |
+| Terrain and water | 3 grass, dry earth, dry grass, cracked lake bed; 16-piece water and bank set; lake-promenade steps; 4 boulder piles; 8 trees; decals (pothole, peeling paint, puddles, flower bed) | 40 |
+| Roads | Lane and main road (16 each), 4 junction squares where they meet, zebra crossings, 4 bridge pieces; highway, also used for the ring road (16); flyover over a junction (6) | 64 |
 | Zoned buildings | Homes 1 to 4, shops 1 to 3, offices 1 to 3, factories 1 to 2: 12 models, 2 facings, 3 palettes | 72 |
 | Era homes (later, optional) | Homes 1 to 3 and one shop for four older eras: 16 models, 2 facings, 2 palettes, plus 12 era parts | 76 |
 | Your businesses | Chai stall, tiffin centre, Irani café, biryani restaurant, cinema hall, hotel and mall, 3 looks each; pennant, company tower in 3 stages, livery stripes. The film studio, tech park and ₹100 crore projects come later, made like landmarks | about 50 |
-| Services | School, clinic, hospital, police, fire, power, water tank, drain outfall | 16 |
-| Transport | Metro deck (8), 2 stations, underground entrance, bus stop, depot, rail kit (8) and MMTS station, tram tracks (6), tram stop, wire pole, airport (12), 8 vehicles × 4 directions | 85 |
-| Parks | Lawn, park with fountain, playground, lake promenade, big garden | 8 |
+| Services | School, clinic, hospital, college, police, fire, gas power station, substation, lakeside water tank, borewell tank, sewage plant, drain outfall, stadium (4×4, made like a landmark) | 26 |
+| Transport | Metro deck (8), 2 stations, underground entrance, bus stop, depot, rail kit (8) and MMTS station, tram tracks (6), tram stop, tram depot, wire pole, express-bus stop and depot, auto stand, airport (12), 9 vehicles × 4 directions | 93 |
+| Parks | Lawn, park with fountain, playground, big garden; lake promenade pieces for shore tiles, with lamps, benches and trees but no statues of people (a park from Mohalla tier, chapter 8); wetland park on a lake edge | about 14 |
 | Landmarks | About 12 over the game | 12 |
+| Small heritage pieces (chapter 8) | Secunderabad Clock Tower in its park, Parade Ground, tamarind tree with railing and plaque, the two reservoir dams, immersion pond, boat jetty | 7 |
 | Construction | Plot, then scaffold at 3 heights, for 3 footprint sizes | 12 |
-| Effects and festivals | Steam, smoke, flag (4 frames), fountain (6 frames), string lights, torans, lanterns, kites, Bathukamma stacks, ripples, rain | 40 |
+| Effects and festivals | Steam, smoke, flag (4 frames), fountain (6 frames), ripples, rain; chapter 8's 4 decorations for each of the 5 main festivals (such as kites, neem-leaf torans, bonam pots, pandals seen only from outside, Bathukamma flower cones and bazaar lights); the shared small-day kit (string lights, an icon banner) and its extra pieces | about 55 |
 | Build-menu icons | 96×96 renders for the HTML menu | about 60 |
 
 - **Terrain and water.** The map stays flat; slopes would multiply every piece. Height comes from boulders, trees and buildings.
   - The Musi and the lakes use one water set built on tile corners rather than edges ("dual grid": 16 pieces from 6 shapes, offset half a tile). That gives smooth inner and outer shore corners instead of step 1's notched edges. Roads keep step 1's edge-based pieces.
   - Monsoon lake fill changes which tiles are water (chapter 2). Lake cleanliness is a free colour tint, green-brown to clear blue.
   - Deccan boulders are rounded granite piles, including one balancing rock.
-- **Roads.** Lanes and main roads are one family. Where they meet, a neutral paved square (a small chowk) takes arm pieces of either width. Bridges are straight pieces in both directions.
+- **Roads.** Lanes and main roads are one family. Where they meet, a neutral paved square (a small chowk) takes arm pieces of either width. Bridges are straight pieces in both directions. The highway (on the map from the start) and the Mahanagar ring road share one wider family; a Big City flyover lifts one road over a junction, with ramps.
 - **Zoned buildings,** one model per level at first:
   - Homes, matching chapter 1's four levels: (1) a one-storey cottage with a courtyard wall; (2) a two-storey flat-roof house with a water tank, a balcony and bougainvillea; (3) a five-storey apartment block; (4) a tower with a roof garden.
   - Shops: a kirana with an awning, a shop row with flats above, a shopping complex.
@@ -201,8 +204,9 @@ Counts are base pictures; lit and shadow passes are made automatically.
   - The Metro is an elevated deck on single pillars down the road's median, with straight, curve and station pieces. Underground lines show on the surface only as 1×1 entrances (a canopy and steps); the underground view is a dark tint with glowing lines drawn in code.
   - MMTS trains run on a rail kit in the ground atlas (straight, curve, junction, level crossing) with a platform station.
   - Trams run on track pieces laid over roads, with stops and optional wire poles.
-  - The 8 vehicles: Metro car, MMTS car, tram, bus, auto, car, truck and plane. Buses get a made-up livery; the auto is modelled from reference photos, since it is a vehicle type, not a brand. Movement is chapter 4.
+  - The 9 vehicles: Metro car, MMTS car, tram, bus, express bus, auto, car, truck and plane. City buses get a made-up livery and your express buses your company's; the auto is modelled from reference photos, since it is a vehicle type, not a brand. Movement is chapter 4.
 - **Landmarks** are built from simple shapes. The Charminar: a square block about 20 m a side with one big arch per side, four fluted minarets with small domes, and a clock on each face, on a 2×2 footprint. Claude makes these models with Blender scripts, and you review every picture (decision 2, made on 23 December 2026). No AI image or AI 3D generator is ever used.
+- **Small heritage pieces** (chapter 8's list) are cheap models of 1 to 3 hours each: the Secunderabad Clock Tower in its park, the Parade Ground, the tamarind tree with its railing and plaque, the two reservoir dams, the immersion pond and a boat jetty for the lake promenade. Like landmarks, they are protected and never shown tired.
 - **Construction** for the short build timers: a plot with string lines and bricks; bamboo scaffolding with green shade net; then the building revealed from the bottom up. One set covers every building of a size.
 
 ## 5. Life and effects
@@ -233,7 +237,7 @@ Each tile gets a "pleasantness" number from 0 to 100 from the simulation (chapte
 
 - **No camera filter.** Day and night use per-sprite multiply tint on both qualities, updated every 250 ms for visible chunks only (a chunk coming into view takes the current tint). Bluish night tints stand in for lower saturation. Phaser's `ColorMatrix.night()` is a "night vision" look, and a camera filter would also darken the glows.
 - **Lit overlays** use NORMAL blending, sit at slot 2 right after their building, and fade with alpha. Additive blending is only for at most 40 lamp glows in the top layer (none on Low), because a change of blend mode starts a new batch.
-- `src/render/daynight.ts`: `dayCurve(t)` returns the tint. `setTimeOfDay(t)` applies it.
+- `src/render/daynight.ts`: `dayCurve(t)` returns the tint. `setTimeOfDay(t)` applies it. How long a day of light lasts is still open: chapters 4 and 6 assume one per game month (60 seconds), with night about a third of it. Chapter 9 settles it.
 - `src/render/weather.ts`: rain, and puddle decals in their own small layer.
 - `src/render/condition.ts`: pleasantness to band. Hysteresis (a band changes only 10 points past the boundary, held for one game month) stops flicker; changes cross-fade over 1 s. Tired = tint `0xE8DED2` plus shared decals, not an extra palette. Lovely props: at most 150 per screen, hidden below zoom 0.45.
 - Construction: `setCrop` reveals the finished sprite bottom-up, tied to the build timer (chapter 1).
@@ -271,7 +275,7 @@ The city should feel like Hyderabad through everyday detail, not a "theme park I
 Window glow is paler and festival torans and flower beds are a deeper orange, so neither is mistaken for your marigold. The slice checks all three in greyscale and with a colour-blindness simulator.
 
 - **Shop signs** show colour and an icon (a cup, bangles, a biryani pot), never readable text; text 5 pixels high can't be read anyway. Made-up shop names live in the HTML panels, where Telugu and Hindi come later (feature 21; Baloo Tammudu 2 covers Telugu).
-- **Trees and plants:** neem, rain tree, banyan, coconut palm, gulmohar, tamarind, ashoka; bougainvillea, tulsi pots and flower beds.
+- **Trees and plants:** neem, rain tree, banyan, coconut palm, gulmohar, tamarind, ashoka; bougainvillea, flower beds and mixed potted plants (tulsi, curry leaf, money plant, chillies), picked at random so no home reads as one faith (chapter 8).
 - **Respect rules for art:**
   - Temples, mosques, churches, dargahs and the Buddha statue get the same care. They are never shown damaged, flooded, on fire or "tired".
   - No snake charmers, elephants everywhere, poverty spectacle or religious caricature.
@@ -295,7 +299,7 @@ How the controls work is chapter 5.
 
 ## 8. The performance budget
 
-**The plain version.** Pictures cost the phone two things: memory, which iPhone Safari punishes by reloading the page, and drawing work. There are two quality settings. **High** is the default and suits most phones from the last few years. **Low** is for older or cheaper phones and looks a little softer. Both are checked on real phones before any look step ships.
+**The plain version.** Pictures cost the phone two things: memory, which iPhone Safari punishes by reloading the page, and drawing work. There are two quality settings. **High** is the default and suits most phones from the last few years. **Low** is for older or cheaper phones and looks a little softer. Phones that report 2 GB of memory or less start on Low the first time (chapter 7). Both are checked on real phones before any look step ships.
 
 ### For the builder
 
@@ -304,8 +308,8 @@ How the controls work is chapter 5.
 | Canvas pixel ratio (screen pixels per CSS pixel) | Up to 2 (today's cap) | Up to 1.5 |
 | Art pack | 0.75× (96-px tiles) | 0.5× (64-px tiles) |
 | Max zoom | 1.5 | 1.0 |
-| Atlas pages resident | 4 × 2048² + 1 × 1024² shadow page | 4 × 1024² + 1 × 512² |
-| GPU texture memory | about 68 MiB | about 17 MiB |
+| Atlas pages resident | 4 × 2048² + 1 × 1024² shadow page, plus chapter 4's 1024² `movers` page and 256² sky page | 4 × 1024² + 1 × 512², plus a 512² `movers` page and the 256² sky page |
+| GPU texture memory | about 72 MiB | about 18 MiB |
 | Object sprites on screen (ground not counted) | at most 3,000 | at most 2,000, props hidden |
 | Moving sprites (chapter 4) | at most 150 | at most 50 |
 | Draw calls per frame, at night | at most 25 | at most 15 |
@@ -313,11 +317,11 @@ How the controls work is chapter 5.
 | Frame rate | 60 fps while touching or with movement in the last 3 s, else 30 | 30 cap |
 | Art download | at most 8 MB | at most 3 MB |
 
-- **Page estimate.** At 0.75×, the whole game's art is about 6.6 million pixels of trimmed pictures: about 2 pages packed tightly, 4 when split by group. The slice fits one page. Count GPU memory twice to allow for decoded image copies the browser may keep (about 136 MiB worst case on High). The research cites Safari's warning at 384 MB of canvas memory (not confirmed yet). `?stress` reports pages resident.
+- **Page estimate.** At 0.75×, the whole game's art is about 6.6 million pixels of trimmed pictures: about 2 pages packed tightly, 4 when split by group. The slice fits one page. Count GPU memory twice to allow for decoded image copies the browser may keep (about 144 MiB worst case on High). The research cites Safari's warning at 384 MB of canvas memory (not confirmed yet). `?stress` reports pages resident.
 - **Batching.** The object layer mixes `town`, `civic` and `landmarks`. Staying under 25 calls relies on Phaser batching several textures together, which Phaser's guide says is slow on some mobile devices. `?stress` measures it; the fallback merges groups into fewer pages.
-- **Worst case covered:** zoom 0.45, portrait, a dense city at night: about 1,600 ground and 3,000 object sprites. Below 0.45, props, lit overlays and movers hide, leaving about one sprite per tile. If Low fails at 0.3, Low raises its minimum zoom to 0.4.
+- **Worst case covered:** zoom 0.45, portrait, a dense city at night: about 1,600 ground and 3,000 object sprites. Below 0.45, props and lit overlays hide, leaving about one sprite per tile. Walkers, road vehicles and bubbles hide below 0.40 instead (chapter 4, because the default zoom on a 360-point phone is exactly 0.45), and Metro and MMTS trains and planes stay at every zoom (at most 17 on High and 7 on Low), so `?stress` also runs at 0.40. If Low fails at 0.3, Low raises its minimum zoom to 0.4.
 - **Ground:** plain images, culled by chunk. TilemapGPULayer can't be used (orthographic maps only). A SpriteGPULayer ground is an experiment in `?stress`, not the plan: it needs all ground on one single-image page, and changing members rewrites its whole buffer, while roads, zones, lake fill and puddles change often.
-- **Choosing Low:** suggest it with a toast when `navigator.deviceMemory` is 2 or less (Chromium browsers only), or when the first 20 seconds average under 40 fps. The setting itself is chapter 5.
+- **Choosing Low:** on the very first start, a phone whose `navigator.deviceMemory` is 2 or less (Chromium browsers only) starts on Low, so it never downloads the High pack (chapter 7). A toast suggests Low when, counting only frames drawn in 60 fps mode after the first 5 seconds, more than 25% of 20 seconds' worth of them took longer than 25 ms (chapter 5's rule: High holds 30 fps whenever nothing moves, so an average under 40 fps would catch every phone). Changing quality saves and reloads the page. The setting itself is chapter 5.
 - **Stress scene `?stress`:** a full 64×64 dense map, 150 movers, rain and night. It shows fps, ms per frame, sprite count, draw calls, sort time and pages resident. It passes when:
   - Low holds 30 fps on a 2 to 3 GB Android phone (borrowed if possible; buying one needs your OK);
   - High holds 50 fps on the oldest iPhone we support (chapter 7 picks it; ideally a 3 GB model);
@@ -334,6 +338,7 @@ Before building the pipeline, Claude hand-sets the Blender camera and renders ab
 - 3 grass tiles, a straight road and a crossroad (plus the rotations `?demo` needs), and a neem tree.
 - A level-2 Hyderabad home in two palettes, plus the same home in the "soft toy" style for decision 1.
 - The home once more with light from the left, to compare shadows.
+- A rough Charminar stand-in (plain boxes and four posts) beside level-3 homes, at both heights from style rule 2, so you can pick one.
 
 They load as loose PNGs under step 1's own keys (`grass-0`, `road-5`, `homes`), with their anchors added to the `origins` map; step 1's `bake()` already skips keys that exist. You see `?demo` on your phone, give a quick verdict, and make decision 1. Only then do we build the pipeline.
 
@@ -400,7 +405,7 @@ Such a script places boxes, arches and domes in code, the same way step 1's art 
 | Kits from different makers look jumbled | One scale, recolour, light and camera; greyscale check; the style rules |
 | A non-CC0 model slips in | CC0 only; `ASSETS.md` row and licence file per pack; a CI check; Quaternius left out |
 | Blender scripts' licence | GPL headers on `art/scripts/`; pictures stay ours |
-| Safari reloads from memory pressure | Page budget, no mipmaps, Low setting, the 10-minute iPhone test |
+| Safari reloads from memory pressure | Page budget, no mipmaps, Low on first start for 2 GB phones, the 10-minute iPhone test |
 | Too much art for a hobby pace | Spike first, palette variants, era parts on sockets, one model per level, generic construction, 3 or 4 landmarks at first |
 | The pipeline is too hard for a beginner | Claude writes the scripts; you run one command; acceptance tests catch mistakes |
 | Blurry or shimmering art | Pack chosen by side-by-side test, zoom caps, hiding props below 0.45, 2× masters kept |
@@ -452,6 +457,7 @@ Such a script places boxes, arches and domes in code, the same way step 1's art 
 - Fixed depth sorting for 2×2 buildings and the Metro deck, added object culling, a battery rule, named test devices and unit tests.
 - Quaternius was removed (its licence changed), GPL headers were added for Blender scripts, and committed WebP atlases were planned.
 - Added whole-game hours (about 200 to 400), corner-based shores, a see-through rule, photo mode and seasons.
+- Updated on 24 December 2026 to match chapters 2, 7 and 8: atlases get hashed file names and phones with 2 GB of memory or less start on Low (chapter 7), chapter 8's landmark-height proposal is noted under style rule 2 for the art test, and the picture list gains the highway, ring road, flyover, the missing services, express buses, depots, the auto stand, the wetland park, lake promenade pieces, chapter 8's small heritage pieces and its festival decorations (about 580 pictures and roughly 230 to 520 hours in all).
 
 ## Sources
 

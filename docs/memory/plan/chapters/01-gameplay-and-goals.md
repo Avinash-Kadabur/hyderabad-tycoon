@@ -80,10 +80,10 @@ There are four honest links and no back doors.
 | July | Bonalu |
 | September | Ganesh immersion (month not confirmed yet) |
 | October | Bathukamma, on the lakes |
-| Moves | Ramzan nights, one month long, sliding one month earlier every 3 game years, as the real dates slide through the solar year |
+| May, then moves | Ramzan nights, one month long, in May in years 1 to 3, then sliding one month earlier every 3 game years, as the real dates slide through the solar year |
 | December | A one-line year-end card |
 
-Each festival lasts one game month and brings decorations and a small boost. So that five festivals a year don't blur together, **each year has one featured festival** that rotates: Sankranti in year 1, Bonalu in year 2, Ganesh immersion in year 3, Ramzan nights in year 4, Bathukamma in year 5, then round again. The featured one gets a two-month lead-up (decorations go up, bookings rise), a goal and a bigger boost, so it lasts a season. **Year 1 is a gentle tutorial year:** the monsoon is drizzle only, so the lakes fill and nothing floods. Waterlogged streets can happen from Village tier, and real floods from Town tier. A bigger **City awards** screen comes every 5 game years (about an hour), not every December.
+Each festival lasts one game month and brings decorations and a small boost. No festival ever makes anything worse. The two lake festivals each have a helper, an immersion pond for Ganesh immersion and the lake promenade for Bathukamma: with it nearby, the lake gets a "sparkling lake" bonus that month; without it, nothing changes (chapters 2 and 8). So that five festivals a year don't blur together, **each year from year 2 has one featured festival** that rotates: Bonalu in year 2, Ganesh immersion in year 3, Ramzan nights in year 4, Bathukamma in year 5, Sankranti in year 6, then round again. Year 1's Sankranti is a welcome only (kites, no goal), and the other festivals start at Village tier, so year 1 stays calm (chapter 8). The featured one gets a two-month lead-up (decorations go up, bookings rise), a goal and a bigger boost, so it lasts a season. **Year 1 is a gentle tutorial year:** the monsoon is drizzle only, so the lakes fill and nothing floods. Waterlogged streets can happen from Village tier, and real floods from Town tier. A bigger **City awards** screen comes every 5 game years (about an hour), not every December.
 
 Chapter 2 restates every "per year" number (interest, how fast business values fall) for this 12-minute year. Real-world rates would make loans almost free.
 
@@ -104,7 +104,7 @@ Phone sessions are short: research puts the typical one at about 4.5 to 6 minute
 
 ### The first 10 minutes, step by step
 
-The calendar stays paused until the first homes are zoned, so nobody feels rushed while learning.
+The calendar stays paused until the first home stands: it starts on the tick after the first home finishes (chapter 7), so nobody feels rushed while learning. Roads and homes still go up before then.
 
 1. **0:00 Welcome.** A green plain, the Musi, boulders and kites drifting overhead. A highway runs in from the map edge, with a small power substation beside it. "Name your city." The player taps **Start**.
 2. **0:15 The advisor appears** (designed in chapter 4): "Welcome, Mayor! Let's build your first street." A glowing arrow runs from the highway.
@@ -132,8 +132,8 @@ Five game years go by in the first hour, one featured festival each.
 | 10–20 | 300 people: **Village** tier. The advisor opens the city budget, and you move the home tax slider and watch the income and happiness preview change | School, clinic, police post, tiffin centre, the colour-map button that switches between maps, tax sliders |
 | 18–24 (year 2) | First real monsoon: one street gets waterlogged. Featured festival: **Bonalu**, with drums and decorations | Storm drains |
 | 20–30 | Bridge over the Musi earns history chapter 1's first star. ₹3 lakh and 10 level-2 homes: **Irani café** ("Ek pauna, do biscoot!") | Bridges, Charminar can be built |
-| 30–40 (year 3) | Charminar opens and the first tourists arrive. Featured: **Ganesh immersion**, with a goal to keep the lake clean. History chapter 2 opens | Tourists, immersion pond |
-| 40–50 (year 4) | Featured: **Ramzan nights**, an Old City night bazaar with haleem at your café. The substation is full, so the fix card asks for a power station | Power station, seasonal specials |
+| 30–40 (year 3) | Charminar opens and the first tourists arrive. Featured: **Ganesh immersion**, with a goal to build an immersion pond so the lake sparkles. History chapter 2 opens | Tourists, immersion pond |
+| 40–50 (year 4) | Featured: **Ramzan nights** at about 0:40, an Old City night bazaar with haleem at your café. The substation is full, so the fix card asks for a power station | Power station, seasonal specials |
 | 50–60 (year 5) | Featured: **Bathukamma** on the lake. ₹10 lakh: **biryani restaurant**. Town tier is close | Restaurant |
 
 ### A week, and beyond
@@ -171,12 +171,12 @@ The owner's starting ladder had gaps of an hour or more, and research suggests a
 | ₹1 crore | Crorepati | Mall, ₹60 lakh | 50 level-3 homes anywhere | ~2.75 h |
 | ₹2.5 crore | Studio boss | Film studio (made-up name), ₹1.5 crore | City tier | ~4 h |
 | ₹5 crore | Transport boss | Tram or express-bus company | City tier | ~5.5 h |
-| ₹10 crore | Metro builder | Elevated Metro line rights | City tier, and 20 or more road tiles jammed for 3 months | ~7.5 h |
+| ₹10 crore | Metro builder | Elevated Metro line rights | City tier, and 20 or more road tiles jammed (or 40 or more busy) for 3 months | ~7.5 h |
 | ₹25 crore | Tech-park developer | Tech park that rents to IT firms | 20 level-2 IT offices | ~11 h |
 | ₹50 crore | Airport partner | A stake in the city's airport | Big City tier and one Metro line | ~16 h |
 | ₹100 crore | City patron | A made-up landmark project, such as a Lakeside Sky Garden or a Deccan Innovation Dome | Mahanagar tier | ~25 h |
 
-This table is the only place joint unlocks are defined; other sections refer back to it. The times are balancing targets, not promises. Early businesses pay for themselves in about 10 to 12 game months so the start feels quick; later ones take 15 to 20. Each extra business of the same type costs a little more (the second chai stall costs ₹42,800), so it pays to spread into new types rather than build 40 chai stalls.
+This table is the only place joint unlocks are defined; other sections refer back to it. The times are balancing targets, not promises. Early businesses pay for themselves in about 10 to 12 game months so the start feels quick; later ones take 15 to 20 once the city has grown enough to fill them. When its rung first opens, a later business pays back more slowly (chapter 2). Each extra business of the same type costs a little more (the second chai stall costs ₹42,800), so it pays to spread into new types rather than build 40 chai stalls.
 
 **The first complete loop ends at the mall.** Everything up to ₹1 crore uses only the Mohalla, Village and Town tiers, with no transport lines, so it can be built, played and balanced first. Each later rung arrives together with its system (chapter 9). Until then it shows as "coming in a later update", never as a goal you can't reach.
 
@@ -202,7 +202,7 @@ Details are in chapter 2.
 
 | Tier | People | Unlocks (city budget) |
 |---|---|---|
-| Mohalla (neighbourhood) | 0 | Roads, homes, shops, IT offices, water tank, parks |
+| Mohalla (neighbourhood) | 0 | Roads, homes, shops, IT offices, water tank, parks (including the lake promenade) |
 | Village | 300 | School, clinic, police post, tax sliders, colour-map button |
 | Town | 2,000 | Fire station, city buses, factories, power station upgrades, city bonds |
 | City | 8,000 | Hospital, college, MMTS-style station, storm-drain network |
@@ -221,7 +221,7 @@ Every home has four levels: a small tiled house, a two-storey house, an apartmen
 | Food | Your eateries: chai stall, tiffin centre, café, restaurant | Within 4 tiles |
 | Services | A school and a clinic | Along roads |
 | Leisure | A park, clean lake, cinema or landmark | Within 6 tiles |
-| Transport | A bus stop, MMTS station or Metro station | Within 4 tiles |
+| Transport | A bus stop, tram stop, MMTS station or Metro station | Within 4 tiles |
 
 - **Level 2** needs Basics and Food.
 - **Level 3** also needs Services and Leisure.
@@ -231,15 +231,15 @@ Upgraded homes hold more people, pay more tax, look nicer and unlock businesses 
 
 ### How eras work (feature 10)
 
-**Decided by the owner on 23 December 2026: today's city, with five history chapters.** Chapters open in order as your city grows. Each one has a short story told by the advisor on 3 cards made from in-game pictures and text, 3 starred goals, that era's landmarks, and a building style. To keep the art small, the first version has one modern style plus the Old City style, used on landmarks and public buildings only. Home styles may come later. A chapter opens when its tier is reached **and** the previous chapter has at least one star.
+**Decided by the owner on 23 December 2026: today's city, with five history chapters.** Chapters open in order as your city grows. Each one has a short story told by the advisor on 3 cards made from in-game pictures and text, 3 starred goals, that era's landmarks, and a building style. To keep the art small, the first version has one modern style plus the Old City style, used on landmarks and public buildings only. Home styles may come later. A chapter opens when its tier is reached **and** the previous chapter has at least one star. History chapter 2 also waits at least 15 game months after history chapter 1 opens, so it doesn't land in the busy tutorial stretch (chapter 8).
 
 | Chapter | Opens at | Story years | Example goals (each gives a star) | Unlocks |
 |---|---|---|---|---|
-| 1. The city on the Musi | ₹1 lakh | 1591 | Build a bridge over the Musi; build Charminar and ring its square with 6 shops; reach 300 people | Charminar (after star 1), Golconda (after star 2), Old City style |
-| 2. Pearls and palaces | Village | 1700s–1900s | Build a bangle and pearl bazaar with 6 shops; build the clock-tower palace; keep 20 homes at level 2 | A palace with a clock tower, Nizam-era trims for public buildings |
-| 3. After the Great Rain | Town | 1908 | Get through a scripted heavy monsoon; build twin reservoirs; drain 3 flooded streets | Reservoirs, a tamarind tree that saved lives, stone style for public buildings |
-| 4. A new chapter | City | 1948–1990s | Run city buses with 2,000 riders a month; open your film studio; reach 15,000 people | "1948: Hyderabad joins India", MMTS-style trains |
-| 5. Cyberabad | Big City | 1998–today | Open a Metro line; build a glass IT tower (made-up name); build the cable bridge | "2014: capital of the new state of Telangana" |
+| 1. The city on the Musi | ₹1 lakh | 1518–1591 | Build a bridge over the Musi; build Charminar and ring its square with 6 shops; reach 300 people | Charminar (after the bridge goal), Golconda Fort (after the Charminar goal), the Old City style (after 300 people); Purana Pul-style bridge pieces, and the Qutb Shahi Tombs once Golconda is built (chapter 8) |
+| 2. Pearls and palaces | Village, and 15 game months after history chapter 1 | 1687 to about 1900 | Build a bangle and pearl bazaar with 6 shops; build Chowmahalla, the clock-tower palace; keep 20 homes at level 2 | Chowmahalla Palace and Nizam-era trims for public buildings; after the first star, places of worship and the Secunderabad Clock Tower (chapter 8) |
+| 3. After the Great Rain | Town | 1908 to the 1920s | Keep 3 out of 4 homes dry in a scripted heavy monsoon (you can retry); build twin reservoirs; drain 3 flooded streets | Reservoirs and a tamarind tree that saved lives (when it opens), the High Court (after the Great Rain), the Osman-era stone style for public buildings |
+| 4. A new chapter | City | 1948–1990s | Run city buses with 2,000 riders a month; open your film studio; reach 15,000 people | The "Joining India" story card; two more places of worship and a boat jetty (chapter 8). MMTS-style trains arrive with City tier, not with this chapter |
+| 5. Cyberabad | Big City | 1998–today | Open a Metro line; build the Cyber Quad, a glass IT tower (made-up name); build the cable bridge | The "A new state" story card; the Cyber Quad, the cable bridge and the glass style (chapter 8) |
 
 Why this way: the tycoon fantasy is there from minute one; step 1 is already set in today's city; and your city ends up looking like the real one, with a heritage core and modern rings, which is lovely in a photo. Wording and sensitivities are chapter 8's job.
 
@@ -254,7 +254,8 @@ Why this way: the tycoon fantasy is there from minute one; step 1 is already set
 | 0:25 | Irani café |
 | 0:30 | Charminar and tourists |
 | 0:35 | History chapter 2, Ganesh immersion |
-| 0:45 | Ramzan nights, power station |
+| 0:40 | Ramzan nights |
+| 0:45 | Power station |
 | 1:00 | Biryani restaurant |
 | 1:15 | Town tier: buses, factories, bonds; history chapter 3 |
 | 1:30 | The Great Rain; cinema |
@@ -275,12 +276,12 @@ No gap is longer than about 45 minutes, and festivals and endless goals fill the
 
 ### For the builder
 
-- Data in `src/data/milestones.ts` (`{ netWorth, titleKey, unlocks: BusinessId[], requires?: CityCondition }`), `src/data/tiers.ts` (`{ id, population, unlocks }`) and `src/data/chapters.ts` (`{ id, opensAt: CityCondition, prevStarsNeeded: 1, storyCards, goals, unlocks: { landmarks, styles } }`). `CityCondition` must be simulation state, never UI state (for example `jammedRoadTiles >= 20 for 3 months`).
+- Data in `src/data/milestones.ts` (`{ netWorth, titleKey, unlocks: BusinessId[], requires?: CityCondition }`), `src/data/tiers.ts` (`{ id, population, unlocks }`) and `src/data/chapters.ts` (`{ id, opensAt: CityCondition, prevStarsNeeded: 1, storyCards, goals, unlocks: { landmarks, styles } }`). `CityCondition` must be simulation state, never UI state (for example `jammedRoadTiles >= 20 for 3 months`, or chapter 2's 40 busy tiles).
 - `BusinessDef`: `{ id, payer: 'tijori', baseCost, costGrowth, radius, capacity, spendPerVisit, upkeep, buildSeconds, footprint, levels }`. Chapter 2 sets the numbers. For reference, research found AdVenture Capitalist's businesses use cost growth of roughly 1.07 to 1.15.
 - Footprints: chai stall 1×1; café, cinema and hotel 2×2; mall 3×3; tech park and stadium 4×4; airport stage 1 at 10×4 on a map edge; elevated Metro stations sit over roads.
 - People per home tile by level: 5, 12, 40, 100 (chapter 2 tunes).
 - Coverage: one `Uint8Array` per need group. Food, Leisure and Transport use straight-line radius; Basics and Services use road distance (breadth-first search). Recompute only when roads or buildings change. The upgrade check (`src/sim/growth.ts`, monthly) and the colour maps read the same arrays. Test with small fixed maps.
-- `src/sim/progression.ts`: `checkUnlocks(state): Unlock[]` fires one celebration per unlock and records it in `state.unlocked`.
+- `src/sim/progression.ts`: `checkUnlocks(state): Unlock[]` fires one celebration per unlock and records it in `state.unlocked` (a sorted array of ids; chapter 7).
 
 ## 5. Goals
 
@@ -309,17 +310,19 @@ No gap is longer than about 45 minutes, and festivals and endless goals fill the
 | 7 | ~20 min | Upgrade 10 homes to level 2 | ₹20,000 city (one of the café's two conditions) |
 | 8 | ~22 min | Build a bridge over the Musi | Star; Charminar can be built |
 | 9 | ~30 min | Build Charminar | First tourists |
-| 10 | ~35 min | Keep the lake clean through Ganesh immersion with an immersion pond | Clean-lake lanterns |
-| 11 | ~45 min | Ramzan nights: serve 2,000 plates of haleem from your café | ₹50,000 Tijori, night-bazaar lights |
+| 10 | ~35 min | Ganesh immersion: build an immersion pond near the lake, so the lake sparkles | ₹50,000 city, Ganesh immersion decorations |
+| 11 | ~40 min | Ramzan nights: serve 600 plates of haleem from your café, or any eatery | ₹50,000 Tijori, Ramzan nights decorations |
 | 12 | ~1:20 | Take a city bond and repay it | Advisor badge |
-| 13 | ~1:30 | Get through the Great Rain with no flooded homes | Star; reservoirs |
-| 14 | ~2:15 | Fill 40 hotel beds during Bonalu | Festival lights set |
+| 13 | ~1:30 | Keep 3 out of 4 homes dry in the Great Rain (or retry in a later heavy monsoon) | Star; "No flooded homes" becomes a badge for any monsoon |
+| 14 | ~2:15 | Fill 40 hotel beds during Bonalu | Festival prize (Tijori; chapter 2 scales it), Bonalu decorations |
 | 15 | ~2:45 | Become a crorepati (₹1 crore) | Mall |
 | 16 | ~3 h | Keep happiness above 70% for 3 game years | Salary +10% for 3 game years |
-| 17 | ~5 h | Clean a lake and hold Bathukamma on it | Lake promenade |
+| 17 | ~5 h | Clean a lake and hold Bathukamma on it | Festival prize (city; chapter 2 scales it), Bathukamma decorations |
 | 18 | ~6:30 | Run a tram line with 1,000 riders a month | Tram colour choice |
 | 19 | ~9 h | Open a Metro line with 3 stations and cut jams on its road by 30% | Metro colours |
 | 20 | ~17 h | Own an airport stake and welcome 1 lakh tourists in a game year | Airport stage 2 decorations |
+
+The festival goals (10, 11, 14 and 17) share one reward: a cash prize to the matching wallet (₹50,000 in the first five years; chapter 2 scales it after that) plus that festival's decoration set (chapter 8).
 
 ### The "what needs fixing" card (feature 7)
 
@@ -329,12 +332,12 @@ The card shows **one** problem at a time, the worst one right now:
 - **Show me:** moves the camera there and opens the matching colour map;
 - **Fix:** picks the right tool.
 
-Swiping shows the next two problems. When nothing is wrong it says something cheerful ("All good, Mayor. Chai?"). It never stacks up alerts.
+The **‹** and **›** buttons show the next two problems (chapter 5; a swipe may come later, because it would fight the map's own gestures). When nothing is wrong it says something cheerful ("All good, Mayor. Chai?"). It never stacks up alerts.
 
 ### For the builder
 
-- `GoalDef` in `src/data/goals.ts`: `{ id, kind, textKey, check: (s: State) => number /* 0..1 */, reward: { wallet?, amount?, unlock?, decoration? } }`. Logic in `src/sim/goals.ts`. Saves store goal ids and progress, never functions.
-- The fix card ranks problems by `affectedPeople × severity` once a game month. Each problem kind has `{ overlay, tool, textKey }`. Chapter 2 sets the weights.
+- `GoalDef` in `src/data/goalDefs.ts` (chapter 7's name, so it doesn't share a name with the logic file): `{ id, kind, textKey, check: (s: State) => number /* 0..1 */, reward: { wallet?, amount?, unlock?, decoration? } }`. Logic in `src/sim/goals.ts`. Saves store goal ids and progress, never functions.
+- The fix card scores problems every game day by `affectedPeople × severity × age`. The card shown changes only at payday and at mid-month, or at once when its problem is solved, so the water card can arrive at 4:30 (chapter 2). Each problem kind has `{ overlay, tool, textKey }`. Chapter 2 sets the weights.
 
 ## 6. Timers and pacing
 
@@ -346,10 +349,11 @@ Swiping shows the next two problems. When nothing is wrong it says something che
 | Your business being built | 5 s (chai stall) to 30 s (mall) |
 | A Metro station | 20 s |
 | A landmark | 1–2 game months (1–2 minutes) |
+| Roads and city services (power, water, schools, clinics, police and the rest) | No timer: they work at once, even while paused |
 | Payday | Every game month (60 s) |
 | A featured festival | One season (3 game months, 3 minutes) |
 
-**Game speed:** pause, ×1, ×2 and ×3, free and always there. Fast-forward speeds up everything, including build timers, so a skip button has no reason to exist.
+**Game speed:** pause, ×1, ×2 and ×3, free and always there. ×1, ×2 and ×3 run 10, 20 and 30 fixed ticks a second, so fast-forward speeds up everything, including build timers, and a skip button has no reason to exist. While paused you can still build: things with a timer wait as plots and finish when the game runs again (chapter 7).
 
 **Earnings while you're away:** only your businesses earn. The city is paused, so taxes, upkeep, salary and interest don't run, and nothing decays, burns or floods. The research suggested "50% rate for up to 8 hours", but that assumed real-time money; with 60-second months it would pay 240 months of profit. Instead, **you get about 1.5 months of your average profit for each hour away, up to 8 hours.** A night away pays about 12 months, roughly one good session: a nice welcome back, never better than playing. The card shows from 10 minutes away.
 
@@ -365,7 +369,7 @@ Swiping shows the next two problems. When nothing is wrong it says something che
 - `src/sim/calendar.ts`: months, seasons, the festival table above, the featured rotation, Ramzan's slide, and the year-1 drizzle-only rule. A Vitest test checks it yields the months the tables in this chapter claim.
 - `src/sim/offline.ts`: elapsed time clamped to 0–8 hours, negative clock jumps ignored. Store `lastSeenAt` on every autosave, on `visibilitychange` and on `pagehide`, because iPhone Safari can close a hidden tab without warning.
 - Cap the frame step (at most 0.25 s of simulation per frame) so a long absence is handled only by `offline.ts`, never as a catch-up burst.
-- Speeds `[0, 1, 2, 3]` multiply the simulation step (chapter 7). Payday coins come from at most 3 businesses as pooled sprites (chapter 3 sets the effects budget).
+- Speeds `[0, 1, 2, 3]` run 0, 1, 2 or 3 times as many fixed 100 ms ticks, never a longer tick, so results never depend on speed (chapter 7). Payday coins come from at most 3 businesses as pooled sprites (chapter 3 sets the effects budget).
 - Safari may delete a website's saved data after 7 days without a visit (not confirmed yet). Chapters 5 and 7 handle save export and the "Add to Home Screen" hint.
 
 ## 7. Failure and difficulty
@@ -404,7 +408,7 @@ Swiping shows the next two problems. When nothing is wrong it says something che
 | 9 | Monsoon and lakes | Drizzle in year 1; floods from Town; history chapter 3 | The signature yearly challenge | Hyderabad layer |
 | 10 | Eras, 1591 to today | Five history chapters | Mid-term goals and styles | Hyderabad layer |
 | 11 | Landmarks that do something | Charminar ~30 min, Golconda ~2 h | Links mayor and owner through tourists | Hyderabad layer |
-| 12 | Festivals | Sankranti at minute 0; one featured each year | Rhythm and charm, no fear of missing out | Hyderabad layer |
+| 12 | Festivals | Sankranti welcome kites at minute 0; one featured each year from year 2 | Rhythm and charm, no fear of missing out | Hyderabad layer |
 | 13 | Autos, buses, MMTS, Metro | Autos from start; buses at Town; MMTS at City; Metro at ₹10 crore | A problem, then a fix you own | Hyderabad layer |
 | 14 | Thought bubbles | Minute 1 | Feedback with a face | Charm |
 | 15 | Friendly advisor | Minute 0 | Teaches through small tasks | Charm |
@@ -438,7 +442,7 @@ Swiping shows the next two problems. When nothing is wrong it says something che
 
 ### For the builder
 
-The save must hold: `formatVersion`, `mode`, `difficulty`, calendar month, random-number state, tile layers, both wallets, owned businesses with per-type purchase counts, stakes, loans, the `unlocked` set (so celebrations don't repeat after loading), goal progress and pinned goals, chapter stars, and `lastSeenAt`.
+The save must hold: `formatVersion`, `mode`, `difficulty`, calendar month, random-number state, tile layers, both wallets, owned businesses with per-type purchase counts, stakes, loans, the `unlocked` list (a sorted array of ids, chapter 7, so celebrations don't repeat after loading), goal progress and pinned goals, chapter stars, and `lastSeenAt`.
 
 ## 10. Decisions for the owner
 
@@ -484,7 +488,7 @@ The save must hold: `formatVersion`, `mode`, `difficulty`, calendar month, rando
 | Sankranti kites in mid-January; Bonalu in Ashada; Bathukamma on lakes during Navratri | Corrected: Bonalu is about July, not July to August | [Incredible India: Kite Festival](https://www.incredibleindia.gov.in/en/festivals-and-events/telangana/international-kite-sweet-festival), [Incredible India: Bonalu](https://www.incredibleindia.gov.in/en/festivals-and-events/telangana/bonalu), [Telangana Tourism: Bathukamma](https://telanganatourism.gov.in/bathukamma/about-bathukamma.html) |
 | Ganesh immersion falls about September | Not confirmed yet | – |
 | Ramzan's dates slide earlier through the solar year | Not confirmed yet (general knowledge) | – |
-| The Nizams' rule of Hyderabad dates from the 1700s | Not confirmed yet; the card says "1700s", not 1724 | – |
+| The Nizams' rule of Hyderabad dates from 1724 | Confirmed in chapter 8, which owns history: "From 1724 the Nizams ruled the region on their own" | [Chapter 8](08-the-hyderabad-layer.md) |
 | "Hau", "nakko" and "kaiku" mean yes, no and why in Dakhni | Confirmed | [Hyderabad History Project](https://medium.com/@hyderabadhistoryproject/not-urdu-not-hyderabadi-hindi-it-s-dakhni-understanding-our-spoken-language-7520ff4ced06) |
 | Irani cafés and "Ek pauna, do biscoot" | Confirmed; the phrase is fading, so it's a nostalgic touch | [The News Minute](https://www.thenewsminute.com/article/ek-pauna-do-biscoot-why-hyderabads-irani-cafes-are-disappearing-115625) |
 | Hyderabad's Metro is elevated and opened in November 2017 | Confirmed | [L&T Metro Rail](https://www.ltmetro.in/media/36018/press-release-29th-november-2017-honourable-prime-minister-narendra-modi-flags-off-hyderabad-metro-rail-operations-commence.pdf) |
@@ -513,6 +517,7 @@ The save must hold: `formatVersion`, `mode`, `difficulty`, calendar month, rando
 - The walk-through numbers now add up (₹3,900 profit, ₹390 tax, ₹3,510 to the Tijori). The early salary is smaller than the stall's profit, and the mayor's tax sliders appear at Village tier.
 - Formulas moved to chapter 2. The builder boxes keep data shapes and rules: rounding, no salary while the budget is in the red, undo since the last payday, the save fields, and iPhone pause handling.
 - A first complete loop that ends at the mall was added. Features 18 to 21 are marked "Later", history styles are cut to two on landmarks and public buildings, and titles are neutral.
+- Updated on 24 December 2026 to match chapters 2, 7 and 8: speeds run more fixed ticks, roads and services have no timer while things with one wait as plots when paused, the calendar starts after the first home finishes, year 1's Sankranti is a welcome only, Ramzan nights comes at about 0:40, history chapter 2 waits 15 months after history chapter 1, Ganesh immersion never dirties the lake, goals 10, 11, 13, 14 and 17 follow chapters 2 and 8 with one shared festival reward, the Metro rung also accepts 40 busy tiles, tram stops count for Transport, the fix card refreshes at payday and mid-month, later businesses pay back slowly at their rung, the lake promenade is a park, and the goals data file is `goalDefs.ts`.
 
 ## Sources
 
