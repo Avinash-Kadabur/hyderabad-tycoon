@@ -82,7 +82,7 @@ Nobody reads a manual. The advisor gives one small task at a time, and each tool
 **Portrait first.** People hold phones upright, with a hand free. A web page can't force portrait, though:
 - iPhone Safari has no orientation lock;
 - Android allows one only in full screen;
-- iPhone is reported to ignore the Home Screen manifest's portrait setting (not confirmed yet).
+- iPhone is reported to ignore the Home Screen manifest's portrait setting (reported, but no official source found).
 
 So sideways phones and computers get a wide layout (decision 2).
 
@@ -551,7 +551,7 @@ Chapter 7 saves after every ✓, at payday and when you leave. What you see:
 - (B) Always while you're learning. Afterwards, strokes under ₹20,000 build when you lift your finger, with undo as the safety net.
 - (C) Never: everything builds when you lift your finger, and undo fixes mistakes.
 
-*Recommended: A as the default, with B as a later switch in Settings.* Missing undo and building by accident are the most common complaints about phone city builders (a research note, not confirmed yet), and one extra tap is cheap.
+*Recommended: A as the default, with B as a later switch in Settings.* Missing undo and building by accident are the most common complaints about phone city builders (from reviews of one game, so not a proven pattern), and one extra tap is cheap.
 
 **Decision 2: What happens when a phone is turned sideways?**
 - (A) Nothing special: the upright layout sits in the middle, with map on both sides.
@@ -584,19 +584,19 @@ Chapter 7 saves after every ✓, at payday and when you leave. What you see:
 | `touch-action: none` and `manipulation` stop the browser's own pan, zoom and double-tap zoom | Confirmed (`none` works from iOS 13) | [MDN data](https://bcd.developer.mozilla.org/bcd/api/v0/current/css.properties.touch-action.json), [WebKit](https://webkit.org/blog/5610/more-responsive-tapping-on-ios/), [Chrome](https://developer.chrome.com/blog/300ms-tap-delay-gone-away) |
 | `overscroll-behavior: none` stops pull-to-refresh | Corrected: Safari supports it only partly, and it has no effect on a page with nothing to scroll | [MDN data](https://bcd.developer.mozilla.org/bcd/api/v0/current/css.properties.overscroll-behavior.json) |
 | iPhone Safari has no install prompt; Android Chrome fires `beforeinstallprompt` | Confirmed | [MDN](https://developer.mozilla.org/en-US/docs/Web/API/Window/beforeinstallprompt_event) |
-| Safari clears a site's storage after 7 days of Safari use without the player interacting with the site, but not a Home Screen app's | Confirmed, with tighter wording: only days on which Safari is used count, and visiting without interacting doesn't reset the clock. It covers IndexedDB, LocalStorage, SessionStorage, media keys and service worker registrations and caches. Home Screen web apps have their own count of days of use, and WebKit doesn't expect their first-party data to be deleted. Chapter 1 still says "not confirmed yet" and should be updated to match | [WebKit blog: Full Third-Party Cookie Blocking and More](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/) |
+| Safari clears a site's storage after 7 days of Safari use without the player interacting with the site, but not a Home Screen app's | Confirmed, with tighter wording: only days on which Safari is used count, and visiting without interacting doesn't reset the clock. It covers IndexedDB, LocalStorage, SessionStorage, media keys and service worker registrations and caches. Home Screen web apps have their own count of days of use, and WebKit doesn't expect their first-party data to be deleted. Chapter 1 now matches | [WebKit blog: Full Third-Party Cookie Blocking and More](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/) |
 | Vibration works in Chrome for Android but not in iPhone Safari | Confirmed. It needs a tap first, and Firefox for Android says yes without buzzing | [MDN](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/vibrate) |
 | Chrome skips history entries added without a tap | Corrected: a single push without a tap makes all of the page's entries skippable, and back may then close the tab | [Chromium](https://chromium.googlesource.com/chromium/src/+/127.0.6533.99/docs/history_manipulation_intervention.md) |
 | A web page can't lock portrait on iPhone | Confirmed | [MDN data](https://bcd.developer.mozilla.org/bcd/api/v0/current/api.ScreenOrientation.lock.json) |
-| iPhone ignores the manifest's orientation setting | Not confirmed yet | [MDN](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest/Reference/orientation), [forum](https://meta.discourse.org/t/any-way-to-set-orientation-in-manifest-webmanifest-to-portrait/181948?tl=en) |
+| iPhone ignores the manifest's orientation setting | Still not confirmed (searched 25 December 2026): MDN says support varies by device and gives no iOS answer | [MDN](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest/Reference/orientation), [forum](https://meta.discourse.org/t/any-way-to-set-orientation-in-manifest-webmanifest-to-portrait/181948?tl=en) |
 | The Okabe-Ito colours stay distinct for colour-blind players | Confirmed. Test them blended at 55% over the ground | [Okabe and Ito](https://jfly.uni-koeln.de/color/) |
 | Sharing and copying need a tap | Corrected: sharing needs one in every browser, not just Safari; check `canShare({ files })` first | [MDN](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/share), [WebKit](https://webkit.org/blog/10855/async-clipboard-api/) |
 | Sound can start only after a tap | Corrected: a safe rule, though Chrome sometimes allows sound earlier | [Chrome](https://developer.chrome.com/blog/autoplay) |
 | A tile is about 31 CSS px wide at step 1's default zoom | Confirmed in the code: 31.2 px on a 390 px phone, 28.8 px on a 360 px one | Step 1's `config.ts` and `CityScene.ts` |
 | UI text grows about 40% in translation | Corrected: strings under 10 letters often grow to 200 to 300% | [W3C](https://www.w3.org/International/articles/article-text-size) |
-| Asking players to rotate the phone makes many leave | Not confirmed yet, so dropped from the text | [Poki](https://developers.poki.com/guide/easy-access) |
+| Asking players to rotate the phone makes many leave | Still not confirmed (searched 25 December 2026), so dropped from the text; Poki only says portrait games see more players start playing | [Poki](https://developers.poki.com/guide/easy-access) |
 | A factory game found that tips shown once were "rarely read" | Confirmed; its fix was a tips window you can reopen | [Factorio FFF #208](https://factorio.com/blog/post/fff-208) |
-| Missing undo and accidental placement are the top complaints about phone city builders | Not confirmed yet (from a research note) | [Controls note](../../research/topics/controls-app-stores-and-sound.md) |
+| Missing undo and accidental placement are the top complaints about phone city builders | Still not confirmed (searched 25 December 2026): only reviews of one game, Pocket City, mention missing undo | [Controls note](../../research/topics/controls-app-stores-and-sound.md) |
 | Playwright's touchscreen can only tap | Confirmed | [Playwright](https://playwright.dev/docs/api/class-touchscreen) |
 | WCAG 2.2 asks for 24 px targets (level AA) and 4.5 to 1 contrast | Confirmed | [W3C](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html) |
 
@@ -609,6 +609,7 @@ Chapter 7 saves after every ✓, at payday and when you leave. What you see:
 - **Agreement with chapters 1, 3, 7 and 8:** goals from 0:15, chapter 1's 3:00 lesson on the two wallets, the language picker on the first screen, sales that can be undone, a cream "Protected" outline instead of gold, the Landmarks tab arriving with the bridge goal, and chapter 7's save screens and button names. The fix card's ‹ › buttons openly replace chapter 1's swipe for now.
 - **Flagged for other chapters:** a fixed rule for suggesting Low (chapters 3 and 7), proposed commands and `pick.ts` (chapter 7), and what deleting a line refunds (chapter 2).
 - **Cheaper to build:** single-texture colour maps, a dark-layer underground view, a separate icon sheet for HTML, pooled ghost sprites, a back stack that stays in sync, and an order in which each piece arrives.
+- **Follows chapter 9's accepted review proposals (25 December 2026):** Settings gets an **Always day** switch, which keeps the light at day (built in step 6, shown in Settings from step 7), and nights never get darker than a set limit, so the city stays readable. Step 6 sets the exact limit.
 
 ## Sources
 

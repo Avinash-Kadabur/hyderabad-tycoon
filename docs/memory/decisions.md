@@ -115,7 +115,7 @@ Made on 25 December 2026, after reading `PLAN.md`:
   test, cuts kept ready in case 1.0 runs long, easier art work (models as scripts, Claude checks its own renders,
   a gallery page for approving pictures on the phone, test cities), smoother motion on cheap phones, and the
   smaller ideas (an "Always day" setting, all music styles loaded once on High, reviewers' work in about six
-  rounds). Each is sized and added to chapter 9 before the step that needs it. **Not chosen:** bringing people
+  rounds). All six are now in chapter 9's steps. **Not chosen:** bringing people
   and autos forward to step 4. See [plan/PLAN.md](plan/PLAN.md).
 
 ## Proposed by the research (to confirm in the plan)

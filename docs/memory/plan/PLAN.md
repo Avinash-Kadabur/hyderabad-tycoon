@@ -22,7 +22,7 @@ Start with "The game in one page": the whole game in about five minutes. Then re
 
 **The first complete loop.** Version 1.0 plays for about 2 hours 45 minutes, from a green plain to ₹1 crore and your mall. It uses the Mohalla, Village and Town tiers, simple city buses, three landmarks (Charminar, Golconda Fort and Chowmahalla Palace) and all five festivals. You chose a lean 1.0, and you and your friends test it before more is added. The full game then goes on to Mahanagar, the Metro and the airport. It stays web only until the full game is released, and then becomes phone apps.
 
-**How long it takes to make.** A **session** is about 3 hours of working with Claude. The new look goes live after about 24 to 35 sessions. Version 1.0 comes after 143 to 231 sessions: about 1 to 1½ years at three sessions a week, or 2¾ to 4½ years at one. Everything takes 234 to 385 sessions. Version 1.0 is the real finish line; everything after it is a bonus.
+**How long it takes to make.** A **session** is about 3 hours of working with Claude. The new look goes live after about 26 to 40 sessions. Version 1.0 comes after 145 to 239 sessions: about 1 to 1½ years at three sessions a week, or 2¾ to 4½ years at one. You and your friends then test it, which takes 3 to 7 more sessions. Everything takes 239 to 400 sessions. Version 1.0 is the real finish line; everything after it is a bonus.
 
 ## How you play
 
@@ -234,7 +234,7 @@ The style rules:
 
 Blender, a free 3D program, "photographs" (renders) each model from the game's exact isometric angle, with the soft light already painted in. The phone then only shows flat pictures, called **sprites**, which are the cheapest thing it can draw. The free **CC0** model kits (anyone may use them for anything, with no credit needed) are KayKit City Builder Bits (its free tier) and Kenney's City Kit Roads, City Kit Suburban and Car Kit; Kenney's other city kits join once their bundled licence file says CC0. Quaternius is left out, because its licence now forbids sharing the model files and our repository is public. Scripts recolour every model, render them all and pack them into **texture atlases** (big images that hold many small pictures).
 
-The kits look mostly Western, and there is no free auto or Charminar. So Claude builds most Hyderabad buildings with Blender scripts that place boxes, arches and domes in code, and you review every picture. No AI image or 3D generator is ever used. **The art test** (step 0) comes first: about 10 pictures to judge on your phone, including one home in two styles, "soft toy" and "detailed miniature" (the default). Version 1.0 needs about 320 pictures.
+The kits look mostly Western, and there is no free auto or Charminar. So Claude builds most Hyderabad buildings with Blender scripts that place boxes, arches and domes in code, and you review every picture. No AI image or 3D generator is ever used. **The art test** (step 0) comes first: about 10 pictures to judge on your phone, including one home in two styles, "soft toy" and "detailed miniature" (the default). It also tries the three pictures hardest to make by script, an auto, a walking person and a quick first Charminar, and records the hours. Version 1.0 needs about 320 pictures.
 
 ### Buildings and landmarks
 
@@ -246,14 +246,14 @@ The kits look mostly Western, and there is no free auto or Charminar. So Claude 
 
 ### Day, night, weather and a nicer city
 
-- **Day and night:** sprites are tinted warm at dawn, orange-pink at dusk and deep blue at night, while lit windows glow. The sky runs slower than the calendar on purpose: one sunrise-to-night cycle per game month (60 seconds), so each payday gets a dawn and you actually see the night. Night lasts about 20 seconds.
+- **Day and night:** sprites are tinted warm at dawn, orange-pink at dusk and deep blue at night, while lit windows glow. The sky runs slower than the calendar on purpose: one sunrise-to-night cycle per game month (60 seconds), so each payday gets a dawn and you actually see the night. Night lasts about 20 seconds, and never gets too dark to play. An **Always day** setting keeps the light at day.
 - **Weather and seasons:** in the monsoon, colours turn cooler and greyer, rain falls and puddles form. In summer the gulmohars flower red, and festivals add lights, torans and kites.
 - **The city looks nicer the better you run it.** **Tired** tiles (pleasantness 0 to 30) show faded paint, potholes and a murky lake. **Lovely** ones (70 to 100) show flower beds, bigger trees, a clear lake with birds and more lit windows. Tired means "needs a coat of paint", never slums.
 - **Menus** keep the cream cards, plum ink and Baloo 2 font. Emoji go; build buttons show a small render of the real building, and Kenney's free CC0 Game Icons packs are the first choice for other icons. Main text is at least 16 px.
 
 ### Smooth on a cheap phone
 
-There are two quality settings. **High** is the default: 96-pixel tiles, about 76 MiB of graphics memory (a MiB is about a megabyte), at most 150 moving sprites and at most 8 MB of art to download. **Low** suits older or cheaper phones: 64-pixel tiles, about 22 MiB, at most 50 moving sprites and 3 MB of art. Frames a second (fps) is how many pictures the screen shows each second: High runs at 60 while you touch or something moves, and 30 otherwise; Low always runs at 30.
+There are two quality settings. **High** is the default: 96-pixel tiles, about 76 MiB of graphics memory (a MiB is about a megabyte), at most 150 moving sprites and at most 8 MB of art to download. **Low** suits older or cheaper phones: 64-pixel tiles, about 22 MiB, at most 50 moving sprites and 3 MB of art. Frames a second (fps) is how many pictures the screen shows each second: High runs at 60 while you touch or something moves, and 30 otherwise; Low always runs at 30. On a screen that refreshes 90 times a second, 60 comes out uneven, so the game picks a rate that suits the screen (45 there, for example): a steady 30 is better than an uneven 50.
 
 A phone that reports 2 GB of memory or less starts on Low. Phones round this number, so a 3 GB Android phone may report 2 and start on Low too; iPhones don't report it and start on High. The cheap Android test phone must pass on Low, and the iPhone on High.
 
@@ -323,7 +323,7 @@ The **fix card** starts as a pill on the map's corner. When a new worst problem 
 
 The tutorial is the first 10 minutes shown under "How you play". Maina gives one task at a time, and each tool appears only when you need it. A step counts as done when the city shows it, so doing it your own way counts, and nothing ever blocks the map. Big moments come one card at a time: at ₹1 lakh, the confetti, then the story cards, then (on iPhone Safari) the Home Screen card. A link on the first screen, "I've played city games before", opens all of Mohalla at once, and every lesson stays in a **Tips** window.
 
-Settings covers graphics, three sound sliders with **Mute all** and the music style, "Play sound when my iPhone is on silent" (off by default), language, vibration (Android only), reduced motion, text size up to 130%, extra patterns on the colour maps, and how chatty the advisor and the bubbles are. The game saves after every ✓, at payday and when you leave. You can keep up to 3 cities, and **Save a copy** makes a small file you can keep or send to yourself on WhatsApp.
+Settings covers graphics, **Always day**, three sound sliders with **Mute all** and the music style, "Play sound when my iPhone is on silent" (off by default), language, vibration (Android only), reduced motion, text size up to 130%, extra patterns on the colour maps, and how chatty the advisor and the bubbles are. The game saves after every ✓, at payday and when you leave. You can keep up to 3 cities, and **Save a copy** makes a small file you can keep or send to yourself on WhatsApp.
 
 ### What you hear
 
@@ -489,32 +489,33 @@ People and vehicles are all new; step 1 has none. For the details, see [chapter 
 
 The roadmap turns chapters 1 to 8 into one ordered list of steps to the full game. Every step is playable and nicer than the last, and the live game keeps working the whole time. A **session** is about 3 hours of working with Claude (one cut short by usage limits counts as half). A **flag** is a switch in the code that hides a half-built feature. A **release** ends a step: its flags are switched on and its version number goes live.
 
-> **When does it start looking nicer?** You first see the new look on test pages in step 0, after about 4 to 6 sessions. The live game gets it at the end of step 3, after 24 to 35 sessions (6 to 8 months at one session a week). Little people and vehicles arrive at the end of step 12, about 93 to 146 sessions in (roughly 1¾ to 2¾ years at one session a week). Until then the streets grow and earn, but nobody walks them. Decisions lists a proposal to bring some people sooner.
+> **When does it start looking nicer?** You first see the new look on test pages in step 0, after about 5 to 8 sessions. The live game gets it at the end of step 3, after 26 to 40 sessions (6 to 9 months at one session a week). Little people and vehicles arrive at the end of step 12, about 95 to 152 sessions in (roughly 1¾ to 3 years at one session a week). Until then the streets grow and earn, but nobody walks them. You decided not to bring them sooner, but step 0's test pages already show you one auto and one walking person.
 
 ### The plain picture
 
-Step 1 is the game that's live today. Before step 2 comes a quick test called step 0, whose test pages go out as version 0.1.1, a small update to step 1. Then steps 2 to 29 follow, in five phases:
+Step 1 is the game that's live today. Before step 2 comes a quick test called step 0, whose test pages go out as version 0.1.1, a small update to step 1. Then steps 2 to 29 follow, in five phases. After step 18 comes **the 1.0 test**, a stage with no step number of its own, so the later step numbers stay the same:
 
 ```
- Prove it | First ten minutes | First complete loop | Full game   | Extras
- step 0   | steps 2-7         | steps 8-18 = 1.0    | steps 19-27 | 28-29
- 4-6      | 49-73             | 90-152              | 82-138      | 9-16   sessions
+ Prove it | First ten minutes | First complete loop       | Full game   | Extras
+ step 0   | steps 2-7         | steps 8-18 = 1.0, 1.0 test | steps 19-27 | 28-29
+ 5-8      | 50-77             | 93-161                     | 82-138      | 9-16   sessions
 ```
 
-**How long it takes:** about 234 to 385 sessions, roughly 40% art, 15% sound and music, and the rest code. Your own time comes on top: about 110 to 165 hours, 75 to 110 of them before 1.0.
+**How long it takes:** about 239 to 400 sessions, roughly 40% art, 15% sound and music, and the rest code. Your own time comes on top: about 115 to 175 hours, 75 to 110 of them before 1.0 and 6 to 10 more in the 1.0 test.
 
 | Milestone | Sessions | 1 a week | 2 a week | 3 a week |
 |---|---|---|---|---|
-| The new look goes live (step 3) | 24–35 | 6–8 months | 3–4 months | 2–3 months |
-| The first ten minutes (step 7) | 53–79 | 12–18 months | 6–9 months | 4–6 months |
-| Version 1.0 (step 18) | 143–231 | 2¾–4½ years | 1½–2¼ years | 1–1½ years |
-| Everything (step 29) | 234–385 | 4½–7½ years | 2¼–3¾ years | 1½–2½ years |
+| The new look goes live (step 3) | 26–40 | 6–9 months | 3–5 months | 2–3 months |
+| The first ten minutes (step 7) | 55–85 | 13–20 months | 6–10 months | 4–7 months |
+| Version 1.0 (step 18) | 145–239 | 2¾–4½ years | 1½–2¼ years | 1–1½ years |
+| Version 1.0 tested (the 1.0 test) | 148–246 | 2¾–4¾ years | 1½–2½ years | 1–1½ years |
+| Everything (step 29) | 239–400 | 4½–7¾ years | 2¼–3¾ years | 1½–2½ years |
 
-The full game is a multi-year hobby. **Version 1.0 is the real finish line;** everything after it is a bonus that can be reshaped. We estimate again after steps 3 and 8. There are two go or no-go checkpoints, where the plan can be reshaped if the game isn't fun: after step 7's newcomer playtest (someone new plays while you watch, without helping), and after step 8.
+The full game is a multi-year hobby. **Version 1.0 is the real finish line;** everything after it is a bonus that can be reshaped. The 1.0 test also waits a few weeks while your friends play. We estimate again after steps 3 and 8, and once more in the 1.0 test. There are three go or no-go checkpoints, where the plan can be reshaped if the game isn't fun: after step 7's newcomer playtest (someone new plays while you watch, without helping), after step 8, and at the end of the 1.0 test.
 
 ### Step 0: the spike
 
-A spike is a quick, rough test that answers a risky question. Step 0 takes 4 to 6 sessions and adds only test pages: about 10 rendered pictures, sound on real phones, and technical risks such as whether a save made as you leave really reaches an iPhone's storage. You answer three questions: is it much nicer, is it still cute, does it feel like Hyderabad? Then you pick the style, the light, the palette and how tall landmarks are drawn. It passes if you say yes three times, leaving the game loses at most 2 seconds of play in 10 tries out of 10, sound plays from the first tap, and the memory test never kills the page.
+A spike is a quick, rough test that answers a risky question. Step 0 takes 5 to 8 sessions and adds only test pages: about 10 rendered pictures, plus an auto, a walking person and a quick first Charminar to time the hardest pictures; sound on real phones; how smoothly each phone's screen shows the frames; and technical risks such as whether a save made as you leave really reaches an iPhone's storage. You answer three questions: is it much nicer, is it still cute, does it feel like Hyderabad? Then you pick the style, the light, the palette and how tall landmarks are drawn. It passes if you say yes three times, leaving the game loses at most 2 seconds of play in 10 tries out of 10, sound plays from the first tap, and the memory test never kills the page.
 
 ### Every step at a glance
 
@@ -522,12 +523,12 @@ Before 1.0, step N is version 0.N.0. You play every step on the cheap Android ph
 
 | Step | Name | Sessions | At the end, you can… |
 |---|---|---|---|
-| 0 | The spike | 4–6 | judge the look; pick style, light, palette, landmark height |
+| 0 | The spike | 5–8 | judge the look and the three hardest pictures; pick style, light, palette, landmark height |
 | 2 | Same game, new engine | 8–12 | play step 1's game with ✓, undo, speeds and saving |
-| 3 | The new look | 12–17 | play the same game with real pictures |
+| 3 | The new look | 13–20 | play the same game with real pictures; approve pictures in a gallery page on your phone |
 | 4 | A street that lives | 9–13 | play to the first payday and your chai stall; judge the music sketches |
 | 5 | Water and the fix card | 8–12 | play the first ten minutes, without Maina, to ₹1 lakh |
-| 6 | Day, night and safe saving | 5–8 | see nights; keep your city on the Home Screen |
+| 6 | Day, night and safe saving | 5–9 | see nights; keep your city on the Home Screen |
 | 7 | Maina teaches | 7–11 | play the first ten minutes as designed; go or no-go |
 | 8 | Village life | 8–15 | play to about 25 minutes; go or no-go |
 | 9 | The city sounds alive | 10–15 | hear those 25 minutes with sound and music |
@@ -537,9 +538,10 @@ Before 1.0, step N is version 0.N.0. You play every step on the cheap Android ph
 | 13 | The Charminar and the bridge | 11–19 | play to about 1 hour 15, with tourists |
 | 14 | Pearls and palaces | 11–17 | open history chapter 2 |
 | 15 | Five festivals | 9–14 | play a festival year |
-| 16 | Town | 6–11 | play to about 1 hour 30; take and repay a bond |
+| 16 | Town | 6–12 | play to about 1 hour 30; take and repay a bond |
 | 17 | City buses and the first towers | 6–11 | play to about 2 hours 20; tap out a bus line |
-| 18 | The Great Rain and Crorepati | 7–13 | play to the mall: **version 1.0** |
+| 18 | The Great Rain and Crorepati | 7–14 | play to the mall: **version 1.0** |
+| – | The 1.0 test | 3–7 | play the whole loop with friends; go or no-go; steps 19 to 29 re-planned |
 | 19 | The heritage city | 12–20 | **share the game widely (1.1)** |
 | 20 | Photos, free-build and offline | 6–10 | share a photo |
 | 21 | Tombs and the High Court | 6–11 | review two landmarks |
@@ -551,6 +553,7 @@ Before 1.0, step N is version 0.N.0. You play every step on the cheap Android ph
 | 27 | Mahanagar | 12–18 | buy your airport stake; play the full game |
 | 28 | Challenges | 4–7 | try three challenges |
 | 29 | Telugu and Hindi | 5–9 | play in Telugu and Hindi |
+| | **Total** | **239–400** | |
 
 ### The first complete loop: version 1.0
 
@@ -562,11 +565,11 @@ Step 18 is version 1.0. It plays for about 2 hours 45 minutes, up to the mall at
 
 Your businesses have made-up names: the chai stall, Pauna Point (step 4); the tiffin centre, Idli Junction (step 5); the Irani café, Café Shirin (step 8); the biryani restaurant, Dum Dastarkhwan (step 10); the cinema, Chandni Talkies (step 16); and Hotel Musi View and the mall, Moti Galleria (step 18).
 
-Version 1.0 has every must-have feature except hospitals and fire stations, which arrive in step 22 (yours to confirm; see Decisions). At 1.0, 5 to 10 people play the first hour without help, including Hyderabadis of different languages and communities, and answer one question: "Does this feel like our city, and is anything off?" Then you and your friends test 1.0, and your reviews shape what changes or comes back after it. Chapter 9 doesn't yet give that testing its own stage or sessions; Decisions proposes one.
+Version 1.0 has every must-have feature except hospitals and fire stations, which arrive in step 22 (yours to confirm; see Decisions). At 1.0, 5 to 10 people play the first hour without help, including Hyderabadis of different languages and communities, and answer one question: "Does this feel like our city, and is anything off?" Then comes **the 1.0 test** (3 to 7 sessions, and about 6 to 10 hours of your time). You and your friends play the whole loop, and Claude turns your notes into small fixes (1.0.1, 1.0.2 and so on). Then steps 19 to 29 are re-planned with what you learnt. It is the third go or no-go checkpoint: if the whole loop isn't fun, we reshape what comes next before adding more.
 
 ### One merged order for art, sound and content
 
-**Art** comes after the new systems, so the new drawing is written once, in order of what you see most: ground, roads and homes first, then what the tutorial shows, then people and vehicles, with seasonal and late things last. Version 1.0 needs about 320 pictures in 51 to 90 art sessions; the whole game about 91 to 162.
+**Art** comes after the new systems, so the new drawing is written once, in order of what you see most: ground, roads and homes first, then what the tutorial shows, then people and vehicles, with seasonal and late things last. Version 1.0 needs about 320 pictures in 52 to 92 art sessions; the whole game about 92 to 165. From step 3, Claude checks its own renders first, and you approve pictures in a gallery page on your phone.
 
 **Sound** starts with phone checks in step 0. In step 4, Claude writes a 30-second sketch of each of the five music styles; you say keep, change or drop for each, and at least three must pass. The music then comes in five batches, about 46 minutes in all: Café and Cosy pieces in step 9 (about 11.5 minutes), Heritage and Folk in step 14 (about 11), the five festival pieces in step 15 (about 4.5), Modern in step 26 (about 5), and each style's third piece in step 27 (about 12). A few stings and history chapters 3 and 4's themes ship with their systems. Each batch ships only after you approve every piece by ear and the reviewers have ticked it.
 
@@ -575,12 +578,13 @@ Version 1.0 has every must-have feature except hospitals and fire stations, whic
 ### How each step is built and released
 
 - **The live game is always playable.** Every change is a small pull request (one proposed change), and the automatic checks run on every change. You play every change you can see, hear or touch before it goes live.
-- **Each step ends with a release:** a plain-English changelog, phone measurements, a full bot run and the reviewers' sign-off. Step 18 is 1.0.0, and each later step adds one to the middle number (step 19 is 1.1.0).
-- **The Hyderabadi reviewers** tick every step's words, names, cards, pictures and music. If they're slow, that content waits behind its flag and work moves on. Only the five festivals, the three places of worship, and Heritage with Folk must wait whole.
+- **Each step ends with a release:** a plain-English changelog, phone measurements, a full bot run and the reviewers' sign-off. Step 18 is 1.0.0, the 1.0 test's fixes are 1.0.1, 1.0.2 and so on, and each later step adds one to the middle number (step 19 is 1.1.0).
+- **The Hyderabadi reviewers** tick every step's words, names, cards, pictures and music, in about six rounds before 1.0 rather than a little at every step. A backup reviewer is named early. If they're slow, that content waits behind its flag and work moves on. Only the five festivals, the three places of worship, and Heritage with Folk must wait whole.
 
 ### Scope control
 
-- **If time runs short, delay in this order:** each style's third piece; express buses (keeping trams); flyovers and the stadium; challenges; Hindi after Telugu. Cutting any of the 21 features needs your OK. All of these come after 1.0, so none shortens the road to 1.0; Decisions proposes cuts before 1.0.
+- **If time runs short, delay in this order:** each style's third piece; express buses (keeping trams); flyovers and the stadium; challenges; Hindi after Telugu. Cutting any of the 21 features needs your OK. All of these come after 1.0, so none shortens the road to 1.0.
+- **Cuts kept ready before 1.0,** used only if a re-estimate comes out long, and you pick which: Chowmahalla and the bangle bazaar move to 1.1; one festival piece shared by all five festivals, each with its own sting; Heritage and Folk start with one piece each. Together they bring 1.0 about 5 to 9 sessions sooner. The work moves later rather than going, so the whole game's total stays the same.
 - **Never cut:** the respect rules and reviews; saving safety; the cheap-phone checks; all five festivals together, each with its 4 decorations; places of worship arriving in groups.
 - **Cuts later steps forbid:** the fixed map parts (step 2), the Low picture pack (step 3), parks (step 5), the biryani restaurant (step 10), lake cleanliness (step 11), floods (step 16) and Transport (step 17).
 
@@ -604,7 +608,7 @@ You accepted the recommended answer to each of these. They are sorted by when th
 
 - **Now, by step 3's release: who checks the Hyderabad content?** (chapter 8) Two Hyderabadi reviewers you know: ideally a Telugu speaker and a Dakhni or Urdu speaker, from more than one faith, with at least one woman.
 - **Step 0: how realistic should the city look?** (chapter 3) A detailed miniature, picked from real test pictures. You also pick the light (lower left or left), the palette, and how tall landmarks are drawn (default: chapter 8's 60 to 70% of true height).
-- **Step 0: should we buy test phones?** (chapter 7) One cheap Android phone with 3 GB (about ₹8,000 to ₹10,000 new, or ₹6,000 to ₹8,000 for an older or refurbished Redmi A-series; not confirmed yet), and a borrowed older iPhone, ideally an XR.
+- **Step 0: should we buy test phones?** (chapter 7) One cheap Android phone with 3 GB (about ₹8,000 to ₹10,000 new, checked on 25 December 2026; or ₹6,000 to ₹8,000 for an older or refurbished Redmi A-series, still not confirmed), and a borrowed older iPhone, ideally an XR.
 - **Step 2: should every build wait for a ✓ tap?** (chapter 5) Yes, always; a switch in Settings can later let small strokes build as soon as you lift your finger.
 - **Once work starts: may changes nobody can see, hear or touch (tests, tools, notes) go live once their checks pass, without you playing them first?** (chapter 9) Yes, with a short note for you.
 - **Step 4: how hands-on are your businesses?** (chapter 1) **Light:** place, upgrade, pick a price level and tap the odd special. *Medium* would add choosing staff and opening hours; *Deep* would add menus, prices per item and stock. Light keeps one-thumb play simple, and more depth can come later without breaking saves.
@@ -635,22 +639,22 @@ Chapter 9 settled these while merging the chapters' orders, and you can reverse 
 
 ### The reviews' proposals: decided on 25 December 2026
 
-The two reviews of this plan suggested changes the chapters don't include yet. You said yes to six and no to one ("People and autos sooner"). The six are accepted: Claude sizes each and adds it to chapter 9 before the step that needs it. The session totals above don't include them yet.
+The two reviews of this plan suggested seven changes. You said yes to six and no to one ("People and autos sooner"). The six are now in chapter 9, each sized and placed in the step that needs it, and the totals above include them. Together they add 5 to 15 sessions: the whole game goes from 234–385 to 239–400 sessions, and version 1.0 from 143–231 to 145–239.
 
-- **A 1.0 test stage.** Between steps 18 and 19, you and your friends play the whole loop, Claude turns your notes into small 1.0.x fixes, and then we re-plan steps 19 to 29. It would be a third go or no-go checkpoint, and puts your lean-1.0 decision into the roadmap.
+- **A 1.0 test stage.** Between steps 18 and 19, you and your friends play the whole loop, Claude turns your notes into small 1.0.x fixes, and then we re-plan steps 19 to 29. It is a third go or no-go checkpoint, and puts your lean-1.0 decision into the roadmap. **Added** as "the 1.0 test", a stage after step 18 with no step number of its own: 3 to 7 sessions and about 6 to 10 hours of your time.
 - **People and autos sooner.** Bring a couple of walker looks and the auto forward to step 4 as simple moving pictures, so the street really lives from step 4. **Not chosen:** chapter 9's order stays.
-- **An early art-risk test.** At step 0, or step 3 at the latest: one auto, one walking person and a quick first Charminar, seen on both phones, with the hours recorded. These are the hardest pictures to make by script.
-- **Cuts ready before 1.0,** in case the re-estimates come out long. The review's examples: Chowmahalla and the bangle bazaar move to 1.1; one festival piece shared by all five, each with its own sting; Heritage and Folk start with one piece each.
-- **Easier art work.** Keep every model as a readable script, so Claude can change it; have Claude check its own renders before you see them; add a gallery page for approving pictures on your phone; and add test cities that jump straight to Town or the Great Rain.
-- **Smoother motion.** Many cheap phones' screens refresh 90 times a second, where a 60 fps cap comes out uneven. Pick frame rates that suit each screen, prefer a steady 30 to an uneven 50, and test for shimmering detail while panning far out.
-- **Smaller ideas:** load all the music styles once on High instead of swapping them; keep nights from getting too dark and add an "Always day" setting; and batch the reviewers' work into about six rounds before 1.0, with a backup reviewer named early.
+- **An early art-risk test.** At step 0, or step 3 at the latest: one auto, one walking person and a quick first Charminar, seen on both phones, with the hours recorded. These are the hardest pictures to make by script. **Added** to step 0 (1 to 2 art sessions, about an hour of yours). The hours feed the re-estimate after step 3.
+- **Cuts ready before 1.0,** in case the re-estimates come out long. The review's examples: Chowmahalla and the bangle bazaar move to 1.1; one festival piece shared by all five, each with its own sting; Heritage and Folk start with one piece each. **Added** to chapter 9's scope control and steps 14 and 15. They cost nothing unless used; then 1.0 comes about 5 to 9 sessions sooner.
+- **Easier art work.** Keep every model as a readable script, so Claude can change it; have Claude check its own renders before you see them; add a gallery page for approving pictures on your phone; and add test cities that jump straight to Town or the Great Rain. **Added:** the scripts, the render check and the gallery page in step 3 (1 to 2 sessions); the Town test city in step 16 and the Great Rain one in step 18 (up to 1 session each).
+- **Smoother motion.** Many cheap phones' screens refresh 90 times a second, where a 60 fps cap comes out uneven. Pick frame rates that suit each screen, prefer a steady 30 to an uneven 50, and test for shimmering detail while panning far out. **Added:** measured in step 0, built in step 3 (up to 1 session), and checked at every release.
+- **Smaller ideas:** load all the music styles once on High instead of swapping them; keep nights from getting too dark and add an "Always day" setting; and batch the reviewers' work into about six rounds before 1.0, with a backup reviewer named early. **Added:** the music loading in step 9 (no extra sessions); the nights and Always day in step 6, with the setting in Settings from step 7 (up to 1 session); the six review rounds and the backup reviewer in chapter 9's testing section and its list of what you need.
 
 ## Open points
 
 These are still open after chapter 9:
 
 - **Pictures with no step yet.** About 11 of chapter 3's pictures have no roadmap step: 6 of the 8 trees, 3 of the 4 boulder piles (including the balancing rock), the dry-grass tile and the big garden. Chapter 3's seasons (summer gulmohars and dry grass, winter haze) have no step either.
-- **Facts marked "not confirmed yet"** in the chapters still need checking, such as the test phone's price and the Telugu words for lake and pond. The 24 game notes in the research folder can also be fact-checked, optionally.
+- **17 facts still have no reliable source online.** They stay marked in the chapters (for example an older or refurbished test phone's price and some local music terms); check each again before the step that needs it. The 24 game notes in the research folder can also be fact-checked, optionally.
 - **A small difference between chapters**, to tidy when they are next edited: the whole game's art is roughly 230 to 520 hours in chapter 3 but 270 to 490 in chapter 9, and chapter 3 counts about 175 pictures in its first full version where chapter 9 counts about 320 for 1.0.
 
 ## The chapters

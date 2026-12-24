@@ -85,7 +85,7 @@ as recommendations):
 
 The plan's two reviewers made seven proposals (listed in [PLAN.md](PLAN.md)). On 25 December 2026 the owner
 accepted six and turned down one: people and autos stay where chapter 9 puts them, not in step 4. The six are
-sized and added to chapter 9 before the step that needs them.
+now in chapter 9's steps.
 
 Settled on 24 December 2026 by the plan's rule that the chapter owning a topic wins. The owner can reverse
 either:
@@ -117,15 +117,20 @@ The decided ones are also recorded in [../decisions.md](../decisions.md).
 
 ## Still to do
 
-1. Size the six review proposals the owner accepted on 25 December 2026 and add them to chapter 9's steps
-   ([PLAN.md](PLAN.md) lists them). The early art-risk test and the art-work helpers belong in step 0.
-2. Check the rest of the facts the chapters mark "not confirmed yet". `PLAN.md`'s check covered the 48 that the
-   plan relies on most.
-3. Fact-check the 24 game notes in [../research/games/](../research/games/). This is optional, because each
+1. Before each step, check again any of its facts still marked "Still not confirmed" (17 across the chapters,
+   all searched on 25 December 2026 without a reliable source).
+2. Fact-check the 24 game notes in [../research/games/](../research/games/). This is optional, because each
    chapter already checks the facts it relies on.
 
-Done on 25 December 2026: chapters 3 and 4 now follow the lean version 1.0 (two palettes, one model plus add-on
-props for every business but the chai stall, 3 landmarks, city buses in step 17 and festival crowds in step 19).
+Done on 25 December 2026:
+
+- Chapters 3 and 4 follow the lean version 1.0 (two palettes, one model plus add-on props for every business but
+  the chai stall, 3 landmarks, city buses in step 17 and festival crowds in step 19).
+- The six accepted review proposals are in chapter 9's steps, with chapters 5, 6 and 7 noting what follows. The
+  whole game is now about 239 to 400 sessions, version 1.0 about 145 to 239, and the owner's time about 117 to
+  175 hours.
+- Every fact the chapters marked "not confirmed yet" was checked: about 30 confirmed, 8 corrected, and 17 still
+  without a reliable source.
 
 ## Notes for the next chapters
 
@@ -155,8 +160,8 @@ props for every business but the chai stall, 3 landmarks, city buses in step 17 
   5 and 7).
 - There are no emergency vehicles: fire, police and clinics work through their reach (chapters 2 and 4).
 - Chapter 9 holds the build order: its steps merge every chapter's order of work.
-- Facts marked "not confirmed yet" in the chapters should be checked before the step that needs them. The 48
-  that `PLAN.md` relies on most were checked for it.
+- Facts marked "not confirmed yet" were all checked on 24 and 25 December 2026. The 17 left have no reliable
+  source online yet; check them again before the step that needs them.
 
 ## Small open points
 

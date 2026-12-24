@@ -217,7 +217,7 @@ That makes 60 lines, 58 of them in version 1.0: only "Our shop is being repaired
 
 ### Who she is
 
-**Maina is a common myna,** the brown bird with a glossy black head, yellow beak and yellow eye patch seen on walls and balconies all over the city. Mynas are the city's chatterboxes, always calling and squabbling on walls and wires, so a talkative one feels natural. She is round and toy-like, with big eyes, white wing flashes, a turquoise scarf (chapter 3 keeps marigold for things you own) and a tiny notebook. She is original, not based on any person or any other game's mascot. We don't use the state bird, the Indian roller (not confirmed yet), because it would count as state-symbol art under chapter 8's rules. Her name is decision 1.
+**Maina is a common myna,** the brown bird with a glossy black head, yellow beak and yellow eye patch seen on walls and balconies all over the city. Mynas are the city's chatterboxes, always calling and squabbling on walls and wires, so a talkative one feels natural. She is round and toy-like, with big eyes, white wing flashes, a turquoise scarf (chapter 3 keeps marigold for things you own) and a tiny notebook. She is original, not based on any person or any other game's mascot. We don't use the state bird, the Indian roller, because it would count as state-symbol art under chapter 8's rules. Her name is decision 1.
 
 Why a bird? She has no religion, caste or accent to get wrong. And she can **fly to the spot she is talking about**, which is how she teaches.
 - **Voice** (chapter 8): warm, gently funny, knows every lane. She calls you "Mayor", never scolds, and says "Shabaash!" and "Bhale!" about equally. She explains what people do, never religion. At most 2 short sentences.
@@ -329,7 +329,7 @@ Chapter 3 draws 9 vehicles in 4 directions. One of them, the express bus, moves 
 - On load, and whenever a line changes, vehicles start evenly spaced along their line. Each waits longer at stations where more people board.
 - **Buses and trams** crawl with the traffic in jams, for looks only. Chapter 2's rules don't slow bus service in jams (jams make people more likely to ride), and the game never claims otherwise.
 - **The Metro glides over the queues** on its deck. Underground stretches show as glowing capsules in the underground view.
-- **MMTS trains** cross the map from edge to edge. Road traffic waits at level crossings, with no fade-out while it waits. Our 3-car MMTS train is a game simplification; real trains are longer (not confirmed yet).
+- **MMTS trains** cross the map from edge to edge. Road traffic waits at level crossings, with no fade-out while it waits. Our 3-car MMTS train is a game simplification; real trains are longer (9 coaches, and 12 on newer sets).
 - **Waiting riders:** stations show one rider for every 300 regular riders, up to 6.
 
 **Planes** come more often as chapter 2's air travellers grow. They taxi, roll down the runway, lift off and climb away, with a shadow that stays on the ground and shrinks. There is never a crash.
@@ -510,8 +510,8 @@ Step 1 has no people or vehicles, so most of this chapter is new.
 ## 13. Decisions for the owner
 
 **Decision 1: What is the myna advisor called?**
-- (A) **Maina**, the bird's own name in Indian English, Hindi and Urdu, and also a girl's name (not confirmed yet).
-- (B) **Chinni**, a common Telugu pet name meaning "little one" (not confirmed yet).
+- (A) **Maina**, the bird's own name in Indian English, Hindi and Urdu, and also a girl's name.
+- (B) **Chinni**, a common Telugu pet name meaning "little one".
 - (C) **Chukki**, the draft's name: cute, but it is the Kannada form; the Telugu word is "chukka", which also has a slang meaning of a drop of liquor.
 - *Recommended: A, once the reviewers agree.* Everyone in Hyderabad understands it in every language, it says exactly what she is, and it ties her to no single language. "Tara" was dropped because it clashes with chapter 8's neighbourhood Tara Pet.
 
@@ -562,10 +562,10 @@ Step 1 has no people or vehicles, so most of this chapter is new.
 | Mirchi bajji is a favourite rainy-day snack | Confirmed (food features) | [Telangana Today](https://telanganatoday.com/yummy-street-treats-for-rainy-days-in-hyderabad); [Slurrp](https://slurrp.com/article/monsoon-munching-hyderabad-style-10-snacks-that-the-city-eats-1690194212627) |
 | MMTS shares track with goods trains and has level crossings | Confirmed | [Telangana Today](https://telanganatoday.com/hyderabad-mmts-services-struggle-with-punctuality-frequency); [The Hans India](https://thehansindia.com/news/cities/hyderabad/falaknuma-a-key-phase-of-mmts-ii-project-commissioned-679088); [The Hans India](https://www.thehansindia.com/news/cities/hyderabad/hyderabad-demand-for-regulation-of-mmts-services-on-malkajgiri-route-gets-louder-701145) |
 | Parkitect seeds guests' looks from their names | Confirmed; the claim about finding guests behind summarised thoughts was dropped | [Texel Raptor devlog](https://www.texelraptor.com/blog/page:60) |
-| Real MMTS trains are longer than 3 cars | Not confirmed yet; our 3-car train is a simplification | — |
-| Ganesh immersion includes walking lanterns to the water | Not confirmed yet; the bubble now says "Lamps on the pond tonight" | — |
+| Real MMTS trains are longer than 3 cars | Confirmed (25 December 2026): MMTS rakes have 9 coaches, with 12-coach rakes since 2019; our 3-car train is a simplification | [The Hans India](https://thehansindia.com/posts/index/Telangana/2018-08-04/MMTS-trains-to-chug-with-additional-3-coaches/403433), [Wikipedia: Hyderabad MMTS](https://en.wikipedia.org/wiki/Hyderabad_MMTS) |
+| Ganesh immersion includes walking lanterns to the water | Still not confirmed (searched 25 December 2026); the bubble now says "Lamps on the pond tonight" | — |
 | Two-wheelers are about three-quarters of Hyderabad's registered vehicles | Corrected in chapter 9: about 70% (about 73% in Greater Hyderabad in 2023, about 70% statewide in 2025, from news reports) | Chapter 9's checked facts |
-| The Indian roller is Telangana's state bird; "Chinni" and "Maina" as names | Not confirmed yet; reviewers check | — |
+| The Indian roller is Telangana's state bird; "Chinni" and "Maina" as names | Confirmed (25 December 2026): the Indian roller (Palapitta) is Telangana's state bird; "Maina" is the Hindi and Urdu word for the myna and is also a girl's name; "Chinni" is Telugu for small or little | [Telangana Today](https://telanganatoday.com/indian-roller-telanganas-state-bird-listed-in-iucn-red-list-experts-raise-alarm), [Merriam-Webster: mynah](https://www.merriam-webster.com/dictionary/mynah), [MomJunction: Maina](https://www.momjunction.com/baby-names/maina/), [MomJunction: Chinnu](https://www.momjunction.com/baby-names/chinnu/) |
 
 ## Review notes
 

@@ -16,33 +16,34 @@ Words used below:
 - **Fingerprint:** a short code computed from the whole city. Two runs with the same fingerprint behaved the same.
 - **Pipeline:** the chain of tools that turns Blender models into game pictures.
 - **Atlas page:** one big picture holding many small ones, which phones draw quickly. A **pass** is an automatic extra render of a model, such as its lit windows or its shadow.
-- **Contact sheet:** one image showing many pictures side by side, for a quick review.
+- **Contact sheet:** one image showing many pictures side by side, for a quick review. From step 3 they open in the `?gallery` page on your phone.
 - **Draw call:** one separate drawing job for the phone; fewer is faster.
 - **Sting:** a musical signal of 1.5 to 5 seconds. A **sound bed** is a quiet background loop, such as birds.
 - **Playtest:** someone plays while you watch, without helping.
 
 ## 1. The plain picture
 
-After step 1 come 28 more steps, in five phases. Each is playable and nicer than the last, and the live game keeps working the whole time.
+After step 1 come 28 more steps and one test stage, in five phases. Each is playable and nicer than the last, and the live game keeps working the whole time.
 
-- **Prove it (step 0).** About 10 test pictures, a sound check and phone checks. You judge the new look on your own phone.
+- **Prove it (step 0).** About 10 test pictures, the three pictures hardest to make by script (an auto, a walking person and a quick first Charminar), a sound check and phone checks. You judge the new look on your own phone.
 - **The first ten minutes (steps 2 to 7).** New foundations, the new look, a street that grows, water, safe saving, then Maina's tutorial. At the end, chapter 1's first ten minutes play as designed.
-- **The first complete loop (steps 8 to 18).** Village, music, the monsoon, people and traffic, the Charminar, festivals, Town and buses, up to "Crorepati" and the mall. This is version 1.0, with only the Mohalla, Village and Town tiers (chapter 1).
+- **The first complete loop (steps 8 to 18, then the 1.0 test).** Village, music, the monsoon, people and traffic, the Charminar, festivals, Town and buses, up to "Crorepati" and the mall. This is version 1.0, with only the Mohalla, Village and Town tiers (chapter 1). Then comes **the 1.0 test**: you and your friends play the whole loop, small 1.0.x fixes follow, and steps 19 to 29 are re-planned.
 - **The full game (steps 19 to 27).** The heritage city, photos and free-build, City tier, local trains, your trams and Metro, Big City, Cyberabad and Mahanagar.
 - **The extras (steps 28 and 29).** Challenges, then Telugu and Hindi.
 
 At the end of every step you play it on the cheap Android phone and the borrowed iPhone, look at the new pictures and listen to the new sounds on their test pages, and answer the questions the step raises.
 
-**How long it takes.** About **234 to 385 sessions** in all: about 40% art, about 15% sound and music, and the rest code. Your own time comes on top: about 110 to 165 hours over the whole project (reviewing pictures, listening, playtests, talking to the reviewers), about 75 to 110 of them before 1.0.
+**How long it takes.** About **239 to 400 sessions** in all: about 40% art, about 15% sound and music, and the rest code. Your own time comes on top: about 115 to 175 hours over the whole project (reviewing pictures, listening, playtests, talking to the reviewers), about 75 to 110 of them before 1.0 and 6 to 10 more in the 1.0 test.
 
 | Milestone | Sessions | 1 session a week | 2 a week | 3 a week |
 |---|---|---|---|---|
-| The new look goes live (end of step 3) | 24–35 | 6–8 months | 3–4 months | 2–3 months |
-| The first ten minutes (end of step 7) | 53–79 | 12–18 months | 6–9 months | 4–6 months |
-| Version 1.0, the first complete loop (end of step 18) | 143–231 | 2¾–4½ years | 1½–2¼ years | 1–1½ years |
-| Everything (end of step 29) | 234–385 | 4½–7½ years | 2¼–3¾ years | 1½–2½ years |
+| The new look goes live (end of step 3) | 26–40 | 6–9 months | 3–5 months | 2–3 months |
+| The first ten minutes (end of step 7) | 55–85 | 13–20 months | 6–10 months | 4–7 months |
+| Version 1.0, the first complete loop (end of step 18) | 145–239 | 2¾–4½ years | 1½–2¼ years | 1–1½ years |
+| Version 1.0 tested, the rest re-planned (end of the 1.0 test) | 148–246 | 2¾–4¾ years | 1½–2½ years | 1–1½ years |
+| Everything (end of step 29) | 239–400 | 4½–7¾ years | 2¼–3¾ years | 1½–2½ years |
 
-The full game is a multi-year hobby. **Version 1.0 is the real finish line;** everything after it is a bonus that can be reshaped. A session cut short by Claude's usage limits counts as half.
+The full game is a multi-year hobby. **Version 1.0 is the real finish line;** everything after it is a bonus that can be reshaped. A session cut short by Claude's usage limits counts as half. The 1.0 test also waits a few weeks while your friends play; that time isn't in the sessions.
 
 **What is uncertain:**
 - Art: chapter 3's hours range is more than two to one, though repeated pictures may go faster once the pipeline exists.
@@ -50,20 +51,22 @@ The full game is a multi-year hobby. **Version 1.0 is the real finish line;** ev
 - Some steps wait on people: the reviewers, friends who record drum strokes, playtesters and translators.
 - One memory surprise on the iPhone can cost a few sessions.
 
-We estimate again twice: after step 3 (real art numbers) and after step 8 (real system numbers). There are two go or no-go checkpoints, where the plan can be reshaped if the game isn't fun: after step 7's newcomer playtest, and after step 8.
+We estimate again three times: after step 3 (real art numbers, including step 0's art-risk hours), after step 8 (real system numbers) and in the 1.0 test (steps 19 to 29 re-planned). If the first two come out long, the cuts kept ready before 1.0 (section 16) are used. There are three go or no-go checkpoints, where the plan can be reshaped if the game isn't fun: after step 7's newcomer playtest, after step 8, and at the end of the 1.0 test.
 
-## 2. Step 0: the spike (4 to 6 sessions, 0.1.1)
+## 2. Step 0: the spike (5 to 8 sessions, 0.1.1)
 
 ### What it proves
 
 - **The look (chapter 3's art test):** about 10 rendered pictures: 3 grass tiles, a straight road and a crossroad (with the rotations `?demo` needs), a neem tree; a level-2 home in two palettes, the same home in the "soft toy" style, and the home lit from the left; a rough Charminar stand-in beside level-3 homes, at both landmark heights. They stay behind `?spike` and `?demo`, as chapter 3 says: next to step 1's 14 other drawn road pieces they would look patchy, so the live game keeps step 1's drawings until step 3.
-- **The pipeline, in miniature:** one model goes through a hand-run recolour and a separate shadow pass (chapter 3's shadow catcher, not confirmed yet, which chapter 3 leaves to the spike), gets packed into an atlas page and is drawn by the game. About half a session, and it takes the biggest unknown off step 3.
+- **The art risk (added 25 December 2026):** the three pictures hardest to make by script: one auto, one walking person (one body, one outfit, 2 directions) and a quick first Charminar, which can replace the rough stand-in above. They go through the pipeline test below and are seen on both test phones, and the hours each took go into `docs/perf.md` for step 3's re-estimate. About 1 to 2 art sessions. If step 0 runs long, this moves to the start of step 3, before the 77 pictures, and no later.
+- **The pipeline, in miniature:** one model goes through a hand-run recolour and a separate shadow pass (chapter 3's shadow catcher: the Blender manual describes the option and its pass, and the spike tests our exact setup), gets packed into an atlas page and is drawn by the game. About half a session, and it takes the biggest unknown off step 3.
 - **Sound on real phones (chapter 6's part (a)),** with step 1's own sounds: sound starts on the first real tap, the iPhone silent switch works, sound comes back after a call or Siri, a 24 kHz audio context works, and decoded sound memory is measured.
 - **The technical risks (chapter 7):** a save made as you leave really reaches the phone's database on an iPhone (chapter 7's "riskiest piece of all"); step 1 is measured on both phones as the starting point; a memory probe holds the whole art budget's picture memory; and an early `?stress` page (the most things we will ever draw at once) runs simple "capsule" people inside about 3,000 sorted objects spread over 4 atlas pages, plus the sky layer's kites.
+- **Smooth motion (added 25 December 2026):** each test phone's screen refresh rate is recorded, with how even the frames are. Cheap phones' screens often refresh faster than 60 times a second (the Redmi A5's at 120), and at 90 a 60 fps cap comes out uneven. `?demo` is also panned at the farthest zoom to look for shimmering detail. Step 3 then picks the frame rates.
 
 ### What you judge
 
-Three questions: is it much nicer, is it still cute, does it feel like Hyderabad? Then four picks: the style (detailed miniature, recommended, or soft toy); the light (lower left or left); the palette, which the reviewers check for party colours if they've been found (otherwise before step 3's release); and how tall landmarks are drawn (section 11).
+Three questions: is it much nicer, is it still cute, does it feel like Hyderabad? Then four picks: the style (detailed miniature, recommended, or soft toy); the light (lower left or left); the palette, which the reviewers check for party colours if they've been found (otherwise before step 3's release); and how tall landmarks are drawn (section 11). You also see the auto, the walking person and the quick Charminar on both phones.
 
 ### The exit test
 
@@ -79,11 +82,14 @@ Numbers come from a published or preview build, never the development server (se
 | Early `?stress` | The same targets with Low's cap of 50 movers (150 for information); sort time and draw calls recorded | The same with High's 150 | Measured |
 | Tap the link to the first frame | Timed on Wi-Fi and mobile data | The same | Measured; the target is set in step 3 with real pages |
 | Comfort after 10 minutes of `?stress` | Comfortable to hold | The same | Measured |
+| Frame pacing | Refresh rate and frame evenness in `?demo`; no shimmer when panning at the farthest zoom | The same | Measured; step 3 picks the frame rates |
+| Art risk: the auto, the walker, the quick Charminar | Seen on the phone; hours recorded | The same | Measured; used in step 3's re-estimate |
 
 ### If it fails
 
 - **The look:** chapter 3's two cheap rounds of palette and light, then the other style or light. Only then do we rethink the route with you: the cheapest fallback is route (d), better art drawn in code; real-time 3D (route b) is only for a rotating camera.
-- **Speed:** if step 1 itself is slow on a phone, that phone sets our floor. If only new pictures are slow: the 0.5× pack and fewer props. If Low is still slow: 30 movers, fewer special vehicles and a minimum zoom of 0.4.
+- **Speed:** if step 1 itself is slow on a phone, that phone sets our floor. If only new pictures are slow: the 0.5× pack and fewer props. If Low is still slow: 30 movers, fewer special vehicles and a minimum zoom of 0.4. If motion is uneven, a steady 30 comes before an uneven 50.
+- **The art risk:** if the three pictures take much longer than chapter 3's hours, step 3's re-estimate uses the real hours, and the cuts kept ready before 1.0 (section 16) come closer.
 - **Memory:** if Safari reloads, High plans for 3 pages by merging atlas groups (chapter 3), and phones reporting 2 GB or less still start on Low. If only the double run fails, we record the smaller headroom and keep the 3-page plan ready.
 - **Sound:** chapter 6's fallbacks: a new audio context if `resume()` hangs; fewer decoded beds if 24 kHz fails.
 - **Saving:** if more than 2 seconds are lost, the game also writes a small copy of the latest changes to `localStorage` (which writes at once) as you leave, and merges it at the next start. That would be an exception to chapter 7's rule that `localStorage` holds only settings, so chapter 7 would be updated to match.
@@ -92,24 +98,24 @@ Numbers come from a published or preview build, never the development server (se
 
 - Spike PNGs load in a new `preload()` (`CityScene` has none), under `?spike` only. In `textures.ts`, `flat()` and `tall()` call `origins.set()` before `bake()` checks whether the key exists, so a loaded picture's anchor gets overwritten: set the PNG anchors after `createTextures()`, or make `flat()` and `tall()` return early for existing keys. (This corrects chapter 3's note.) Pin Blender in `art/BLENDER_VERSION`.
 - Pipeline test: hand recolour, then `free-tex-packer-core` with trimming on, then Phaser, with a unit test that a trimmed frame's anchor lands where the untrimmed one did.
-- Minimal `?perf`: fps and cap, frame time (median, slowest 5%), draw calls, sprites, quality, pixel ratio, reported `deviceMemory`, and the JavaScript heap on its own line. Add `?quality=low|high`, shown in `?perf` and Copy results.
+- Minimal `?perf`: fps and cap, the screen's refresh rate (estimated from frame timings), frame time (median, slowest 5%), draw calls, sprites, quality, pixel ratio, reported `deviceMemory`, and the JavaScript heap on its own line. Add `?quality=low|high`, shown in `?perf` and Copy results.
 - `StressScene` (never saves): about 3,000 object sprites in one depth-sorted layer over 4 noise-filled filler pages (2048² High, 1024² Low), with Low passing at its own cap of 2,000 (3,000 for information, chapter 3); capsules at each quality's cap that change depth on entering a tile; one run at zoom 0.45 and one at 0.40, where walkers and vehicles still show (chapters 3 and 4); sort ms and draw calls recorded; the `SpriteGPULayer` sky with 80 kites on High and 24 on Low.
 - Memory probe: noise-filled WebP pages at each quality's full budget (High: 4 × 2048², 1024² shadow, 1024² movers, 256² sky, the 1024² icon sheet; Low: 4 × 1024², 512² shadow, 512² movers, and the same 256² sky and full-size 1024² icon sheet, as in chapter 3's table and section 11), with one sprite from every page drawn every frame. Android: `adb shell dumpsys meminfo` for the Chrome renderer and GPU processes over USB. iPhone: add the 2× run.
 - Save probe: a counter written to IndexedDB every second and on `pagehide` and `visibilitychange`; `?perf` shows the seconds lost. Sound probe: unlock on the first `pointerup`, `navigator.audioSession`, one 24 kHz `AudioContext`, handle `'interrupted'`. Record everything in `docs/perf.md` with device, browser, build, quality, pixel ratio and date. Version 0.1.1 adds only these test pages.
 
 ## 3. The steps at a glance
 
-Sizes are sessions with Claude; "You" is your own time in hours. The plan uses the lean 1.0 you chose (decision 1); a full 1.0 would add about 10 to 20 sessions.
+Sizes are sessions with Claude; "You" is your own time in hours. The plan uses the lean 1.0 you chose (decision 1); a full 1.0 would add about 10 to 20 sessions. The 1.0 test is a stage, not a numbered step, so later step numbers stay the same.
 
 | Step | Name | Code | Art | Sound | Sessions | You | At the end, you… |
 |---|---|---|---|---|---|---|---|
 | 1 | Live today | – | – | – | – | – | – |
-| 0 | The spike | 2–3 | 2 | 0–1 | 4–6 | 4–6 | judge the look; pick style, light, palette, landmark height |
+| 0 | The spike | 2–3 | 3–4 | 0–1 | 5–8 | 5–7 | judge the look and the three hardest pictures; pick style, light, palette, landmark height |
 | 2 | Same game, new engine | 8–11 | – | 0–1 | 8–12 | 3–5 | play step 1's game with ✓, undo and saving |
-| 3 | The new look | 3–4 | 8–12 | 1 | 12–17 | 5–8 | compare before and after; pick the art pack |
+| 3 | The new look | 4–7 | 8–12 | 1 | 13–20 | 5–8 | compare before and after; pick the art pack; approve pictures in the gallery |
 | 4 | A street that lives | 6–8 | 1–2 | 2–3 | 9–13 | 4–6 | run your chai stall; keep, change or drop each music style |
 | 5 | Water and the fix card | 5–7 | 3–5 | – | 8–12 | 3–4 | fix your first water problem |
-| 6 | Day, night and safe saving | 4–6 | 1–2 | – | 5–8 | 3–4 | add the game to your Home Screen |
+| 6 | Day, night and safe saving | 4–7 | 1–2 | – | 5–9 | 3–4 | add the game to your Home Screen |
 | 7 | Maina teaches | 5–7 | 2–3 | 0–1 | 7–11 | 6–8 | watch newcomers play; go or no-go |
 | 8 | Village life | 5–8 | 3–6 | 0–1 | 8–15 | 4–6 | play to 25 minutes; go or no-go |
 | 9 | The city sounds alive | 3–5 | – | 7–10 | 10–15 | 5–7 | approve the first music |
@@ -119,9 +125,10 @@ Sizes are sessions with Claude; "You" is your own time in hours. The plan uses t
 | 13 | The Charminar and the bridge | 3–5 | 7–13 | 1 | 11–19 | 5–7 | review the landmarks and cards |
 | 14 | Pearls and palaces | 2–3 | 4–7 | 5–7 | 11–17 | 6–8 | approve Heritage and Folk |
 | 15 | Five festivals | 3–5 | 3–5 | 3–4 | 9–14 | 5–7 | play a festival year |
-| 16 | Town | 4–6 | 2–4 | 0–1 | 6–11 | 3–4 | take and repay a bond |
+| 16 | Town | 4–7 | 2–4 | 0–1 | 6–12 | 3–4 | take and repay a bond |
 | 17 | City buses and the first towers | 4–6 | 2–4 | 0–1 | 6–11 | 3–4 | tap out a bus line |
-| 18 | The Great Rain and Crorepati | 3–5 | 3–6 | 1–2 | 7–13 | 6–10 | play to the mall; **1.0** |
+| 18 | The Great Rain and Crorepati | 3–6 | 3–6 | 1–2 | 7–14 | 6–10 | play to the mall; **1.0** |
+| 1.0 test | The 1.0 test | 3–5 | 0–1 | 0–1 | 3–7 | 6–10 | play the whole loop with friends; go or no-go; steps 19 to 29 re-planned |
 | 19 | The heritage city | 3–5 | 8–13 | 1–2 | 12–20 | 5–8 | **share widely (1.1)** |
 | 20 | Photos, free-build and offline | 5–8 | 1 | 0–1 | 6–10 | 3–4 | share a photo |
 | 21 | Tombs and the High Court | 1–2 | 5–9 | – | 6–11 | 3–4 | review two landmarks |
@@ -133,7 +140,7 @@ Sizes are sessions with Claude; "You" is your own time in hours. The plan uses t
 | 27 | Mahanagar | 3–4 | 4–7 | 5–7 | 12–18 | 4–6 | the full game |
 | 28 | Challenges | 4–5 | 0–1 | 0–1 | 4–7 | 2–3 | try three challenges |
 | 29 | Telugu and Hindi | 5–9 | – | – | 5–9 | 2–4 | the translators read every screen |
-| | **Total** | **110–166** | **91–162** | **33–57** | **234–385** | **110–164** | |
+| | **Total** | **114–177** | **92–165** | **33–58** | **239–400** | **117–175** | |
 
 Each step's subsection uses one template: goal, what's built, what's playable, checks, what you do, what the reviewers check, the main risk, the smallest version and notes for the builder.
 
@@ -160,7 +167,7 @@ Each step's subsection uses one template: goal, what's built, what's playable, c
 **Smallest version:** `State`, commands, look mode, ✓, undo and saving; Redo can wait for step 5. Look mode and the fixed map parts can't wait: look mode is part of chapter 5's controls spike and replaces step 1's Move tool (section 15).
 **For the builder:** tooling (lockfile, `.npmrc` with `save-exact=true`, `.nvmrc`, `npm ci`, `tsconfig.sim.json` and its scan); `Phaser.WEBGL`. `src/sim`: `state.ts`, `commands.ts`, `tick.ts`, `hash.ts`, `city.ts`, and a new `corridors.ts` that places the fixed parts from the seed with whole-number maths, leaving `generateTerrain` unchanged; `water.ts`'s `generateHeight` runs at creation. `src/host`: `clock.ts`, `simHost.ts`, `undo.ts`. `?simprof` (milliseconds per day slot, chapter 2), so the rules budget can be measured from the first step that adds rules. `src/data/flags.ts`, first holding saving's flag. `src/save`: `store.ts`, `saveFormat.ts` (`formatVersion: 1`), `migrations.ts`, `validate.ts`, one backup slot, `slot:premigration`, the quarantine store. `src/platform/lifecycle.ts`: `requestSave` at most every 2 s, `saveNow` on `pagehide` and when `visibilitychange` turns hidden. `src/i18n/en.ts` with `t()`. `src/scenes/city/` split into camera, gestures and effects; `src/ui` (`hud.ts`, `confirmBar.ts`, `toolbar.ts`, `layers.ts`, `el.ts`, `keys.ts`), `pick()` for taps, `src/render/ghost.ts`. Test scenes never save.
 
-### Step 3: The new look (12 to 17 sessions, 0.3.0)
+### Step 3: The new look (13 to 20 sessions, 0.3.0)
 
 **Goal:** real pictures for everything step 2's game shows.
 
@@ -170,14 +177,16 @@ Each step's subsection uses one template: goal, what's built, what's playable, c
 - **Pictures (about 77, plus about 40 passes):** 4 ground tiles, 16 lane-road pieces, 16 water and bank pieces, the neem, a coconut palm and a boulder pile, the level-1 home, kirana and small office (12), the highway (16), the substation (2), the rail kit (about 8: track, level crossings, rail bridge). The island gets its granite-and-earth edge. Until step 4, zoning shows a level-1 building at once, as step 1 does.
 - **Phones:** the Low pack (0.5×), first start on Low for phones reporting 2 GB or less, the crash guard, pooled labels, the full `?stress`.
 - **Sound tooling:** sound banks, `audio:pack`, credits, `check:credits`, the first `?sounds` page.
+- **Easier art work (added 25 December 2026, 1 to 2 sessions):** every model stays a readable script, so Claude can change it later (kit models are placed and recoloured by script); Claude looks at its own renders and checks them against chapter 3's acceptance tests before you see them; and a `?gallery` page shows new pictures on your phone, at game size and close up, where you approve each one or ask for another go.
+- **Smoother motion (added 25 December 2026, up to 1 session):** frame rates that suit each screen. The cap divides evenly into the screen's refresh rate (on a 90 Hz screen, for example, High's 60 becomes 45), and a steady 30 is preferred to an uneven 50. A pan at the farthest zoom checks for shimmering detail with the real pictures.
 
 **Playable:** step 2's game, looking new.
-**Checks:** chapter 3's acceptance tests; `check:art`, `check:size`; greyscale and colour-blindness; `?stress` on both phones meeting step 0's targets; load time with real pages sets the load target; friends' `?stress` results over WhatsApp from now on.
-**You:** compare `?demo` side by side (step 1 left, new look right); answer the three questions again; pick the High pack (0.5×, 0.75× or 1×); approve about 77 pictures on contact sheets.
+**Checks:** chapter 3's acceptance tests; `check:art`, `check:size`; greyscale and colour-blindness; `?stress` on both phones meeting step 0's targets; even frame pacing and no shimmer when panning far out, on both phones; load time with real pages sets the load target; friends' `?stress` results over WhatsApp from now on.
+**You:** compare `?demo` side by side (step 1 left, new look right); answer the three questions again; pick the High pack (0.5×, 0.75× or 1×); approve about 77 pictures in `?gallery` on your phone.
 **Reviewers:** the palette and screen colours: no party-linked colour may dominate the screen, the wallet pills or the company pennant (chapter 8).
-**Main risk:** art takes over; the re-estimate after this step uses its real numbers.
-**Smallest version:** one palette. The Low pack can't wait.
-**For the builder:** `PreloadScene`, `art:pack` (`free-tex-packer-core`, `sharp`), the ground, town, civic and shadow pages (trees and the substation are `civic` in chapter 3), `addArt()` with fallback, the depth key, 8×8 chunk culling. `MAX_ZOOM` becomes 1.5 (1.0 on Low). Blender scripts and the `.blend` scene live in the repo; the masters in `art/out` are rebuilt from them.
+**Main risk:** art takes over; the re-estimate after this step uses its real numbers and step 0's art-risk hours.
+**Smallest version:** one palette. The Low pack can't wait. `?gallery` can wait for step 4; contact sheets work until then.
+**For the builder:** `PreloadScene`, `art:pack` (`free-tex-packer-core`, `sharp`), the ground, town, civic and shadow pages (trees and the substation are `civic` in chapter 3), `addArt()` with fallback, the depth key, 8×8 chunk culling. `MAX_ZOOM` becomes 1.5 (1.0 on Low). Blender scripts and the `.blend` scene live in the repo; the masters in `art/out` are rebuilt from them. `?gallery` reads the catalog and records your approval in it; the frame-rate choice lives in the game loop's cap (chapter 7).
 
 ### Step 4: A street that lives (9 to 13 sessions, 0.4.0)
 
@@ -187,7 +196,7 @@ Each step's subsection uses one template: goal, what's built, what's playable, c
 - **Rules:** demand bars; homes, shops and IT offices growing to level 1 with build timers; power carried by roads; payday with taxes and upkeep into the two wallets; the mayor's salary from the second payday, on a fixed 75% happiness until step 5; the "While you were away" card.
 - **Your business:** the chai stall, Pauna Point, with its preview ("about ₹3,900 profit a month") and the budget, standard or premium choice (standard already picked; chapter 2's price levels), and your company pennant. **Pictures (about 7):** the stall's first look, the scaffold, the pennant, 1×1 construction.
 - **Balance tools:** chapter 2's rough money model in code, `balance:csv` with a free spreadsheet, and the balance bot (a script that plays the same way every time and checks the money); its first-hour run checks every PR.
-- **Alongside, chapter 6's music sketches** (part (b), 2 to 3 sessions): a 30-second sketch of each of the five styles, plus a Mohalla day scene and a monsoon scene with Café and with Cosy, and part (b)'s phone measurements in `docs/perf.md`: memory during a style switch and a Settings change, the decoding peak, the audio's CPU cost on the cheap Android with the Modern and Heritage sketches, a 6-second held bowed note, and whether the night changes feel calm. They don't touch the live game.
+- **Alongside, chapter 6's music sketches** (part (b), 2 to 3 sessions): a 30-second sketch of each of the five styles, plus a Mohalla day scene and a monsoon scene with Café and with Cosy, and part (b)'s phone measurements in `docs/perf.md`: memory during a style switch and a Settings change, and with every style loaded at once on High (step 9), the decoding peak, the audio's CPU cost on the cheap Android with the Modern and Heritage sketches, a 6-second held bowed note, and whether the night changes feel calm. They don't touch the live game.
 
 **Playable:** chapter 1's first three minutes: the first road, homes, the first payday (+₹4,200) and the stall.
 **Checks:** the bot's first checks (section 13); run twice with growth on.
@@ -211,14 +220,14 @@ Each step's subsection uses one template: goal, what's built, what's playable, c
 **Smallest version:** the business panel and the sideways layout can wait for step 7. Parks can't: the tutorial reveals them at 7:00.
 **For the builder:** `src/render/overlays.ts` (one 64×64 canvas texture per map), `src/data/overlays.ts`; chapter 3's see-through stubs (each building's picture cropped to one storey), which every map turns on, and its fade to about 35% for buildings in front of the cursor or the selected tile; the icon sheet comes from `art:pack`.
 
-### Step 6: Day, night and safe saving (5 to 8 sessions, 0.6.0)
+### Step 6: Day, night and safe saving (5 to 9 sessions, 0.6.0)
 
 **Goal:** the city gets days and nights, and your city is safe on an iPhone.
 
-**Built:** one day of light per game month (section 11), lit windows chosen from the city's own pattern (never the rules' random stream), the June drizzle; and the rest of chapter 7's saving step: backups, Save a copy, Copy city code and Load a copy (2 MB import limit), `persist()`, the Home Screen card at ₹1 lakh with Bring my city, the one-tab lock, the 7-day reminder, up to 3 cities, the privacy page, Copy debug info, error capture, the manifest and icons, the HTTPS checklist. **Pictures:** night passes (automatic), the drizzle, the app icons.
+**Built:** one day of light per game month (section 11), lit windows chosen from the city's own pattern (never the rules' random stream), the June drizzle; nights that never get too dark to play, and an **Always day** setting that keeps the light at day, which joins Settings in step 7 (added 25 December 2026, up to 1 session); and the rest of chapter 7's saving step: backups, Save a copy, Copy city code and Load a copy (2 MB import limit), `persist()`, the Home Screen card at ₹1 lakh with Bring my city, the one-tab lock, the 7-day reminder, up to 3 cities, the privacy page, Copy debug info, error capture, the manifest and icons, the HTTPS checklist. **Pictures:** night passes (automatic), the drizzle, the app icons.
 
 **Playable:** step 5's game with nights, safe on a Home Screen.
-**Checks:** draw calls at night (25 High, 15 Low); `?dusk` and `?rain`; save fixtures, import limits, quarantine; the HTTPS checklist on the published site; an iPhone Home Screen test.
+**Checks:** draw calls at night (25 High, 15 Low); `?dusk` and `?rain`; the darkest night still easy to read on both phones; save fixtures, import limits, quarantine; the HTTPS checklist on the published site; an iPhone Home Screen test.
 **You:** add the game to your Home Screen; move a city to another phone with a city code.
 **Reviewers:** the Home Screen card's words.
 **Main risk:** Safari deletes a city after 7 days without a visit; the Home Screen card and reminder answer it, and testers are told that earlier iPhone Safari cities aren't fully protected.
@@ -235,7 +244,7 @@ Each step's subsection uses one template: goal, what's built, what's playable, c
 - **Bubbles and requests:** "Hau! Nice place.", "Nakko! No water in my tap." and the first-loop home bubbles; Words of the city collect as you see them, and tapping one shows its meaning.
 - **Year 1's kites** in January on the sky layer, as plain kites with no festival name until all five festivals ship together.
 - **History chapter 1 opens at ₹1 lakh:** its three cards, the City story book and the faded Charminar outline. Card pictures are marked stand-ins rendered from rough block models (the game's own art, never photos). Goal 8, the bridge, shows "coming in a later update"; the cards stay silent apart from the panel sound until step 9.
-- **Also:** the first family, as four code-drawn capsules (chapter 4's stand-ins) who walk into the first home at 1:00 and stay near it, so Maina can hop beside them; their art comes with the other walkers in step 12. Settings and the menu; the lakes' default names (Hussain Sagar, Durgam Cheruvu, Mir Alam, Saroornagar) with renaming. **Pictures:** Maina's 20 (4 expressions, about 16 map frames), 3 kites, 3 stand-in cards, the outline.
+- **Also:** the first family, as four code-drawn capsules (chapter 4's stand-ins) who walk into the first home at 1:00 and stay near it, so Maina can hop beside them; their art comes with the other walkers in step 12. Settings (with step 6's Always day) and the menu; the lakes' default names (Hussain Sagar, Durgam Cheruvu, Mir Alam, Saroornagar) with renaming. **Pictures:** Maina's 20 (4 expressions, about 16 map frames), 3 kites, 3 stand-in cards, the outline.
 
 **Playable:** chapter 1's first ten minutes, from the kites at 0:00 to "Saved." at 10:00.
 **Checks:** tutorial tests (a step completes from the city's state and never goes backwards); the advisor's rules; bubble caps over 10,000 simulated seconds; production builds fail on any card with `checked: false` or fewer than 2 sources.
@@ -264,10 +273,10 @@ Each step's subsection uses one template: goal, what's built, what's playable, c
 
 **Goal:** a living soundscape, and the music arrives.
 
-**Built:** every interface cue; sound beds by zoom (wind, birds, water, bazaar); drizzle and rain beds; the chai stall's, tiffin centre's and café's sounds; the music engine (sequencer, director, instrument banks, voices) and the Music style setting (Mix, Café, Cosy). **Music, batch 1 (about 11.5 minutes):** the main theme; Café's "Ek Pauna" and "Do Biscoot"; Cosy's "Hallu Hallu" and "Lake breeze"; the neutral card music, so history chapter 1's cards now have music; the goal, big and welcome-back stings.
+**Built:** every interface cue; sound beds by zoom (wind, birds, water, bazaar); drizzle and rain beds; the chai stall's, tiffin centre's and café's sounds; the music engine (sequencer, director, instrument banks, voices) and the Music style setting (Mix, Café, Cosy). On High, every built style's instrument banks load once instead of being swapped at each style change; Low keeps swapping (added 25 December 2026, no extra sessions). **Music, batch 1 (about 11.5 minutes):** the main theme; Café's "Ek Pauna" and "Do Biscoot"; Cosy's "Hallu Hallu" and "Lake breeze"; the neutral card music, so history chapter 1's cards now have music; the goal, big and welcome-back stings.
 
 **Playable:** the first 25 minutes, with sound and music.
-**Checks:** `audio:render`, `check:audio`, the likeness test; the fatigue run at ×1 and ×3; decoded sound within its share; both phones on the speaker and on earphones, silent switch both ways; the night-music test (section 11).
+**Checks:** `audio:render`, `check:audio`, the likeness test; the fatigue run at ×1 and ×3; decoded sound within its share, with every style loaded on High; both phones on the speaker and on earphones, silent switch both ways; the night-music test (section 11).
 **You:** download the sound files Claude shortlists (about 20 recordings and 25 instrument notes, with a free Freesound account, plus the VSCO 2 CE download) and tick each in `?sounds` (chapter 6); then about 10 minutes per piece in `?sounds`: about 1.5 hours of listening.
 **Reviewers:** both hear the Café pieces; one is enough for Cosy and the stings (chapter 6).
 **Main risk:** the music sounds amateur; the sketches came first, and a piece that fails two rounds of changes is replaced.
@@ -305,7 +314,7 @@ Each step's subsection uses one template: goal, what's built, what's playable, c
 
 **Goal:** little people and vehicles show where the city lives, works and shops.
 
-**First, chapter 4's people mini-spike:** one body in one outfit walking in 2 directions, at 0.22, 0.26 and 0.30 units beside a cottage, on the cheap Android. Before the 8 looks are rendered, the reviewers compare two street scenes: everyday clothes only, and chapter 4's option D (each person's look matches their name, and visible faith markers are rare).
+**First, chapter 4's people mini-spike:** one body in one outfit walking in 2 directions (starting from step 0's walking person), at 0.22, 0.26 and 0.30 units beside a cottage, on the cheap Android. Before the 8 looks are rendered, the reviewers compare two street scenes: everyday clothes only, and chapter 4's option D (each person's look matches their name, and visible faith markers are rare).
 
 **Built:** chapter 2's simple traffic count (flow fields: maps telling every road which way leads to jobs and shops), busy and jammed roads, the Traffic map; walkers in 8 looks with names that stay; customers walking into your businesses and chai drinkers with cups; the first family, kids playing cricket, builders at work; tap a person at zoom 0.9 or more; autos, scooters, cars, trucks and summer tankers, driving on the left, with queues on jammed tiles. We accept chapter 4's scooter, because two-wheelers are about 70% of the city's registered vehicles. **Pictures:** the `movers` page (1024² High, 512² Low) with about 200 frames, including the umbrella overlay for rain; 28 vehicle pictures; 8 citizen-card portraits, one per look, on the icon sheet; lane and main roads re-rendered with chapter 4's pavement strip. **Sound:** the traffic bed and vehicle sounds.
 
@@ -326,7 +335,7 @@ Each step's subsection uses one template: goal, what's built, what's playable, c
 **Checks:** the respect test; `?stress` with landmarks and no Safari reload; the landmarks page's fill.
 **You:** review every render at the height you picked.
 **Reviewers:** both landmarks, cards and plaques. **Facts checked first:** the Charminar, Golconda and bridge plaques, including Purana Pul's contested date.
-**Main risk:** two landmarks at 6 to 12 hours each.
+**Main risk:** two landmarks at 6 to 12 hours each; the Charminar starts from step 0's quick first one, whose real hours come first.
 **Smallest version:** the Charminar and the bridge; Golconda follows in step 14, its star hidden until then.
 
 ### Step 14: Pearls and palaces (11 to 17 sessions, 0.14.0)
@@ -339,9 +348,10 @@ Each step's subsection uses one template: goal, what's built, what's playable, c
 **Playable:** to about 1 hour 15, with the city's second chapter.
 **Checks:** the card source gate; the likeness test; decoded sound within its share.
 **You:** about 1.2 hours of listening.
-**Reviewers:** both hear every Heritage and Folk piece and both themes; they approve each drum pattern as celebratory and compare it with teenmaar, so Folk stays apart from Bonalu (chapter 6); Folk's first piece gets its new title, "Terrace breeze", unless they pick another that no festival owns (section 8). **Facts checked first:** "The twin cities" needs a second source; the pearls and Laad Bazaar facts aren't confirmed yet.
+**Reviewers:** both hear every Heritage and Folk piece and both themes; they approve each drum pattern as celebratory and compare it with teenmaar, so Folk stays apart from Bonalu (chapter 6); Folk's first piece gets its new title, "Terrace breeze", unless they pick another that no festival owns (section 8). **Facts checked first:** "The twin cities" needs a second source; the pearls and Laad Bazaar facts are confirmed (Checked facts), and the reviewers still check the card's wording.
 **Main risk:** slow reviews; content waits behind its flag and work moves on.
 **Smallest version:** Chowmahalla, two pieces each for Heritage and Folk (chapter 6's tests need two in every built style) and the two themes.
+**Cuts kept ready** (section 16, used only if a re-estimate comes out long): Chowmahalla and the bangle bazaar move to 1.1, and Heritage and Folk start with one piece each.
 
 ### Step 15: Five festivals (9 to 14 sessions, 0.15.0)
 
@@ -355,11 +365,12 @@ Each step's subsection uses one template: goal, what's built, what's playable, c
 **Reviewers:** every scene, decoration, food, piece and greeting; the woman reviewer leads on Bonalu and Bathukamma; the two Old City scenes are compared side by side.
 **Main risk:** one festival seems more loved; the five ship together or not at all.
 **Smallest version:** all five still; small days and the City awards wait for step 16.
+**Cut kept ready** (section 16, used only if a re-estimate comes out long): one festival piece shared by all five festivals, each with its own sting.
 
-### Step 16: Town (6 to 11 sessions, 0.16.0)
+### Step 16: Town (6 to 12 sessions, 0.16.0)
 
 **Goal:** Town tier, with factories, bonds and real floods.
-**Built:** Town at 2,000 people; factories (2 levels), their pollution and the Pollution map; wages ×1.25; city bonds (goal 12); floods; power station upgrades; the cinema, Chandni Talkies, at ₹25 lakh. History chapter 3 and the fire station show "coming in a later update". About 10 pictures; a factory clank and cinema sounds.
+**Built:** Town at 2,000 people; factories (2 levels), their pollution and the Pollution map; wages ×1.25; city bonds (goal 12); floods; power station upgrades; the cinema, Chandni Talkies, at ₹25 lakh. History chapter 3 and the fire station show "coming in a later update". About 10 pictures; a factory clank and cinema sounds. A test city that jumps straight to Town, made from the balance bot's run and opened like the other test pages, so it never saves; it lets new pictures and later steps be seen without playing for 1 hour 30 (added 25 December 2026, up to 1 session).
 **Playable:** to about 1 hour 30. **Checks:** flood tests; the bot reaches Town by 1 h 30.
 **You:** take and repay a bond; confirm how tight the budget should feel (default: balanced).
 **Reviewers:** Chandni Talkies (name search). **Main risk:** floods feel like punishment; two warnings come first, and the Rain map shows the fix.
@@ -374,11 +385,11 @@ Each step's subsection uses one template: goal, what's built, what's playable, c
 **Main risk:** transport pulls in complexity: one mode, no route editing.
 **Smallest version:** stops that give Transport within 4 tiles; line tapping waits for step 24.
 
-### Step 18: The Great Rain and Crorepati (7 to 13 sessions, 1.0.0)
+### Step 18: The Great Rain and Crorepati (7 to 14 sessions, 1.0.0)
 
 **Goal:** reach ₹1 crore and the mall, with history chapter 3 and the Great Rain. This is version 1.0.
 
-**Built:** history chapter 3 at Town tier, with 3 cards (the Great Rain card plays only soft rain); the Great Rain in the first August at least 3 months later, after two warnings, with its "keep 3 out of 4 homes dry" star retryable and "No flooded homes" as a badge for any later monsoon; the twin reservoirs on the band kept free since step 2, and the tamarind tree; the chapter's theme in Cosy. The hotel, Hotel Musi View, at ₹50 lakh (needs one tourist landmark); the mall, Moti Galleria, at ₹1 crore (needs 50 level-3 homes); your company tower's first stage; endless goals. About 10 pictures and 3 cards. The full 3-hour bot with every chapter 2 check, then one tuning pass.
+**Built:** history chapter 3 at Town tier, with 3 cards (the Great Rain card plays only soft rain); the Great Rain in the first August at least 3 months later, after two warnings, with its "keep 3 out of 4 homes dry" star retryable and "No flooded homes" as a badge for any later monsoon; the twin reservoirs on the band kept free since step 2, and the tamarind tree; the chapter's theme in Cosy. The hotel, Hotel Musi View, at ₹50 lakh (needs one tourist landmark); the mall, Moti Galleria, at ₹1 crore (needs 50 level-3 homes); your company tower's first stage; endless goals. About 10 pictures and 3 cards. The full 3-hour bot with every chapter 2 check, then one tuning pass. A second test city that starts just before the Great Rain (added 25 December 2026, up to 1 session).
 
 **Playable:** the first complete loop: about 2 hours 45 to the mall.
 **Checks:** all of chapter 2's bot checks; every budget in section 13 within its 1.0 share.
@@ -387,11 +398,25 @@ Each step's subsection uses one template: goal, what's built, what's playable, c
 **Main risk:** the fortune ladder is off by an hour; the bot has watched its shape since step 8, and chapter 2's knobs fix it.
 **Smallest version:** the hotel and mall; the Great Rain can follow in step 19.
 
+### The 1.0 test (3 to 7 sessions, 1.0.x)
+
+Added on 25 December 2026, from the reviews. It is a stage between steps 18 and 19, not a numbered step.
+
+**Goal:** you and your friends play the whole first loop, Claude turns your notes into small fixes, and steps 19 to 29 are re-planned with what you learnt. It is the third go or no-go checkpoint, and it puts your lean-1.0 decision into the roadmap.
+
+**Built:** small fixes from the notes, each released as 1.0.1, 1.0.2 and so on: wording, confusing moments, bugs, and balance moves with chapter 2's knobs. A fix bigger than about a session goes into the re-plan instead. Then one session re-plans steps 19 to 29 with the real numbers from steps 0 to 18: the third re-estimate.
+**Playable:** 1.0, smoother.
+**Checks:** every fix passes the usual checks; the full 3-hour bot after the last fix.
+**You:** play the whole loop (about 2 hours 45) on both phones; ask a few friends to play it over a few weeks and send their notes on WhatsApp; sort the notes with Claude into fix now, re-plan or leave. **Go or no-go:** if the whole loop isn't fun, we reshape steps 19 to 29 before adding more.
+**Reviewers:** any new or changed words in the fixes.
+**Main risk:** the notes never stop; the stage ends when the fix list is empty or after about 7 sessions, and the rest goes into the re-plan.
+**Smallest version:** you alone play the whole loop, then the re-plan.
+
 ## 6. The full game and the extras
 
 Same template, more briefly. Each step is a release (1.1.0, 1.2.0 and so on).
 
-**Step 19: The heritage city (12 to 20 sessions, 1.1.0).** *Goal:* everything history chapter 2's star promised, then share the game widely. *Built:* the Mecca Masjid, the Ujjaini Mahankali Temple and St. Mary's Basilica, together, each with the same price, effect and care (protected, never earning, never needed for a star); the Secunderabad Clock Tower and the Parade Ground, with Sankranti's later goal there; with the lean 1.0, crowds for all five festivals (24 on High and 8 on Low, 36 and 12 for the featured one) inside the walker caps. About 8 pictures and 180 crowd frames. *Checks:* chapter 8's worship tests (every place of worship has 0 tourists and the same cost and effect, and no goal needs one); the festival venue, crowd and sound-placement tests re-run with the real places of worship. *Reviewers:* every render and the five plaques (facts first); they listen to Bonalu at the temple and Ramzan nights beside the masjid and confirm that keeping festival sound 3 tiles away reads as respect, not silencing. *Risk:* three landmarks at once. *Smallest:* the five pieces; crowds can follow. The three are never split.
+**Step 19: The heritage city (12 to 20 sessions, 1.1.0).** *Goal:* everything history chapter 2's star promised, then share the game widely. *Built:* the Mecca Masjid, the Ujjaini Mahankali Temple and St. Mary's Basilica, together, each with the same price, effect and care (protected, never earning, never needed for a star); the Secunderabad Clock Tower and the Parade Ground, with Sankranti's later goal there; with the lean 1.0, crowds for all five festivals (24 on High and 8 on Low, 36 and 12 for the featured one) inside the walker caps. About 8 pictures and 180 crowd frames. *Checks:* chapter 8's worship tests (every place of worship has 0 tourists and the same cost and effect, and no goal needs one); the festival venue, crowd and sound-placement tests re-run with the real places of worship. *Reviewers:* every render and the five plaques (facts first); they listen to Bonalu at the temple and Ramzan nights beside the masjid and confirm that keeping festival sound 3 tiles away reads as respect, not silencing. *Risk:* three landmarks at once. *Smallest:* the five pieces; crowds can follow. The three are never split. If the cuts kept ready before 1.0 were used, Chowmahalla and the bangle bazaar come here too (section 16).
 
 **Step 20: Photos, free-build and offline (6 to 10 sessions, 1.2.0).** *Built:* photo mode with frames and WhatsApp sharing (feature 19); free-build (feature 18); the service worker (a helper that keeps the game on the phone for offline play) with its kill switch; the security-policy tag; pinned GitHub Actions; the left-handed layout, the "only for big things" ✓ switch and swipe-down sheets (chapter 5); parakeets and egrets. *Checks:* "works in free-build" joins every release checklist; the kill switch is tested once. *You:* share a photo. *Reviewers:* frame texts ("Bonalu, Year 7") and the kite or jaali borders. *Risk:* a stale game; updates take over at the next start. *Smallest:* photos and offline.
 
@@ -495,6 +520,11 @@ Version 1.0 has every must-have except hospitals and fire stations (feature 3), 
 | With the lean 1.0 (decision 1): two palettes, one model per business except the chai stall, festival crowds after 1.0 | 1, 3, 4 | Decided: lean (24 December 2026); chapters 3 and 4 still need updating to match |
 | The XR sets the oldest-iPhone column; the phone budget is about ₹8,000 to ₹10,000; Play's fee is about ₹2,300 | README, 7 | Checked facts |
 | Chapter 4's scooter joins the vehicles, so chapter 3 draws 10, not 9; two-wheelers are about 70% of registered vehicles, not three-quarters | 3, 4 | Checked facts; a street with no bikes wouldn't look like Hyderabad |
+| Frame rates suit each screen: the cap divides evenly into the refresh rate (High's 60 becomes 45 on a 90 Hz screen, for example), and a steady 30 beats an uneven 50 | 3, 7 | Accepted from the reviews (25 December 2026): smoother on cheap phones |
+| Nights never get too dark to play, and Settings gets **Always day** | 3, 5 | Accepted from the reviews (25 December 2026) |
+| On High, every built style's instrument banks load once instead of being swapped | 6 | Accepted from the reviews (25 December 2026) |
+| Every model stays a readable script; Claude checks its own renders first; `?gallery` approves pictures on the phone | 3 | Accepted from the reviews (25 December 2026): easier art work |
+| The reviewers work in about six rounds before 1.0, with a backup reviewer named early | 8 | Accepted from the reviews (25 December 2026): fewer interruptions for them |
 
 ## 9. The art plan by step
 
@@ -502,7 +532,7 @@ Ordered by what you see most: ground, roads and homes first, then what the tutor
 
 | Step | Pictures | Base | Other | Art sessions |
 |---|---|---|---|---|
-| 0 | The spike | ~10 | pipeline test | 2 |
+| 0 | The spike, plus the art risk: an auto and a quick first Charminar | ~12 | pipeline test; one walker in 2 directions | 3–4 |
 | 3 | Ground, lane roads, water, trees, level-1 buildings, highway, substation, rail kit | ~77 | ~40 passes | 8–12 |
 | 4 | Chai stall, scaffold, pennant, 1×1 construction | ~7 | | 1–2 |
 | 5 | Tanks, level-2 home, tiffin centre, parks | ~12 | icon sheet v1 (~30) | 3–5 |
@@ -518,13 +548,15 @@ Ordered by what you see most: ground, roads and homes first, then what the tutor
 | 16 | Factories, cinema, power upgrades | ~10 | | 2–4 |
 | 17 | Level-4 home, bus set, auto stand | ~12 | | 2–4 |
 | 18 | Hotel, mall, tower, dams, tamarind tree, 3×3 construction | ~10 | 3 cards | 3–6 |
-| **To 1.0** | | **~320** | **~150 passes, ~220 frames, ~30 icons, 8 portraits, 12 cards** | **51–90 (about 150–270 h)** |
+| **To 1.0** | | **~320** | **~150 passes, ~220 frames, ~30 icons, 8 portraits, 12 cards** | **52–92 (about 155–275 h)** |
+| 1.0 test | Fixes from your notes | – | | 0–1 |
 | 19–27 | Places of worship, tombs, city services, trains, trams, Metro, airport, late landmarks | ~130 | ~180 crowd frames, ~32 portraits, ~30 icons | 40–72 |
 
 - **Against chapter 3:** its "first full version" (about 200 pictures) covered step 1's content, the zone levels, the chai stall's three looks, services, a bus and an auto. The lean 1.0 needs about 320, because it adds the highway (16), the substation (2), the rail kit (about 8), the two tanks, chapter 8's small first-loop pieces (the immersion pond, two dams, the tamarind tree), the scooter (8), six more businesses, three landmarks, the bridges and the festivals.
 - **The whole game** is about 450 base pictures plus about 60 icons and the 76 optional era homes: close to chapter 3's roughly 580. The full 1.0 adds about 40 (the third palette and the other businesses' second and third models).
 - **Chapter 4's `movers` page** starts with Maina in step 7, fills in step 12 and takes the crowds in step 19 (or 15). **Chapter 5's icon sheet** starts in step 5 and grows with each step's tools.
-- **Total art:** about 91 to 162 sessions, roughly 270 to 490 hours, inside chapters 3 and 4's combined range.
+- **How pictures are checked** (from step 3): Claude checks its own renders against chapter 3's acceptance tests first, then you approve them in `?gallery` on your phone. Every model stays a readable script, so a change is a script edit, not a redo.
+- **Total art:** about 92 to 165 sessions, roughly 275 to 495 hours, inside chapters 3 and 4's combined range.
 
 ## 10. The sound and music plan by step
 
@@ -546,12 +578,15 @@ Ordered by what you see most: ground, roads and homes first, then what the tutor
 - Each batch ships only after you approve every piece by ear, the likeness check is recorded and the reviewers have ticked it (chapter 6). About 46 minutes of music in all (chapter 6's total; the batch sizes above are rounded).
 - **Writing time:** roughly one session per 2 minutes of finished music, including two rounds of changes (not measured yet; re-estimated after batch 1): about 23 of the sound sessions.
 - **If a style is dropped at the sketches,** its pieces leave their batch (chapter 6's "If a style doesn't pass your ear"): without Folk, batch 2 is Heritage only; without Heritage, it is Folk only; without Café or Cosy, the next kept style in chapter 6's order (Folk, then Heritage) starts in batch 1 instead; and a dropped style's history themes are rewritten for Cosy, then Café, then Heritage, so history cards fall back to the neutral card music only while their style isn't built yet. At least three styles stay.
+- **Loading** (from step 9): on High, every built style's instrument banks load once and stay; Low swaps them at each style change. Both stay inside the decoded-sound share (section 13).
+- **If the cuts kept ready before 1.0 are used** (section 16): batch 2 has one piece each for Heritage and Folk, and batch 3 has one festival piece shared by all five festivals, each with its own sting. The rest is placed when steps 19 to 29 are re-planned.
 
 ## 11. Questions settled here
 
 - **City buses in the first loop: yes, a simple one, in step 17.** The city's own depot (₹5 lakh), stops (₹20,000) and buses (₹12 lakh, 400 riders each), on one line tapped stop by stop, with chapter 2's numbers retuned by the bot; no other modes, no route editing. Why: level-4 homes need Transport, chapter 1's first tower comes at 2:20, and chapter 1's rule is "buses before the jams". Arriving near the end of the loop, after the core is proven, it respects chapter 2's warning against early transport.
 - **How tall landmarks are drawn:** plan with chapter 8's rule (the tallest at 60 to 70% of true height, always taller than level-3 homes, bigger than life in footprint). Step 0 shows both; one constant switches it. Why: a full-height Charminar would hide whole streets.
-- **How long a day of light lasts: one game month** (60 s at ×1), dawn at payday, night from 10 p.m. to 6 a.m. (about 20 s at ×1, exactly 10 s at ×2). Festival months keep chapter 4's long evening. Why: paydays and festivals are monthly, and chapters 4 and 6 assume it. **Night music** switches at the next phrase boundary instead of waiting for the next section (every 20 to 40 seconds), which could miss a 20-second night; at ×2 and ×3 it keeps its day version, and ambience keeps chapter 6's 10-second hold. A test checks that at ×1 the night version plays in at least one of every two nights, and never at ×2 or ×3.
+- **How long a day of light lasts: one game month** (60 s at ×1), dawn at payday, night from 10 p.m. to 6 a.m. (about 20 s at ×1, exactly 10 s at ×2). Festival months keep chapter 4's long evening. Why: paydays and festivals are monthly, and chapters 4 and 6 assume it. **Night music** switches at the next phrase boundary instead of waiting for the next section (every 20 to 40 seconds), which could miss a 20-second night; at ×2 and ×3 it keeps its day version, and ambience keeps chapter 6's 10-second hold. A test checks that at ×1 the night version plays in at least one of every two nights, and never at ×2 or ×3. Nights never get too dark to play, and an **Always day** setting keeps the light at day (step 6, added 25 December 2026).
+- **Frame rates suit each screen** (added 25 December 2026): the cap divides evenly into the screen's refresh rate, so a 90 Hz screen doesn't get an uneven 60, and a steady 30 beats an uneven 50. Step 0 measures, step 3 builds it, and every release checks it (section 13). Why: uneven frames look jerkier than fewer even ones.
 - **The Rain map** arrives with the storm drain in the May before the first monsoon at Village tier or above (at once if Village is reached during one). Maina: "The monsoon is coming. The Rain map shows where water will stand." Her tasks queue one at a time, at least one game month apart. Why: drains before the floods; a first waterlogged street can still happen, but not as a pure surprise.
 - **The advisor's tune** waits at least 45 real seconds between plays; a card inside the gap opens with the panel sound only, so about every other tutorial card plays it. Budget-in-the-red and Great Rain warnings always play it. With Tips Off, plain warning cards play chapter 6's heads-up notes, because the tune means "Maina is here". Built in step 7.
 - **The December year-end card:** the panel sound only, no sting; the current piece carries on. It comes every 12 minutes; the City awards get the big moment every 5 years.
@@ -567,7 +602,7 @@ Ordered by what you see most: ground, roads and homes first, then what the tutor
 - **You play every change you can see, hear or touch before it merges,** over home Wi-Fi (`npm run dev -- --host`, chapter 7), for feel only. Changes nobody can see merge on green checks (the proposed change above).
 - **Merging publishes to GitHub Pages.** Half-built features stay behind flags with "coming in a later update"; missing pictures fall back to step 1's drawings.
 - **Each step ends with a release PR:** the version; a plain-English changelog; the step's flags on; a `docs/perf.md` row for both phones; a full `npm run balance` and the updated ladder chart against chapter 1's targets, with every bot check switched on so far passing (section 13); the reviewers' sign-off and name searches in `docs/hyderabad/REVIEW.md`; music approvals in `audio/catalog.json`; the HTTPS checklist (from step 6); "works in free-build" (from step 20); a `vX.Y.0` tag.
-- **Version numbers:** before 1.0, step N is 0.N.0; step 18 is 1.0.0; each later step adds one to the middle number. The number changes only in release PRs; between releases Settings shows the build's short code (0.4.0 · a1b2c3d). A fix after a release adds to the last number (0.4.1).
+- **Version numbers:** before 1.0, step N is 0.N.0; step 18 is 1.0.0; the 1.0 test's fixes are 1.0.1, 1.0.2 and so on; each later step adds one to the middle number. The number changes only in release PRs; between releases Settings shows the build's short code (0.4.0 · a1b2c3d). A fix after a release adds to the last number (0.4.1).
 - **Saves between steps:**
   - A save that fails validation goes to quarantine, and the newest valid backup loads with chapter 5's plain message; only if nothing opens does the player get **Load a copy** or a new city (chapter 7's load order).
   - Between releases, changes to `State` are additive with deterministic defaults and need no version bump. Each release bumps `formatVersion` once, with one migration and one fixture from a real played city. A change that can't be additive waits behind its flag until the release PR. CI migrates every fixture and runs 600 ticks.
@@ -585,11 +620,11 @@ Ordered by what you see most: ground, roads and homes first, then what the tutor
 |---|---|---|---|
 | Texture memory | 76 / 22 MiB (chapter 3 plus icon sheet) | Landmarks page ≤ 40% full, `movers` ≤ 70%, others ≤ 80% | Every step with art |
 | Download before play | 6 / 3 MB (chapter 7) | ≤ 5 / 2.5 MB | Every PR |
-| Decoded sound | 20 / 12 MB (chapter 6) | ≤ 16 / 10 MB | Every step with sound |
+| Decoded sound | 20 / 12 MB (chapter 6) | ≤ 16 / 10 MB, on High with every built style loaded (from step 9) | Every step with sound |
 | Rules at ×3 | ≤ 3 ms a frame, slowest tick ≤ 8 ms (chapter 7) | ≤ 2 ms on average, payday ≤ 4 ms (chapter 2; a slower payday is split over the month's last 3 days) | Every step that adds rules |
 | Movers, sorting, bubbles | ≤ 1.5 ms, cheap Android on Low (chapter 4) | The same | From step 12 |
 | Draw calls at night | 25 / 15 (chapter 3) | The same | From step 6 |
-| Frames | Android Low: median ≤ 33 ms, slowest 5% ≤ 50. iPhone High: median ≤ 20 ms, slowest 5% ≤ 33 (new) | The same | Every release |
+| Frames | Android Low: median ≤ 33 ms, slowest 5% ≤ 50. iPhone High: median ≤ 20 ms, slowest 5% ≤ 33 (new). Even pacing at a rate that suits the screen, and no shimmer when panning far out (from step 3) | The same | Every release |
 | JavaScript memory | 100 MB (chapter 7) | – | Every release |
 
 Festival crowds count inside the walker caps (64 High, 20 Low). If the rules take over 4 ms a frame for a minute at ×3, or a single tick takes over 16 ms, chapter 7's worker plan starts.
@@ -611,24 +646,26 @@ Festival crowds count inside the walker caps (64 High, 20 Low). If the rules tak
 **Devices:** the cheap Android every week and at every release; the borrowed iPhone, Samsung Internet, the Xiaomi browser, the sideways layout and computers at every release (30 to 60 minutes); friends' `?stress` results from step 3.
 
 **The Hyderabadi reviewers.** Every step that adds words, names, cards, Hyderabad pictures, or Café, Folk or Heritage music waits for their tick in `docs/hyderabad/REVIEW.md` (chapter 8's rule 9): in practice, every step.
+- **In about six rounds before 1.0** (added 25 December 2026), not a little at every step: by step 3's release (the palette and the first words), then around steps 7, 9, 12 (opening with the clothes question, before the 8 looks are rendered), 15 and 18. Each round covers everything since the last (rough). Between rounds, new content is on for you and waits behind its flag for everyone else. A **backup reviewer** is named early (section 14), so one busy month never stops a round.
 - **Name searches** against real Hyderabad businesses and places, recorded in `REVIEW.md`: Pauna Point and Imli Chai Company (step 4), Idli Junction (5), Café Shirin and Patang Bank (8), Dum Dastarkhwan and the street names (10), Chandni Talkies (16), the city bus (17), Hotel Musi View and Moti Galleria (18), Rangmahal Studios (22), your trams (24), the stadium (25), Boulderbyte Systems and the Cyber Quad (26), the ₹100 crore project (27).
 - **Facts checked first,** two sources per card and plaque, before each history step: 7 and 13 (chapter 1 and its plaques), 14, 18, 19 (five plaques), 21, 23 (1956, the statue's date), 26 (the pharma wording).
 - **The banned-terms scan** runs on every PR from step 2 over every language file, with chapter 8's list (such as "Liberation", "Police Action", "Operation Polo", "Razakars", "Bhagyanagar").
 - **When they're slow,** content waits behind its flag and work moves on, so a slow reply never blocks a step; only the five festivals, the three places of worship, and Heritage with Folk must wait whole (chapter 6 has the two styles join together, so neither comes first).
 - **Their time:** about 1 to 2 hours for most steps, 4 to 6 for the festival step: roughly 30 to 50 hours each over the project (rough).
 
-**Playtests with nobody helping:** step 7 (3 to 5 newcomers), step 15 (minutes 15 to 25), step 18 (5 to 10 people).
+**Playtests with nobody helping:** step 7 (3 to 5 newcomers), step 15 (minutes 15 to 25), step 18 (5 to 10 people). In the 1.0 test, you and a few friends play the whole loop.
 
 ## 14. What you need, and by when
 
 | What | Needed by | Until then |
 |---|---|---|
-| **Your OK** to buy one cheap Android with 3 GB: about ₹8,000 to ₹10,000 new, or ₹6,000 to ₹8,000 for an older or refurbished Redmi A-series (not confirmed yet) | Step 0's speed and memory checks | A borrowed 2 to 3 GB Android or your own phone; only those checks wait |
+| **Your OK** to buy one cheap Android with 3 GB: about ₹8,000 to ₹10,000 new (a 3 GB Redmi A5 lists at ₹8,999), or ₹6,000 to ₹8,000 for an older or refurbished Redmi A-series (still not confirmed, searched 25 December 2026) | Step 0's speed and memory checks | A borrowed 2 to 3 GB Android or your own phone; only those checks wait |
 | A borrowed older iPhone, ideally an XR (stuck on iOS 18, the oldest Safari; an SE (2nd generation) runs iOS 26 and 27, a newer floor) | Step 0 (about an hour) and each release (30 to 60 minutes) | Nothing is shared beyond family |
-| A computer you keep for the project, with roughly 20 GB free, for Blender (one LTS version), Node 24, ffmpeg and Playwright. Blender's Cycles can render on the processor, just slower (not confirmed yet for your computer; step 0 times a render) | Step 0 | – |
+| A computer you keep for the project, with roughly 20 GB free, for Blender (one LTS version), Node 24, ffmpeg and Playwright. Blender's Cycles can render on the processor without a graphics card, just slower (confirmed in Blender's manual); step 0 times a render on your computer | Step 0 | – |
 | Two Hyderabadi reviewers: a Telugu speaker and a Dakhni or Urdu speaker, from more than one faith, at least one a woman | Start asking now; by step 3's release | Their content waits behind flags |
+| A backup Hyderabadi reviewer, named early (added 25 December 2026) | With the two reviewers, by step 3's release | A round waits for the next free reviewer |
 | Confirm the waiting defaults: realism and landmark height (step 0), ✓ always (2), business depth (4), sideways layout (5), Maina's name (7), the clothes question (12), places of worship (14), budget tightness (16), the licence (19), Mahanagar at 50,000 (27) | As listed | Claude uses the README's defaults |
-| 3 to 5 newcomers; 5 to 10 playtesters | Steps 7 and 18 | – |
+| 3 to 5 newcomers; 5 to 10 playtesters; a few friends who play the whole loop | Steps 7 and 18; the 1.0 test | – |
 | Drum recordings with written consent | Before step 14 | Marked stand-ins |
 | Translators: a Telangana Telugu speaker, a Hindi speaker who knows Hyderabadi usage | Step 29 | – |
 | 12 Android testers for 14 days in a row | After the full game is released (decision 2) | – |
@@ -656,6 +693,10 @@ The Blender scripts, the `.blend` scene, the catalog and `docs/perf.md` all live
 ## 16. Scope control
 
 - **If time runs short, delay in this order:** each style's third piece; the full 1.0's extras, if you chose them; express buses (keeping trams); flyovers and the stadium; challenges; Hindi after Telugu. Cutting any of the 21 features needs your OK.
+- **Cuts kept ready before 1.0** (added 25 December 2026). The list above all comes after 1.0; these shorten the road to 1.0. They are used only if the re-estimate after step 3 or step 8 comes out long, and you pick which. Together they bring 1.0 about 5 to 9 sessions sooner (rough), and the whole game's total stays the same, because the work moves rather than goes:
+  - Chowmahalla and the bangle bazaar move to 1.1 (step 19). History chapter 2 keeps its third star (20 homes at level 2), so chapter 3 still opens; 1.0 then has two landmarks.
+  - One festival piece shared by all five festivals, each with its own sting, so they stay equal. The five own pieces are placed when steps 19 to 29 are re-planned in the 1.0 test.
+  - Heritage and Folk start with one piece each, so chapter 6's two-pieces test waits for their second pieces, which are placed in the same re-plan.
 - **Never cut:** the respect rules and reviews; saving safety; the cheap-phone checks; all five festivals together, each with its 4 decorations; places of worship arriving in groups.
 - **Cuts that later steps forbid** (each step's smallest version respects them): the fixed map parts (step 2), the Low pack (3), parks (5, for the tutorial), lake cleanliness (11, for the festivals), the biryani restaurant (10, for the ladder), floods (16, for the Great Rain), Transport (17, for the towers).
 - **The later features, in order:** photo mode and free-build (step 20: cheap, delightful, good for sharing), challenges (28: they reuse floods, trams and the Metro), Telugu and Hindi (29: translated once, after the text settles). Photos or free-build can move earlier without harm.
@@ -676,22 +717,32 @@ The Blender scripts, the `.blend` scene, the catalog and `docs/perf.md` all live
 - *Recommended: A.* Each app doubles the testing in the middle of a long project, for a game that already works on every phone through its link. B stays ready for when people ask.
 - **Decided on 24 December 2026: web only until the full game is released (step 27),** then the phone apps, with the costs and steps above.
 
-**Decided on 25 December 2026, after `PLAN.md`:** you accepted every waiting default in the plan's README, including hospitals and fire stations in step 22 (above) and the rooftop kite only in January, and six of the seven proposals in `PLAN.md`'s reviews. Not chosen: bringing people and autos forward to step 4. The six accepted proposals are sized and added to these steps before the step that needs them; the session totals above don't include them yet.
+**Decided on 25 December 2026, after `PLAN.md`:** you accepted every waiting default in the plan's README, including hospitals and fire stations in step 22 (above) and the rooftop kite only in January, and six of the seven proposals in `PLAN.md`'s reviews. Not chosen: bringing people and autos forward to step 4. The six accepted proposals are sized and now sit in these places, inside the totals above:
+
+- **The 1.0 test:** its own stage after step 18 (3 to 7 sessions, 6 to 10 of your hours; section 5), with the third re-estimate and the third go or no-go checkpoint.
+- **The early art-risk test:** step 0, or step 3 at the latest (1 to 2 art sessions, 1 of your hours).
+- **Cuts kept ready before 1.0:** section 16, steps 14 and 15. No sessions unless used; then 1.0 comes about 5 to 9 sessions sooner.
+- **Easier art work:** step 3 for the scripts, Claude's own render check and `?gallery` (1 to 2 sessions); steps 16 and 18 for the test cities (up to 1 session each).
+- **Smoother motion:** measured in step 0, built in step 3 (up to 1 session), checked at every release (section 13).
+- **The smaller ideas:** every music style loaded once on High in step 9 (no extra sessions); nights never too dark and Always day in step 6, in Settings from step 7 (up to 1 session); six review rounds in section 13, and the backup reviewer in section 14.
+
+The whole game moves from 234–385 to 239–400 sessions, and version 1.0 from 143–231 to 145–239.
 
 ## 18. Risks and how we avoid them
 
 | Risk | How we avoid it |
 |---|---|
-| The project outlasts your enthusiasm | A release every 2 to 10 weeks at 2 sessions a week; the new look early; 1.0 as the finish line; two re-estimates and two go or no-go checkpoints; decision 1 |
-| The new look disappoints | Step 0 before any pipeline; two cheap rounds of palette and light |
+| The project outlasts your enthusiasm | A release every 2 to 10 weeks at 2 sessions a week; the new look early; 1.0 as the finish line; three re-estimates and three go or no-go checkpoints, the last in the 1.0 test; cuts kept ready before 1.0; decision 1 |
+| The new look disappoints | Step 0 before any pipeline, including the three hardest pictures (an auto, a person, the Charminar); two cheap rounds of palette and light |
+| Motion looks jerky on cheap phones | Frame rates that suit each screen; a steady 30 before an uneven 50; pacing and far-zoom shimmer checked in steps 0 and 3 and at every release |
 | iPhone Safari reloads from memory | A real memory probe with headroom; budgets per step; Low for 2 GB phones; the crash guard |
 | The live game or a save breaks | Flags, fallback pictures, CI, playing before merging, reverts; migrations and quarantine from the first save; the pre-migration copy |
 | A beginner stalls inside a step | Small PRs, a checklist per step, one task per session, smallest versions |
-| Art takes over | Art ordered by what you see most; the lean 1.0; landmarks spread over steps |
+| Art takes over | Art ordered by what you see most; the lean 1.0; landmarks spread over steps; step 0's art-risk hours in the first re-estimate; readable scripts, Claude's own render check and `?gallery`; cuts kept ready before 1.0 |
 | The music doesn't pass your ear | Sketches in step 4; two rounds, then a new piece; at least three styles |
 | The money ladder is wrong | The bot on every PR; the whole ladder watched from step 8; a tuning pass in step 18 |
 | Content hurts someone | Reviewers on every step; checked facts and names; the banned-terms scan; equal festivals; places of worship in groups |
-| People are missing when needed | Section 14's list; content waits behind flags; marked stand-ins |
+| People are missing when needed | Section 14's list; content waits behind flags; marked stand-ins; a backup reviewer named early; reviews in about six rounds |
 | Transport tangles the core | One simple bus mode in the first loop; the rest after 1.0 |
 | Phaser 3 code slips in | A pinned version, the v4 guides, the type checker (chapter 7) |
 
@@ -713,7 +764,11 @@ The Blender scripts, the `.blend` scene, the catalog and `docs/perf.md` all live
 | `navigator.deviceMemory` exists only in Chromium browsers | Confirmed; it needs HTTPS and is rounded, so the plan records what the test phone reports | [Can I use](https://caniuse.com/mdn-api_navigator_devicememory), [MDN](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/deviceMemory) |
 | Each extra megabyte loses a couple of percent of players; Poki asks for under 8 MB at the start | Corrected: Poki's requirements say under 8 MB at the start, and its engine guide at most 5 MB at the start and 8 MB in all; the per-megabyte loss isn't confirmed and isn't used (the plan aims for 5 MB by 1.0) | [Poki requirements](https://sdk.poki.com/new-requirements), [Poki guide](https://developers.poki.com/guide/web-game-engines), [Poki blog](https://poki.com/blog/how-we-made-cannon-clash-load-fast-and-boosted-conversion) |
 | VSCO 2 Community Edition and Freesound CC0 samples may be kept in a public repository | Confirmed for VSCO 2 CE (CC0); Freesound licences are per sound, so only sounds marked CC0 qualify, or CC BY with a credits line when no CC0 file fits (as chapters 6 and 7 allow), and `check:credits` records each one | [Versilian Studios](https://versilian-studios.com/vsco-community/), [CC0 deed](https://creativecommons.org/publicdomain/zero/1.0/) |
-| Blender's Cycles renders on a processor without a graphics card | Not confirmed yet (step 0 times a render on your computer) | – |
+| Blender's Cycles renders on a processor without a graphics card | Confirmed (searched 25 December 2026): CPU rendering uses the processor and supports every Cycles feature, and a graphics card is an option you set up; how fast it is on your computer is still step 0's to measure | [Blender manual: render settings](https://docs.blender.org/manual/en/latest/render/cycles/render_settings/index.html), [Blender manual: GPU rendering](https://docs.blender.org/manual/en/latest/render/cycles/gpu_rendering.html) |
+| Cycles has a shadow catcher, for step 0's separate shadow pass | Confirmed (searched 25 December 2026): an object's visibility settings include Shadow Catcher, and there is a Shadow Catcher pass; the spike still tests our exact setup (chapter 3 records the same) | [Blender manual: object settings](https://docs.blender.org/manual/en/latest/render/cycles/object_settings/object_data.html), [Blender manual: passes](https://docs.blender.org/manual/en/latest/render/layers/passes.html) |
+| A new 3 GB Redmi A-series costs about ₹8,000 to ₹10,000; an older or refurbished one about ₹6,000 to ₹8,000 | New price confirmed (searched 25 December 2026): Digit lists the Redmi A5 at ₹8,999 with 3 GB and ₹9,999 with 4 GB (updated October 2026); it launched at ₹6,499 in April 2025. Not a retailer's page: Xiaomi's and the price sites' own pages refused automated reading. Older or refurbished price: still not confirmed (searched 25 December 2026) | [Digit](https://www.digit.in/mobiles/redmi-a5-price-in-india.html), [Telangana Today](https://telanganatoday.com/redmi-a5-launched-in-india-with-android-15-120hz-display-and-32mp-camera-starting-at-rs-6499) |
+| Many cheap phones' screens refresh faster than 60 times a second (smoother motion) | Partly confirmed (searched 25 December 2026): the Redmi A5 has a 120 Hz screen, from launch reports; the reviews' 90 Hz isn't checked, so step 0 records each test phone's rate | [Telangana Today](https://telanganatoday.com/redmi-a5-launched-in-india-with-android-15-120hz-display-and-32mp-camera-starting-at-rs-6499), [Croma](https://croma.com/unboxed/redmi-a5-launched-in-india) |
+| Hyderabad grew famous for pearls; Laad Bazaar, beside the Charminar, sells bangles (step 14's card) | Confirmed (searched 25 December 2026), as chapter 8 records; the reviewers still check the card's wording | [Incredible India](https://incredibleindia.gov.in/en/telangana/hyderabad/the-best-places-to-shop-in-hyderabad-for-every-budget), [AramcoWorld, "City of Pearls" (1998)](https://archive.aramcoworld.com/issue/199805/city.of.pearls.htm) |
 
 ## Review notes
 
@@ -724,6 +779,7 @@ The Blender scripts, the `.blend` scene, the catalog and `docs/perf.md` all live
 - The reviewers check every step, with name searches, facts checked first, the banned-terms scan and the palette check scheduled, plus fairness fixes for the festival challenge, the muggulu, the year-1 kites and Bonalu's venue.
 - The decisions changed to how full 1.0 should be (lean recommended) and phone apps (web only recommended); sharing widely is settled at 1.1.
 - Facts corrected: rupee amounts at about ₹92 to the dollar, the test phone's price, the XR as the oldest iPhone, two-wheelers at about 70% of registered vehicles, and Poki's 5 MB and 8 MB.
+- **25 December 2026: the six accepted review proposals added and sized.** The 1.0 test is a new stage after step 18 (3 to 7 sessions, 6 to 10 of your hours), with a third re-estimate and a third go or no-go checkpoint. Step 0 gains the art-risk test (an auto, a walking person, a quick first Charminar; 1 to 2 art sessions) and the frame-pacing measurement. Step 3 gains easier art work (readable scripts, Claude's own render check, `?gallery`) and frame rates that suit each screen (1 to 3 sessions in all). Steps 16 and 18 get test cities for Town and the Great Rain, step 6 gets nights that are never too dark and Always day, and step 9 loads every music style once on High. The cuts kept ready before 1.0 are in section 16, and the six review rounds and the backup reviewer are in sections 13 and 14. New totals: 239 to 400 sessions (code 114 to 177, art 92 to 165, sound 33 to 58), up from 234 to 385; version 1.0 at 145 to 239, up from 143 to 231; your time about 115 to 175 hours. The shares stay about 40% art and 15% sound. Four "not confirmed yet" markers checked: Cycles on a processor and the shadow catcher confirmed in Blender's manual, the pearls and Laad Bazaar facts confirmed, and the new phone's price confirmed from a price listing, while the older or refurbished price is still not confirmed.
 
 ## Sources
 

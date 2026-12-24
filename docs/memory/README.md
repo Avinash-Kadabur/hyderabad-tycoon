@@ -22,20 +22,20 @@ Last updated: 24 December 2026.
   decisions and chapter 9's two on 24 December 2026, and on 25 December 2026 accepted every smaller default and
   six of the plan reviewers' seven proposals (all in [decisions.md](decisions.md)). See
   [plan/README.md](plan/README.md).
+- **Since then (25 December 2026):** the six accepted proposals are in chapter 9, so the whole game is now
+  about 239 to 400 sessions and version 1.0 about 145 to 239; and every fact the chapters marked "not confirmed
+  yet" has been checked (17 still have no reliable source online).
 - **Nothing new is built yet.** The game on the site is still step 1. Building starts with chapter 9's step 0.
 
 ## Next steps
 
-1. **Add the six accepted review proposals to chapter 9** (they are listed in [plan/PLAN.md](plan/PLAN.md), in
-   "The reviews' proposals"): size each in sessions and put it in the step that needs it. The early art-risk
-   test and the art-work helpers belong in step 0, so do those first, at the start of step 0.
-2. **Plan leftovers** (details in [plan/README.md](plan/README.md)). Neither blocks step 0:
-   1. Check the rest of the facts the chapters mark "not confirmed yet" (`PLAN.md`'s check covered the 48 the
-      plan relies on most).
-   2. Optional: fact-check the 24 game notes.
-3. **Start building,** one playable step at a time, in chapter 9's order. The first is step 0, the spike: an art
-   and phone test that decides the look. The owner's part: buy the cheap Android test phone, borrow an older
-   iPhone, and pick the look and the landmark height from the test pictures.
+1. **Start building,** one playable step at a time, in chapter 9's order. The first is step 0, the spike: an art
+   and phone test that decides the look, now with the early art-risk test (one auto, one walking person and a
+   quick Charminar). The owner's part: buy the cheap Android test phone, borrow an older iPhone, and pick the look
+   and the landmark height from the test pictures.
+2. **Before each step,** check again any of its facts still marked "Still not confirmed" (17 across the
+   chapters).
+3. **Optional:** fact-check the 24 game notes (see [plan/README.md](plan/README.md)).
 
 ## Starting on a new computer
 
@@ -47,8 +47,7 @@ The repo holds the whole project, including this memory, so nothing else needs c
 2. In a terminal: `gh auth login`, then
    `gh repo clone Avinash-Kadabur/hyderabad-tycoon`, `cd hyderabad-tycoon`, `npm install`.
 3. Check the game runs: `npm run dev`, then open the address it prints.
-4. Start Claude Code in that folder (`claude`) and say: **"Read docs/memory/README.md and start step 0"**. To
-   finish the plan's leftovers first, say: "Read docs/memory/README.md and finish the plan's leftovers".
+4. Start Claude Code in that folder (`claude`) and say: **"Read docs/memory/README.md and start step 0"**.
 
 ## Working with the owner
 

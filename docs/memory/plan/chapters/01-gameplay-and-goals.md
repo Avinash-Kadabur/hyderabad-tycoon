@@ -78,7 +78,7 @@ There are four honest links and no back doors.
 | February to May | Dry, hot season |
 | June to September | Monsoon: lakes fill, streets can flood (light rain into October) |
 | July | Bonalu |
-| September | Ganesh immersion (month not confirmed yet) |
+| September | Ganesh immersion |
 | October | Bathukamma, on the lakes |
 | May, then moves | Ramzan nights, one month long, in May in years 1 to 3, then sliding one month earlier every 3 game years, as the real dates slide through the solar year |
 | December | A one-line year-end card |
@@ -370,7 +370,7 @@ The **‹** and **›** buttons show the next two problems (chapter 5; a swipe m
 - `src/sim/offline.ts`: elapsed time clamped to 0–8 hours, negative clock jumps ignored. Store `lastSeenAt` on every autosave, on `visibilitychange` and on `pagehide`, because iPhone Safari can close a hidden tab without warning.
 - Cap the frame step (at most 0.25 s of simulation per frame) so a long absence is handled only by `offline.ts`, never as a catch-up burst.
 - Speeds `[0, 1, 2, 3]` run 0, 1, 2 or 3 times as many fixed 100 ms ticks, never a longer tick, so results never depend on speed (chapter 7). Payday coins come from at most 3 businesses as pooled sprites (chapter 3 sets the effects budget).
-- Safari may delete a website's saved data after 7 days without a visit (not confirmed yet). Chapters 5 and 7 handle save export and the "Add to Home Screen" hint.
+- Safari may delete a website's saved data after 7 days of Safari use without the player interacting with the site; a Home Screen app has its own count. Chapters 5 and 7 handle save export and the "Add to Home Screen" hint.
 
 ## 7. Failure and difficulty
 
@@ -486,8 +486,8 @@ The save must hold: `formatVersion`, `mode`, `difficulty`, calendar month, rando
 | The monsoon brings rain from June to October | Confirmed: mainly June to September, withdrawing about mid-October | [Telangana Today](https://telanganatoday.com/monsoon-begins-withdrawal-from-telangana) |
 | The great Musi flood and the reservoirs that followed | Corrected: the story card says "1908" with no exact day | [Telangana Today: 1908 flood](https://telanganatoday.com/hyderabads-1908-musi-flood-how-a-disaster-transformed-the-city) |
 | Sankranti kites in mid-January; Bonalu in Ashada; Bathukamma on lakes during Navratri | Corrected: Bonalu is about July, not July to August | [Incredible India: Kite Festival](https://www.incredibleindia.gov.in/en/festivals-and-events/telangana/international-kite-sweet-festival), [Incredible India: Bonalu](https://www.incredibleindia.gov.in/en/festivals-and-events/telangana/bonalu), [Telangana Tourism: Bathukamma](https://telanganatourism.gov.in/bathukamma/about-bathukamma.html) |
-| Ganesh immersion falls about September | Not confirmed yet | – |
-| Ramzan's dates slide earlier through the solar year | Not confirmed yet (general knowledge) | – |
+| Ganesh immersion falls about September | Confirmed (25 December 2026): the Hussain Sagar immersion was set for 6 September in 2025 and 25 September in 2026; it follows the lunar calendar, so the date moves | [Telangana Today 2025](https://telanganatoday.com/ganesh-idol-immersion-in-hyderabad-to-be-held-on-september-6-at-hussain-sagar), [Telangana Today 2026](https://telanganatoday.com/ganesh-bids-adieu-amid-drums-dances-and-devotion-in-hyderabad) |
+| Ramzan's dates slide earlier through the solar year | Confirmed (25 December 2026): the lunar year is about 11 days shorter, so Ramzan comes about 10 to 11 days earlier each year, a full cycle in about 33 years | [IslamQA](https://islamqa.info/en/answers/170701/why-does-ramadan-change-every-year) |
 | The Nizams' rule of Hyderabad dates from 1724 | Confirmed in chapter 8, which owns history: "From 1724 the Nizams ruled the region on their own" | [Chapter 8](08-the-hyderabad-layer.md) |
 | "Hau", "nakko" and "kaiku" mean yes, no and why in Dakhni | Confirmed | [Hyderabad History Project](https://medium.com/@hyderabadhistoryproject/not-urdu-not-hyderabadi-hindi-it-s-dakhni-understanding-our-spoken-language-7520ff4ced06) |
 | Irani cafés and "Ek pauna, do biscoot" | Confirmed; the phrase is fading, so it's a nostalgic touch | [The News Minute](https://www.thenewsminute.com/article/ek-pauna-do-biscoot-why-hyderabads-irani-cafes-are-disappearing-115625) |
@@ -501,11 +501,11 @@ The save must hold: `formatVersion`, `mode`, `difficulty`, calendar month, rando
 | Homes upgrade when each need group passes a threshold, not every need; extra gives a gold bonus | Confirmed | [Anno Union devblog](https://www.anno-union.com/?p=20803) |
 | A city builder moves the whole city through four eras | Confirmed | [Gamepressure: Tropico 6 eras](https://www.gamepressure.com/tropico-6/eras/z6c003) |
 | Endless generated goals after the campaign | Corrected: confirmed that they exist; the reason given in the research is not confirmed | [Steam discussions](https://steamcommunity.com/app/2185060/discussions/0/594018181914318634) |
-| Another city builder locks transit far behind the traffic problem | Not confirmed yet (used only as a reason for buses at Town) | – |
+| Another city builder locks transit far behind the traffic problem | Confirmed (25 December 2026): a review says TheoTown locks buildings and infrastructure until a population level, and the city needed transit well before any was offered | [148Apps: TheoTown review](https://www.148apps.com/reviews/theotown-review/) |
 | JavaScript holds whole numbers exactly up to about 9 × 10^15 | Confirmed | [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/MAX_SAFE_INTEGER) |
 | `Intl.NumberFormat('en-IN')` can't give lakh and crore labels | Corrected: compact notation does give "10L" and "1.3Cr"; we write our own helper for the exact look and older phones | [MDN: Intl.NumberFormat](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat/NumberFormat) |
-| Free-build modes are usually separate cities with goals off | Not confirmed yet (our design choice either way) | – |
-| Safari deletes site data after 7 days without a visit | Not confirmed yet | – |
+| Free-build modes are usually separate cities with goals off | Still not confirmed (searched 25 December 2026); it is our design choice either way | – |
+| Safari deletes site data after 7 days without a visit | Corrected (25 December 2026): only days of Safari use count, and the player must not interact with the site; Home Screen apps have their own count and aren't expected to lose data | [WebKit blog: Full Third-Party Cookie Blocking and More](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/) |
 
 ## Review notes
 
