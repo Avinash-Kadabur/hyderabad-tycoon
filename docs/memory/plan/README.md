@@ -30,13 +30,14 @@ Status on 24 December 2026: 8 of 9 written. Chapter 9 is next.
 | 3 | [The look](chapters/03-the-look.md) | Written; main decision made |
 | 4 | [Characters](chapters/04-characters.md) | Written |
 | 5 | [Controls and onboarding](chapters/05-controls-and-onboarding.md) | Written |
-| 6 | [Sound](chapters/06-sound.md) | Written; one question needs the owner's answer first |
+| 6 | [Sound](chapters/06-sound.md) | Written; music decisions made |
 | 7 | [Engine and tech](chapters/07-engine-and-tech.md) | Written |
 | 8 | [The Hyderabad layer](chapters/08-the-hyderabad-layer.md) | Written |
 | 9 | How to build it step by step | To do, after all the others |
 
-The chapters are long (about 8,500 to 14,000 words each). Each starts with the plain picture, and the exact
-details sit in subsections titled "For the builder".
+The chapters are long (about 8,500 to 14,000 words each, and chapter 6 about 20,000 since the music became
+five styles). Each starts with the plain picture, and the exact details sit in subsections titled "For the
+builder".
 
 ## Decisions
 
@@ -46,6 +47,8 @@ Decided by the owner:
 |---|---|---|
 | 1 | How should eras (1591 to today) work? | **Decided on 23 December 2026:** a modern city with five history chapters |
 | 3 | May Claude build the custom 3D models and landmarks by writing Blender scripts? | **Decided on 23 December 2026:** yes, and the owner reviews every picture |
+| 6 | May Claude compose the music? | **Decided on 24 December 2026:** yes, as notes played with free (CC0) instrument recordings; the owner approves every piece by ear |
+| 6 | How Hyderabadi should the music sound? | **Decided on 24 December 2026:** the game has 3 to 5 different types of music instead of one style. Chapter 6 now has five that take turns (Café, Folk, Heritage, Modern and Cosy), and players can pick one in Settings |
 
 Waiting for the owner. Until then, the plan uses the recommended default:
 
@@ -63,16 +66,6 @@ Waiting for the owner. Until then, the plan uses the recommended default:
 | 4 | Should ordinary citizens wear faith-specific dress? | Everyday clothes for the first 8 looks. In chapter 3's art test, the reviewers then compare two street scenes: everyday clothes only, and a mix where each person's name and look stay consistent and visible markers are rare |
 | 5 | Should every build wait for a ✓ tap? | Yes, always; a switch in Settings can later let small strokes build as soon as you lift your finger |
 | 5 | What happens when a phone is turned sideways? | A simple sideways layout from the first loop (one top row, the tools in a column on the right), the same one computers and tablets use |
-| 6 | How Hyderabadi should the music sound? | A light flavour: a calm base with tabla, dholak, bansuri and plucked strings, and each festival with its own instruments. The owner picks by ear from the sound test |
-
-Needs the owner's answer before chapter 9 plans the music work, so the plan assumes no default:
-
-- **Chapter 6: may Claude compose the music?** Claude would write each tune as notes in a text file, like
-  sheet music, and the game would play them with free (CC0) recordings of real instruments. No tool generates
-  any audio, but the tunes would be composed by an AI, and the owner's rule bans AI music generators.
-  Recommended: yes, with the owner approving every piece by ear. If no, the music comes from finished CC0 or
-  CC BY pieces by human composers, which are about 40 times bigger to download and can't follow the city, the
-  night or the rain.
 
 Settled on 24 December 2026 by the plan's rule that the chapter owning a topic wins. The owner can reverse
 either:
@@ -100,8 +93,7 @@ The decided ones are also recorded in [../decisions.md](../decisions.md).
 
 ## Still to do
 
-1. Write chapter 9, which needs all the others. The owner should answer chapter 6's music question first,
-   because chapter 9 orders the music work.
+1. Write chapter 9, which needs all the others.
 2. Fact-check the 24 game notes in [../research/games/](../research/games/). This is optional, because each
    chapter already checks the facts it relies on.
 3. Join the chapters into `PLAN.md`, critique it from two sides, fix it, and check every fact it relies on,
@@ -140,19 +132,22 @@ The decided ones are also recorded in [../decisions.md](../decisions.md).
   (about 200 pictures) doesn't yet include the highway, substation and borewell tank needed from minute one, or
   chapter 8's small pieces for the first loop: chapter 9 sets that count when it orders the art.
 - Also for chapter 9: chapter 6's list of sound work and chapter 7's "When each piece arrives" table need
-  merging into one order, and chapter 4's `movers` page and chapter 5's icon sheet join chapter 3's art plan.
+  merging into one order (with the music in five batches, each after the owner approves its pieces by ear), and chapter 4's `movers` page and chapter 5's icon sheet join chapter 3's art plan.
 - Facts marked "not confirmed yet" in the chapters should be checked when the chapter that needs them is
   written, and all of them in the final check of `PLAN.md`.
 
 ## Small open points
 
-The cross-check of chapters 4, 5 and 6 left these for chapter 9 or the final check of `PLAN.md`:
+The cross-checks of chapters 4, 5 and 6, and of the music rework, left these for chapter 9 or the final check
+of `PLAN.md`:
 
 - How long a day of light lasts. Chapters 4 and 6 assume one per game month (60 seconds), with night about a
-  third of it; chapter 3 doesn't say.
+  third of it; chapter 3 doesn't say. Chapter 6's night arrangement waits for the next section of the music
+  (every 20 to 40 seconds), so it can lag a 20-second night; check it when the day length is settled.
 - Chapter 5 shows the Rain map only from the first waterlogged street, but chapter 2 wants it for laying drains
   before the rain, so the first flood always comes as a surprise.
 - Chapter 6's advisor tune plays on every card, which in the tutorial means every 30 to 60 seconds, so it may
-  need a minimum gap. Chapter 6 also doesn't say whether plain warning cards play it when Tips is Off, or what
-  plays with chapter 1's December year-end card.
+  need a minimum gap. Chapter 6 also doesn't say whether plain warning cards play it when Tips is Off.
 - Chapter 5's HTML icon sheet (one 1024² WebP picture) isn't counted in chapter 3's memory table yet.
+- Folk's piece "Kite rooftops" recalls Sankranti's kite flyers all year. The Hyderabadi reviewers may prefer a
+  title that no festival owns, so the five festivals stay equal (chapter 8).

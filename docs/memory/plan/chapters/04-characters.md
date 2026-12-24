@@ -173,7 +173,7 @@ Two more: "Taxes up again? Hmm." (home tax over 14%, from Village tier when the 
 | "Mast undi, this lane!" | mast undi: it's great (Telugu, with *mast* borrowed from Hindi and Urdu) | Lovely band | "This lane looks great!" |
 | "Abba! A new floor on our house!" | abba: wow (Telugu) | Home upgraded this month | "Wow! A new floor on our house!" |
 | "Zabardast biryani!" | zabardast: brilliant | Your biryani restaurant within reach | "Brilliant biryani!" |
-| "Ek pauna, do biscoot!" | one three-quarter cup of chai, two biscuits | Your Irani café within 4 tiles | |
+| "Ek pauna, do biscoot!" | one pauna (an Irani chai), two biscuits | Your Irani café within 4 tiles | |
 | "One more chai, please!" | | Your chai stall within reach | |
 | "Pauna Point is the best in town!" | | Your busiest business nearby (its panel name) | |
 | "Chai so cheap here, I'll have two!" | | Your budget prices nearby | |

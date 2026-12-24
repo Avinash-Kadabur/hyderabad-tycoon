@@ -62,6 +62,7 @@ The reviewers read more items in the changelog that matter to us (not confirmed 
 | Node | One exact 24.x.y in `.nvmrc` and `"engines"` (Capacitor 9 needs 24 or later); CI reads `.nvmrc` instead of `lts/*` |
 | `idb`, `fake-indexeddb`, `@playwright/test` and its Chromium build, `vite-plugin-pwa`, `workbox-precaching`, `@fontsource/baloo-tammudu-2`, `free-tex-packer-core`, `sharp` | The exact version on the day each is added, written into this table in the same pull request |
 | Blender | One LTS release, in `art/BLENDER_VERSION`; `render.py` stops if `bpy.app.version` differs |
+| ffmpeg | The exact version CI installs with `apt-get` for `audio:pack` and `check:audio` (chapter 6), written here in the same pull request |
 | GitHub Actions | Pinned to commit SHAs with the version in a comment; Dependabot, set to `github-actions` only, opens the update pull requests |
 
 - **Phaser 3 code slipping in.** AI assistants often write Phaser 3 code. The package ships a `skills/` folder of 28 short guides, including `v3-to-v4-migration` and `v4-new-features`. Read the relevant one before using an API, and let `tsc` catch mismatches.
@@ -263,7 +264,7 @@ A cream loading card with a progress bar shows while chapter 3's start-up pictur
 | `landmarks` art, loaded after the start | 3 MB | 1 MB |
 | All art (chapter 3's cap) | 8 MB | 3 MB |
 
-Music and ambience load after play starts; chapter 6 sets their sizes. A web-games portal reports that each extra megabyte before play loses a couple of percent of players and asks for under 8 MB at the start (not confirmed yet).
+Music and ambience load after play starts, and music only for the styles in use, with one style's instruments unpacked at a time; chapter 6 sets their sizes. A web-games portal reports that each extra megabyte before play loses a couple of percent of players and asks for under 8 MB at the start (not confirmed yet).
 
 ### For the builder
 - **Boot order** in `main.ts`:
@@ -286,7 +287,7 @@ Music and ambience load after play starts; chapter 6 sets their sizes. A web-gam
   - Kill switch: a documented `sw.js` that unregisters itself and empties its caches.
   - Not registered inside the Capacitor apps. Note that Safari's 7-day rule deletes the service worker and its cache too, so the first visit after that downloads everything again.
 - `manifest.webmanifest` (`display: standalone`, portrait, the theme colour from `palette.json`, 192 and 512 px icons rendered from the chai stall) and an `apple-touch-icon` replace the emoji favicon.
-- Put Phaser in its own long-lived file (Vite's chunk options). `scripts/check-size.ts` fails CI when gzipped sizes go over the table.
+- Put Phaser in its own long-lived file (Vite's chunk options). `scripts/check-size.ts` fails CI when gzipped sizes go over the table. It counts only what loads before play: chunks that load later, such as chapter 6's music scores, don't count towards the 150 KB.
 
 ## 8. Performance and memory
 
@@ -313,7 +314,7 @@ The gap between 3 and 4 ms is room to optimise (slicing, caching) before taking 
 **A second district** (chapter 1's question). Technically, the safe way is a separate 64×64 map you travel to, with one district drawn and fully simulated at a time and the others summed up monthly. One bigger map is worse: 128×128 has 4 times the tiles in memory, in saves and in every network search. Saves carry a district id from the start. Whether and when is chapter 9's call.
 
 ### For the builder
-- `?perf` works on any city. It shows fps and the current cap, frame time (median and slowest 5%), sim time, ticks per frame, the measured month length, draw calls, sprites, atlas pages, `persist()` status and, where the browser offers it, JavaScript memory. Sim time is total time over one second divided by frames, plus the slowest month tick, because Safari's timer is too coarse to time a single short tick.
+- `?perf` works on any city. It shows fps and the current cap, frame time (median and slowest 5%), sim time, ticks per frame, the measured month length, draw calls, sprites, atlas pages, `persist()` status, decoded sound and the kept music bytes (chapter 6) and, where the browser offers it, JavaScript memory. Sim time is total time over one second divided by frames, plus the slowest month tick, because Safari's timer is too coarse to time a single short tick.
 - `?stress` (chapter 3) also runs the sim at ×3 and has a **Copy results** button. It copies one line with the device, browser, quality, Low Power Mode (asked once, as iPhone pages can't read it) and the numbers, to paste into `docs/perf.md` or send on WhatsApp. Test iPhones with Low Power Mode off.
 - `?simprof` (chapter 2) shows the milliseconds each of the 20 day slots takes, so you can see which job is slow when the sim budget is over. It averages over many game days, because Safari's timer is too coarse to time one slot.
 - `crashGuard.ts` writes `{ since, quality }` to `localStorage` while the page is visible and clears it on hide and `pagehide`. If it is still there at start-up, the page died while visible.
@@ -341,7 +342,7 @@ CI runs on every pull request and every push to `main`:
    - `check:art`: chapter 3's manifest and licence checks;
    - `check:credits`: every sound has a `CREDITS` row under CC0 or CC BY, or is the game's own (`own-recording`, `code` or `score`, chapter 6), each with a proof file. Pixabay, Sonniss and BBC files stay out: chapter 6 reads Pixabay's licence as forbidding raw files in a public repository (the same reason chapter 3 dropped Quaternius);
    - `check:licences`: every npm package in the build is MIT, ISC, BSD, Apache-2.0, 0BSD, CC0 or OFL-1.1, and it writes `public/licences.txt` for the credits screen.
-6. `npm run build`, then `check:size`.
+6. `npm run build`, then `check:size`, then `npm run audio:render` and `check:audio` (chapter 6): sound loudness and sizes, and on production builds every sound's review and every music piece's approval and likeness records.
 7. **Smoke test:** Playwright opens the built game with `?demo` in headless Chromium launched with `--use-angle=swiftshader --enable-unsafe-swiftshader` (CI machines have no graphics chip, and recent Chrome no longer falls back to software WebGL by itself). It waits for a `ready` flag set only after the first WebGL frame, and fails on any console error or failed download, so it can't pass on the "can't run" card. The Playwright browser is cached between runs.
 8. On `main` only: publish to GitHub Pages, as today.
 

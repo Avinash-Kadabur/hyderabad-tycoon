@@ -412,7 +412,7 @@ The **‹** and **›** buttons show the next two problems (chapter 5; a swipe m
 | 13 | Autos, buses, MMTS, Metro | Autos from start; buses at Town; MMTS at City; Metro at ₹10 crore | A problem, then a fix you own | Hyderabad layer |
 | 14 | Thought bubbles | Minute 1 | Feedback with a face | Charm |
 | 15 | Friendly advisor | Minute 0 | Teaches through small tasks | Charm |
-| 16 | Day and night, rain, animation, sound, music | From the first build (chapters 3, 6) | Mood and life | Charm |
+| 16 | Day and night, rain, animation, sound, music in five styles | From the first build (chapters 3, 6); two music styles first, the others as the city grows | Mood and life | Charm |
 | 17 | The city looks nicer the better you run it | Home levels, decorations | Beauty is the reward | Charm |
 | 18 | Free-build mode | "New city" menu | Pure creativity | Later |
 | 19 | Photo mode | Menu and milestone screens | Sharing on WhatsApp | Later |

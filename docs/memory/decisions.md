@@ -81,6 +81,17 @@ Made on 23 December 2026, after plan chapters 1 and 3:
   (boxes, arches, domes) in code, the same way step 1's art was drawn in code, and the owner reviews every
   picture. No AI image generator or AI 3D generator is used. See [plan chapter 3](plan/chapters/03-the-look.md).
 
+Made on 24 December 2026, after plan chapter 6:
+
+- **Claude may compose the music.** Claude writes each tune as notes in a text file, like sheet music, and the
+  game plays them with free (CC0) recordings of real instruments and sounds made in code. No AI tool generates
+  any audio. The owner approves every piece by ear; each piece is checked for any likeness to film songs, other
+  games' music or well-known tunes, and any traditional folk tune used is named in the credits. See
+  [plan chapter 6](plan/chapters/06-sound.md).
+- **The game has 3 to 5 different types of music,** instead of a single style. Chapter 6 sets which types and
+  when each plays. It now has five that take turns (Café, Folk, Heritage, Modern and Cosy), and players can pick
+  one in Settings; any type that fails the owner's listening test is dropped, keeping at least three.
+
 ## Proposed by the research (to confirm in the plan)
 
 The plan's chapters (1 to 8 so far) turn these proposals into a concrete design: see

@@ -399,6 +399,7 @@ interface TutorialStep {
 - **Graphics quality:** High or Low, with "The game will save and restart (about 5 seconds)" (chapter 7). If the game chose Low, it says why: "Picked for your phone".
 - **See-through buildings:** on or off. The map's button does the same (chapter 3's one-storey stubs).
 - **Music, Effects, Ambience:** 0 to 100 each, plus **Mute all**. Chapter 6 keeps this split.
+- **Music style:** **Mix** (the default: the styles take turns, and new ones join as the city grows) or one style, as chips, each with a short line about its instruments: Café (flute and tabla), Folk (plucked strings and dholak), Heritage (bowed and plucked strings), Modern (soft synths and beats), Cosy (harp and soft strings). Styles not in this version show as "coming in a later update", and a change is heard in about 4 seconds. A toast names each new style once, as its first piece starts; only the first mentions this setting (chapter 6).
 - **Play sound when my iPhone is on silent:** iPhone only, off by default (chapter 6). After the first tap, iPhones show chapter 6's one-time hint as a toast, "No sound? Your iPhone may be on silent", with a button that turns this on.
 - **Language:** English; తెలుగు and हिन्दी when they're ready (feature 21), each shown in its own script. Changing language saves and reloads.
 - **How should Maina address you?** Arrives with Hindi, as an optional choice, because some Hindi sentences change with the listener's gender (chapter 4).
@@ -421,7 +422,7 @@ interface TutorialStep {
 - The cross-check should copy this back to both chapters.
 
 *For the builder:*
-- `src/ui/settings.ts` keeps one `localStorage` key, `settings.v1`: `{ quality, qualityReason, seeThrough, music, effects, ambience, muted, playOnSilent, silentHintShown, language, vibration, motion, textScale, mapPatterns, tips, hush, bubbles, slowToastDeclines, lastBackupAt }` (`playOnSilent` and `silentHintShown` are chapter 6's; `hush` and `bubbles` are chapter 4's).
+- `src/ui/settings.ts` keeps one `localStorage` key, `settings.v1`: `{ quality, qualityReason, seeThrough, music, effects, ambience, muted, playOnSilent, silentHintShown, musicStyle, musicRecent, language, vibration, motion, textScale, mapPatterns, tips, hush, bubbles, slowToastDeclines, lastBackupAt }` (`playOnSilent`, `silentHintShown`, `musicStyle` and `musicRecent` are chapter 6's; `hush` and `bubbles` are chapter 4's).
 - Buzzes last 15 to 20 ms, because shorter ones are hard to feel on cheap phones' motors. They start only after the first tap, as Chrome requires. Firefox for Android accepts the call without buzzing, which is harmless.
 
 ## 10. The menu, photo mode, free-build and challenges

@@ -262,7 +262,7 @@ Each festival lasts one game month, and one is featured each year, in turn (chap
 | **Featured goal, later** | Hold a kite festival at the Parade Ground with 3 food stalls | Fill 40 hotel beds (goal 14) | Light 5 streets for the procession | Clean a lake and hold Bathukamma on it (goal 17) | Light 10 shops around Charminar |
 | **With respect** | Bubbles favour plain, uncoated cotton kite string (glass-coated cotton manja is dangerous too): "Plain cotton string only. Birds fly here too!" Roads go quiet: "Everyone went to their village!" | No picture of the goddess; no animal offerings | The idol is never drawn in detail | A women's festival, shown with women of every age | Calm streets by day; iftar (the sunset meal) shown as sharing; no jokes about fasting; bunting with no text or symbols |
 
-**All festival music is original and secular:** no qawwali, devotional songs, hymns, chants, bells or calls to prayer.
+**All festival music is original and secular:** no qawwali, devotional songs, hymns, chants, bells or calls to prayer. Each festival keeps its own piece whatever music style the player picks, and no music style borrows a festival's songs or its teenmaar beat (chapter 6).
 
 ### Other festivals: small days
 
@@ -330,7 +330,7 @@ Muharram is left out on purpose: it is a time of mourning, not a celebration. Re
 | Nakko | Dakhni | No, don't | "Nakko, so much traffic!" | Confirmed |
 | Kaiku | Dakhni | Why | "Kaiku no bus?" | Confirmed |
 | Hallu | Dakhni | Slowly | "Hallu chalo, wet road." | Confirmed |
-| Ek pauna, do biscoot | Dakhni | One pauna (three-quarter cup) of chai, two biscuits | At the Irani café | Confirmed |
+| Ek pauna, do biscoot | Dakhni | One pauna (an Irani chai; whether "three-quarter" means the cup or the share of milk is not confirmed yet), two biscuits | At the Irani café | Confirmed |
 | Mereku | Dakhni | For me | "Mereku one more chai." | Reviewer to check |
 | Baigan | Dakhni | Nonsense! (literally "brinjal") | "Baigan! Tap is dry again." | Reviewer to check |
 | Zabardast | Urdu, Hindi | Brilliant | "Zabardast biryani!" | Reviewer to check |
