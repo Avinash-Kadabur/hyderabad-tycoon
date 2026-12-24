@@ -21,7 +21,8 @@ lists of earlier chapters it hands to each writer) and run it with
 
 ## Chapters
 
-Status on 24 December 2026: 8 of 9 written. Chapter 9 is next.
+Status on 24 December 2026: 9 of 9 written. Chapter 9's cross-check against the other chapters isn't finished
+yet.
 
 | # | Chapter | Status |
 |---|---|---|
@@ -33,7 +34,7 @@ Status on 24 December 2026: 8 of 9 written. Chapter 9 is next.
 | 6 | [Sound](chapters/06-sound.md) | Written; music decisions made |
 | 7 | [Engine and tech](chapters/07-engine-and-tech.md) | Written |
 | 8 | [The Hyderabad layer](chapters/08-the-hyderabad-layer.md) | Written |
-| 9 | How to build it step by step | To do, after all the others |
+| 9 | [How to build it step by step](chapters/09-how-to-build-it.md) | Written; cross-check not finished |
 
 The chapters are long (about 8,500 to 14,000 words each, and chapter 6 about 20,000 since the music became
 five styles). Each starts with the plain picture, and the exact details sit in subsections titled "For the
@@ -93,7 +94,8 @@ The decided ones are also recorded in [../decisions.md](../decisions.md).
 
 ## Still to do
 
-1. Write chapter 9, which needs all the others.
+1. Finish chapter 9's cross-check against chapters 1, 2, 7 and 8, apply the fixes from all four checks, and
+   bring chapter 9's decisions to the owner.
 2. Fact-check the 24 game notes in [../research/games/](../research/games/). This is optional, because each
    chapter already checks the facts it relies on.
 3. Join the chapters into `PLAN.md`, critique it from two sides, fix it, and check every fact it relies on,

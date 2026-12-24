@@ -16,15 +16,15 @@ Last updated: 24 December 2026.
   fact-checked yet.
 - **The owner's decisions so far** are in [decisions.md](decisions.md). The biggest one: the player is both the
   mayor and a business owner who gets rich.
-- **The plan is nearly written:** chapters 1 to 8 are written, reviewed, fact-checked and checked against each
-  other. Only chapter 9 (How to build it step by step) is left. The owner made their two main decisions on 23
+- **The plan is nearly written:** all 9 chapters are written, reviewed and fact-checked. Chapter 9 (How to build
+  it step by step) still needs its cross-check against the other chapters. The owner made their two main decisions on 23
   December 2026 and the two music decisions on 24 December 2026 (all in [decisions.md](decisions.md)). Twelve
   smaller ones wait for the owner, each with a recommended default. See [plan/README.md](plan/README.md).
 
 ## Next steps
 
 1. **Finish the plan** (details in [plan/README.md](plan/README.md)):
-   1. Write chapter 9 (How to build it step by step) the same way. It needs all the others.
+   1. Finish chapter 9's cross-check against the other chapters and apply its fixes.
    2. Fact-check the 24 game notes (optional: each chapter already checks the facts it relies on).
    3. Join the chapters into one plan, `plan/PLAN.md`: what the game will look and feel like, every system, the
       tech, what we keep from step 1, and a roadmap where every step is playable and nicer than the last.
