@@ -33,7 +33,7 @@ Status on 24 December 2026: all 9 written, reviewed, fact-checked and checked ag
 | 6 | [Sound](chapters/06-sound.md) | Written; music decisions made |
 | 7 | [Engine and tech](chapters/07-engine-and-tech.md) | Written |
 | 8 | [The Hyderabad layer](chapters/08-the-hyderabad-layer.md) | Written |
-| 9 | [How to build it step by step](chapters/09-how-to-build-it.md) | Written; two decisions waiting |
+| 9 | [How to build it step by step](chapters/09-how-to-build-it.md) | Written; decisions made |
 
 The chapters are long (about 8,500 to 14,000 words each, and chapter 6 about 20,000 since the music became
 five styles). Each starts with the plain picture, and the exact details sit in subsections titled "For the
@@ -49,6 +49,8 @@ Decided by the owner:
 | 3 | May Claude build the custom 3D models and landmarks by writing Blender scripts? | **Decided on 23 December 2026:** yes, and the owner reviews every picture |
 | 6 | May Claude compose the music? | **Decided on 24 December 2026:** yes, as notes played with free (CC0) instrument recordings; the owner approves every piece by ear |
 | 6 | How Hyderabadi should the music sound? | **Decided on 24 December 2026:** the game has 3 to 5 different types of music instead of one style. Chapter 6 now has five that take turns (Café, Folk, Heritage, Modern and Cosy), and players can pick one in Settings |
+| 9 | How full should version 1.0 be? | **Decided on 24 December 2026:** lean; the owner and friends test 1.0, and their reviews shape what comes after |
+| 9 | Should the game become phone apps, and when? | **Decided on 24 December 2026:** web only until the full game is released, then apps |
 
 Waiting for the owner. Until then, the plan uses the recommended default:
 
@@ -66,8 +68,6 @@ Waiting for the owner. Until then, the plan uses the recommended default:
 | 4 | Should ordinary citizens wear faith-specific dress? | Everyday clothes for the first 8 looks. In chapter 3's art test, the reviewers then compare two street scenes: everyday clothes only, and a mix where each person's name and look stay consistent and visible markers are rare |
 | 5 | Should every build wait for a ✓ tap? | Yes, always; a switch in Settings can later let small strokes build as soon as you lift your finger |
 | 5 | What happens when a phone is turned sideways? | A simple sideways layout from the first loop (one top row, the tools in a column on the right), the same one computers and tablets use |
-| 9 | How full should version 1.0 (the first complete loop) be? | Lean: two palettes; three models for the chai stall, and add-on props for the other businesses' upgrades; the festival crowds arrive just after 1.0. About 10 to 20 sessions sooner. Chapters 3 and 4 get updated once the owner chooses |
-| 9 | Should the game become phone apps, and when? | Web only until after version 1.1; decide again when real players ask |
 | 9 | May changes nobody can see, hear or touch (tests, tools, notes) go live once their checks pass, without the owner playing them first? | Yes, with a short note for the owner; chapter 7's "you play every change" then means every change you can see, hear or touch |
 
 Settled on 24 December 2026 by the plan's rule that the chapter owning a topic wins. The owner can reverse
@@ -95,9 +95,12 @@ The decided ones are also recorded in [../decisions.md](../decisions.md).
 
 ## Still to do
 
-1. Fact-check the 24 game notes in [../research/games/](../research/games/). This is optional, because each
+1. Bring chapters 3 and 4 in line with the lean version 1.0 (two palettes, one model plus add-on props for every
+   business but the chai stall, festival crowds just after 1.0). This can happen in the `PLAN.md` step's chapter
+   fixes.
+2. Fact-check the 24 game notes in [../research/games/](../research/games/). This is optional, because each
    chapter already checks the facts it relies on.
-2. Join the chapters into `PLAN.md`, critique it from two sides, fix it, and check every fact it relies on,
+3. Join the chapters into `PLAN.md`, critique it from two sides, fix it, and check every fact it relies on,
    including every fact the chapters mark "not confirmed yet".
 
 ## Notes for the next chapters

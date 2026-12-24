@@ -92,9 +92,17 @@ Made on 24 December 2026, after plan chapter 6:
   when each plays. It now has five that take turns (Café, Folk, Heritage, Modern and Cosy), and players can pick
   one in Settings; any type that fails the owner's listening test is dropped, keeping at least three.
 
+Made on 24 December 2026, after plan chapter 9:
+
+- **Version 1.0 is lean:** two palettes, three models for the chai stall and add-on props for the other
+  businesses' upgrades, with the festival crowds arriving just after 1.0. The owner plays and tests 1.0, friends
+  test it too, and their reviews and suggestions shape what changes or comes back after it. See
+  [plan chapter 9](plan/chapters/09-how-to-build-it.md).
+- **Web only until the full game is released,** then phone apps (Android and iPhone).
+
 ## Proposed by the research (to confirm in the plan)
 
-The plan's chapters (1 to 8 so far) turn these proposals into a concrete design: see
+The plan's chapters (1 to 9) turn these proposals into a concrete design: see
 [plan/README.md](plan/README.md).
 
 - **Engine and look:** stay on Phaser 4 and replace the drawn-in-code shapes with real artwork. Free CC0 3D

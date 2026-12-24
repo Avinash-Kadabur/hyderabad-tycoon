@@ -99,7 +99,7 @@ Numbers come from a published or preview build, never the development server (se
 
 ## 3. The steps at a glance
 
-Sizes are sessions with Claude; "You" is your own time in hours. The plan uses the recommended lean 1.0 (decision 1); the full 1.0 adds about 10 to 20 sessions.
+Sizes are sessions with Claude; "You" is your own time in hours. The plan uses the lean 1.0 you chose (decision 1); a full 1.0 would add about 10 to 20 sessions.
 
 | Step | Name | Code | Art | Sound | Sessions | You | At the end, you… |
 |---|---|---|---|---|---|---|---|
@@ -452,7 +452,7 @@ Version 1.0 has every must-have except hospitals and fire stations (feature 3), 
 | Ch 7: the saving step | Step 2 (format, migrations, validation, fixtures, one backup, quarantine) and step 6 (the rest) |
 | Ch 7: the art step | Step 3 (4.3.x first, `PreloadScene`, hashed atlases, `check:art`, `check:size`, pooled labels); the tint in step 6 |
 | Ch 7: before sharing widely | Smoke test, `check:licences`: step 2; crash guard: 3; privacy page, error capture, debug info, manifest: 6 |
-| Ch 7: later | Service worker, security policy, pinned actions: 20; the bot from 4, growing; fonts: 29; a worker only if measured; Capacitor only if decision 2 says so |
+| Ch 7: later | Service worker, security policy, pinned actions: 20; the bot from 4, growing; fonts: 29; a worker only if measured; Capacitor only after the full game is released (decision 2) |
 | Ch 5: spike, next step, first loop, later | Spike and next step: 2 and 4. First loop: 5 (trays, fix card, goals, Water map, sideways layout), 6 (save screens), 7 (tutorial, settings, menu), 8 (budget panel, maps), 11 (Rain map), 13 (protected sites), 17 (bus lines). Later: 20, 24 (line editing), 25 (underground view), 28, 29 |
 | Ch 5: what appears later | Village: 8 and 10; ₹3 lakh: 8; Rain map: 11; bridge goal: 13; Town: 16–17 (fire station 22); City: 22–23; ₹5 and ₹10 crore: 24; Big City: 25–26; ₹50 crore, Mahanagar: 27 |
 | Ch 6: order of work | Part (a): 0. Tooling: 3. Sketches: 4. Batches: 9, 14, 15, 26, 27. With their systems: 10, 11, 18, 22–24. Recorded cheers and MIDI export: unscheduled; app audio only with apps |
@@ -492,7 +492,7 @@ Version 1.0 has every must-have except hospitals and fire stations (feature 3), 
 | The festival challenge rotates through all five festivals or names none, instead of "Host Bonalu with no unhappy visitors" | 1 | Festivals stay equal |
 | Year 1's kites show no festival name until all five ship | 4, 8 | No festival arrives alone |
 | The Sankranti-only muggulu animation is dropped, unless every festival gets a matching touch in the same step | 4 | Festivals stay equal |
-| With the lean 1.0 (decision 1): two palettes, one model per business except the chai stall, festival crowds after 1.0 | 1, 3, 4 | Waits for your decision |
+| With the lean 1.0 (decision 1): two palettes, one model per business except the chai stall, festival crowds after 1.0 | 1, 3, 4 | Decided: lean (24 December 2026); chapters 3 and 4 still need updating to match |
 | The XR sets the oldest-iPhone column; the phone budget is about ₹8,000 to ₹10,000; Play's fee is about ₹2,300 | README, 7 | Checked facts |
 | Chapter 4's scooter joins the vehicles, so chapter 3 draws 10, not 9; two-wheelers are about 70% of registered vehicles, not three-quarters | 3, 4 | Checked facts; a street with no bikes wouldn't look like Hyderabad |
 
@@ -558,7 +558,7 @@ Ordered by what you see most: ground, roads and homes first, then what the tutor
 - **The icon sheet in chapter 3's memory table:** one 1024² sheet, counted as 4 MiB on both qualities, because screen pictures are drawn at full sharpness and Low can't shrink them without blurry buttons. The table becomes about 76 MiB on High and 22 MiB on Low. If the sheet outgrows 1024², extras go on a second sheet that loads only with its panels. Story-card pictures load with their cards and are freed afterwards.
 - **When to share widely: at 1.1 (step 19),** once the three places of worship, the Clock Tower and the Parade Ground are in; family and friends play every step before. Why: in 1.0, history chapter 2's first star would unlock only "coming in a later update", and its twin-cities card would have nothing of Secunderabad on the map. The licence (all rights reserved for now) and the privacy page are confirmed before then.
 - **A second district:** not planned; the map holds Mahanagar at 50,000. We look again after the full game, only if the map feels full and `?stress` has room.
-- **Phone apps:** your call (decision 2).
+- **Phone apps:** web only until the full game is released, then the apps (decision 2, made on 24 December 2026).
 
 ## 12. How each step is built and released
 
@@ -631,7 +631,7 @@ Festival crowds count inside the walker caps (64 High, 20 Low). If the rules tak
 | 3 to 5 newcomers; 5 to 10 playtesters | Steps 7 and 18 | – |
 | Drum recordings with written consent | Before step 14 | Marked stand-ins |
 | Translators: a Telangana Telugu speaker, a Hindi speaker who knows Hyderabadi usage | Step 29 | – |
-| 12 Android testers for 14 days in a row | Only if decision 2 picks an app | – |
+| 12 Android testers for 14 days in a row | After the full game is released (decision 2) | – |
 
 The Blender scripts, the `.blend` scene, the catalog and `docs/perf.md` all live in the repo, so the art can be rebuilt on another computer.
 
@@ -666,13 +666,15 @@ The Blender scripts, the `.blend` scene, the catalog and `docs/perf.md` all live
 - (A) **Full:** everything chapters 1 to 8 put in the first loop: three palettes, three models for every business's looks, all five festivals with crowds.
 - (B) **Lean:** two palettes; three models for the chai stall, while the other six businesses show their upgrades with add-on props on one model (the upgrades still work and cost the same); all five festivals with boosts, decorations, music and sounds, and their crowds arriving together in step 19. About 10 to 20 sessions sooner (rough).
 - (C) **Leanest:** as B, with the festivals also after 1.0, all five together. About 20 to 35 sessions sooner, but it reopens chapters 4 and 8's "in the first loop".
-- *Recommended: B.* Version 1.0 is the finish line that keeps a long hobby going, and B gets there months sooner while keeping every rule, feature and festival. The extras can come back after 1.1. The plan uses B until you decide.
+- *Recommended: B.* Version 1.0 is the finish line that keeps a long hobby going, and B gets there months sooner while keeping every rule, feature and festival. The extras can come back after 1.1.
+- **Decided on 24 December 2026: B (lean).** You play and test 1.0, your friends test it too, and their reviews and suggestions shape what changes or comes back after it.
 
 **Decision 2: Should the game become phone apps, and when?**
 - (A) **Web only** until after 1.1; decide again when real players ask. Free; the Home Screen version already keeps iPhone cities safe.
 - (B) **An Android app** after step 20, when offline play is done. Google Play costs US$25 once (about ₹2,300); a new personal account must run a closed test with at least 12 testers for 14 days in a row, and the app must be rebuilt every year for Google's newest Android level. About 6 to 10 sessions, plus an app check at every later step. A free test app on your own phone comes first; from 2027, Android's developer verification also covers app files shared outside the Play Store.
 - (C) **Both apps:** adds Apple's US$99 a year (about ₹9,100) and a Mac for Xcode (or a rented cloud Mac); a free Apple account can put a test build on your own iPhone for 7 days at a time.
 - *Recommended: A.* Each app doubles the testing in the middle of a long project, for a game that already works on every phone through its link. B stays ready for when people ask.
+- **Decided on 24 December 2026: web only until the full game is released (step 27),** then the phone apps, with the costs and steps above.
 
 ## 18. Risks and how we avoid them
 
