@@ -36,7 +36,7 @@ We never copy their art, names or assets. We only borrow the feeling.
 
 | Game | The mood we want |
 |---|---|
-| Pocket City (first game) | Crisp isometric tiles on a phone, zones readable at a glance. Reported to be made with Phaser, like ours (not confirmed yet). |
+| Pocket City (first game) | Crisp isometric tiles on a phone, zones readable at a glance. The first game was made with Phaser, like ours (the sequel moved to Unity). |
 | Parkitect | One warm, shared palette and hundreds of tiny night lights. Cute without being realistic. |
 | Dorfromantik | Calm, limited colours and a gentle night. |
 | Two Point Hospital | A chunky, toy-like look that reads from far away. |
@@ -53,7 +53,7 @@ We never copy their art, names or assets. We only borrow the feeling.
 | Consistency | Strong: one camera, light and palette | Strong | Free 2D packs clash | Strong |
 | Licences | CC0 kits: any use, no credit needed | Same kits | Free 2D city packs are thin | None needed |
 
-**We choose (a).** It is the only route that gives a much nicer look, stays cheap on a cheap phone and needs no human artist. Route (d) stays for small effects: the cursor, sparkles, dust puffs and clouds. Route (b) is the fallback if a rotating camera ever becomes a must-have; because the simulation is kept apart from drawing (chapter 7), only the drawing would change. Phaser 4.3.0 came out on 10 December 2026 with a new 3D feature; chapter 7 decides whether to upgrade from 4.2.1.
+**We choose (a).** It is the only route that gives a much nicer look, stays cheap on a cheap phone and needs no human artist. Route (d) stays for small effects: the cursor, sparkles, dust puffs and clouds. Route (b) is the fallback if a rotating camera ever becomes a must-have; because the simulation is kept apart from drawing (chapter 7), only the drawing would change. Phaser 4.3.0 came out on 10 December 2026 with a new 3D feature (so far described only in secondary coverage) and a breaking change: in WebGL it now draws Graphics and Shape objects with signed distance fields, which affects our code-drawn effects and step-1 fallback pictures. Chapter 7 decides whether to upgrade from 4.2.1.
 
 **One fixed camera angle, no map rotation.** Rotation would need every building rendered four times. Instead each building has two facings (section 3). To stop tall buildings hiding things:
 - Buildings in front of the cursor or the selected tile fade to about 35%.
@@ -73,11 +73,11 @@ The plain version, in seven steps:
 
 You run one command. Claude writes and maintains the scripts. Blender runs in the background without opening a window.
 
-**Which kits.** KayKit City Builder Bits (free tier, CC0) and Kenney's City Kit Roads and Car Kit (CC0) are confirmed. Other Kenney city kits are used once their bundled licence file says CC0. **Quaternius is left out for now:** its packs now use its own licence, which forbids sharing the model files, and our repository is public. The free kits mostly look Western (pitched roofs), and no free auto or Charminar model exists, so most Hyderabad buildings are our own models built from simple shapes and kit parts.
+**Which kits.** KayKit City Builder Bits (free tier, CC0; its page asks that unmodified copies are not resold) and Kenney's City Kit Roads, City Kit Suburban and Car Kit (CC0) are confirmed. Other Kenney city kits, such as Commercial and Industrial, are used once their bundled licence file says CC0. **Quaternius is left out for now:** its packs now use its own licence, which forbids sharing the model files, and our repository is public. The free kits mostly look Western (pitched roofs), and no free auto or Charminar model exists, so most Hyderabad buildings are our own models built from simple shapes and kit parts.
 
 ### For the builder: files and tools
 
-- **Tools:** Blender (pin one LTS version), Node, `free-tex-packer-core` (MIT) for atlases, `sharp` for resizing and WebP. No paid tools.
+- **Tools:** Blender (pin one LTS version), Node, `free-tex-packer-core` (MIT) for atlases, `sharp` (Apache-2.0) for resizing and WebP. Both run only at build time and are never shipped with the game; sharp's prebuilt libvips binaries are usually LGPL (not checked), which is fine for a build tool. No paid tools.
 - **Folders:**
   - `art/kits/<kit>/`: CC0 models we use plus each kit's licence file. Never commit non-CC0 files.
   - `art/models/*.blend`: our own models (Hyderabad houses, chai stall, landmarks).
@@ -138,7 +138,7 @@ You run one command. Claude writes and maintains the scripts. Blender runs in th
 - **Names:** `kind-level-palette-facing-pass`, for example `home-l2-mda-sw`, `home-l2-mda-sw-lit`, `home-l2-sw-shadow`, `road-13`, `water-6`, `tree-neem-1`, `chaistall-t1-se`, `build-1x1-s2`.
 - **Manifest:** `public/art/manifest.json` maps id → `{ atlas, frame, anchorX, anchorY, footprint, sockets }`.
 - **Loading:**
-  - New `PreloadScene` with a progress bar. Atlas files have hashed names, such as `town@0.75x.<hash8>.webp` and its JSON, so phones never download an unchanged atlas again (chapter 7). `art:pack` also writes `public/art/index.json`, which maps `town@0.75x` to the real names. The scene reads it first, then calls `this.load.atlas(key, <webp>, <json>)` under Vite's `BASE_URL`. Test one trimmed frame to confirm Phaser anchors against the untrimmed size.
+  - New `PreloadScene` with a progress bar. Atlas files have hashed names, such as `town@0.75x.<hash8>.webp` and its JSON, so phones never download an unchanged atlas again (chapter 7). `art:pack` also writes `public/art/index.json`, which maps `town@0.75x` to the real names. The scene reads it first, then calls `this.load.atlas(key, <webp>, <json>)` under Vite's `BASE_URL`. Phaser 4.2.1's source sets a sprite's size and origin from the untrimmed size, so manifest anchors work on trimmed frames; one trimmed frame is still tested to confirm the renderer's trim offset on screen.
   - `addArt(layer, id, tx, ty)` in `src/render/art.ts` places, anchors and scales; it replaces `textureOriginY()` and `TILE_TALL`. **Any id missing from the manifest falls back to the step-1 code-drawn picture**, so every build stays playable.
   - **Layers:** ground (never sorted), puddle decals, shadows, objects (sorted), top effects.
   - **Depth key:** `(cx + cy) × 1000 + slot × 100 + tx`, where (cx, cy) is the footprint's centre (`x0 + y0 + size` for squares; this fixes ties between 2×2 and 1×1 buildings). Slots: 0 street props and movers, 1 buildings, 2 lit overlays, 3 Metro deck, 4 trains. Each train car is its own one-tile sprite. A mover's depth changes only when it enters a new tile.
@@ -290,7 +290,7 @@ The HTML toolbar and panels already feel right: cream cards, plum ink, rounded c
 - **One palette, one source.** `palette.json` generates the CSS variables and the TypeScript colours at build time, replacing today's hand-kept `COLORS` and `:root` values, so the UI and map can't drift apart.
 - **Icons:**
   - Emoji look different on every phone, so they go. Build buttons show a small render of the real building, so what you tap looks like what you get.
-  - Function icons (undo, settings, overlays, sound) come from a CC0 icon set recoloured to ink; Kenney's is the first candidate, licence checked on download.
+  - Function icons (undo, settings, overlays, sound) come from a CC0 icon set recoloured to ink; Kenney's CC0 Game Icons packs (with vector sources) are the first candidate. On download, check that they cover every icon we need and keep the bundled licence file.
   - The money pill gets a rendered coin.
 - **Readable on small phones:** main text at least 16 px, small labels at least 13 px (today's 11 px cost label at 65% opacity is too faint), contrast at least 4.5:1, buttons at least 48 px, and the UI is never tinted at night.
 - **Overlays never rely on colour alone:** a colour-blind-safe blue-yellow-red ramp, hatching on bad tiles, an icon on the worst, a legend in words. Empty zoned lots show an icon (a house, a bag, a laptop) as well as their colour.
@@ -421,31 +421,32 @@ Such a script places boxes, arches and domes in code, the same way step 1's art 
 
 | Claim | Result | Source |
 |---|---|---|
-| KayKit City Builder Bits' free tier is CC0 and uses one 1024×1024 gradient texture | Corrected: confirmed, but "swap the texture to recolour" is our inference, not stated | [KayKit City Builder Bits](https://kaylousberg.itch.io/city-builder-bits) |
-| Kenney's city kits and Car Kit are CC0 | Corrected: Roads and Car Kit confirmed; check the other kits' bundled licence files | [Car Kit](https://kenney-assets.itch.io/car-kit), [City Kit Roads](https://www.kenney.nl/assets/city-kit-roads), [Roads on itch.io](https://kenney-assets.itch.io/city-kit-roads) |
-| Quaternius packs are CC0 | Corrected: now under the Quaternius Asset License, which forbids sharing the files; left out | [Quaternius licence](https://quaternius.com/license.html) |
+| KayKit City Builder Bits' free tier is CC0 and uses one 1024×1024 gradient texture | Confirmed: CC0 1.0, one 1024×1024 gradient atlas (can be shrunk to 128×128); don't resell unmodified copies. "Swap the texture to recolour" is our inference, not stated | [KayKit City Builder Bits (itch.io)](https://kaylousberg.itch.io/city-builder-bits) |
+| Kenney's city kits and Car Kit are CC0 | Confirmed for City Kit Roads, City Kit Suburban and Car Kit (CC0 1.0); Commercial and Industrial not checked one by one, so check their bundled License.txt | [Car Kit (itch.io)](https://kenney-assets.itch.io/car-kit), [City Kit Roads (itch.io)](https://kenney-assets.itch.io/city-kit-roads), [City Kit Suburban (itch.io)](https://kenney-assets.itch.io/city-kit-suburban), [Kenney support (licence statement)](https://kenney.nl/support) |
+| Quaternius packs are CC0 | Corrected: no longer CC0. They are now under the Quaternius Asset License v1.0, whose section 3(a) forbids redistributing the assets in any form (finished games may include them). Committing them to a public repository would count, so they are left out | [Quaternius Asset License](https://quaternius.com/license.html) |
 | Camera (60°, 0°, 45°) gives 2:1 diamonds, 90.51 px per unit, 78.4 px per vertical unit | Confirmed by derivation against `src/config.ts` | Local check |
 | Blender is free, its renders are ours, it runs headless | Corrected: scripts using its API must be GPL if published; headless command not checked online | [Blender FAQ](https://www.blender.org/support/faq/), [Blender manual: GPL](https://docs.blender.org/manual/en/2.90/getting_started/about/license.html) |
 | Cycles shadow catcher and holdout work as described | Not confirmed yet (secondary source; the spike tests it) | [iRendering tutorial](https://irendering.net/blender-cycles-shadow-catcher-holdout-compositing/) |
 | AgX default shifts colours; Standard keeps them | Not confirmed yet | none found |
-| free-tex-packer-core is MIT with Phaser exporters | Corrected: `allowRotation` defaults to true and must be turned off; sharp's licence not checked | [README](https://unpkg.com/free-tex-packer-core/README.md) |
-| Phaser 4 atlases anchor trimmed frames on the untrimmed size | Corrected: frames store the untrimmed size; anchoring to be tested | [Frame.js](https://unpkg.com/phaser@4.2.1/src/textures/Frame.js) |
+| free-tex-packer-core is MIT with Phaser exporters | Confirmed: MIT, with Phaser3, PhaserHash and PhaserArray exporters; `allowRotation` defaults to true and must be set to false. sharp is Apache-2.0; its libvips binaries are not checked (build-time only) | [free-tex-packer-core README](https://unpkg.com/free-tex-packer-core/README.md), [free-tex-packer-core package.json](https://unpkg.com/free-tex-packer-core/package.json), [sharp package.json](https://unpkg.com/sharp/package.json) |
+| Phaser 4 atlases anchor trimmed frames on the untrimmed size | Confirmed from the 4.2.1 source: size and origin use the untrimmed size; the renderer's trim offset is still tested visually | [Frame.js](https://unpkg.com/phaser@4.2.1/src/textures/Frame.js), [Size.js](https://unpkg.com/phaser@4.2.1/src/gameobjects/components/Size.js), [Origin.js](https://unpkg.com/phaser@4.2.1/src/gameobjects/components/Origin.js) |
 | A camera ColorMatrix filter can do day and night | Corrected: exists, but `night()` is a "night vision" tone and each filter costs a framebuffer; we use tint | [Filters.ColorMatrix](https://phaser.io/oss/docs/api-documentation/class/filters-colormatrix), [ColorMatrix.js](https://unpkg.com/phaser@4.2.1/src/display/ColorMatrix.js) |
 | Dynamic lighting breaks batching | Confirmed | [Rendering Concepts](https://unpkg.com/phaser@4.2.1/docs/Phaser%204%20Rendering%20Concepts/Phaser%204%20Rendering%20Concepts.md), [lighting news](https://phaser.io/news/2026/05/phaser-4-dynamic-lighting) |
 | SpriteGPULayer: one draw call, one single-image texture, costly updates, WebGL only | Confirmed | [SpriteGPULayer docs](https://phaser.io/oss/docs/api-documentation/class/gameobjects-spritegpulayer) |
-| Phaser 4 mipmaps work on WebGL2 atlases | Corrected: Phaser uses original WebGL, leaves mipmaps off (bad with atlases, +33% memory); dropped | [Rendering Concepts](https://unpkg.com/phaser@4.2.1/docs/Phaser%204%20Rendering%20Concepts/Phaser%204%20Rendering%20Concepts.md), [Config.js](https://unpkg.com/phaser@4.2.1/src/core/Config.js) |
+| Phaser 4 mipmaps work on WebGL2 atlases | Corrected: Phaser uses original WebGL (WebGL2 only a future possibility); `mipmapFilter` defaults to off because mipmaps don't work well with atlases and add 33% memory; dropped | [Rendering Concepts](https://unpkg.com/phaser@4.2.1/docs/Phaser%204%20Rendering%20Concepts/Phaser%204%20Rendering%20Concepts.md), [Config.js](https://unpkg.com/phaser@4.2.1/src/core/Config.js) |
 | Sprites have multiply tint; tint keeps batching | Corrected: multiply is the default tint mode; batching claim not confirmed; blend changes split batches | [Tint.js](https://unpkg.com/phaser@4.2.1/src/gameobjects/components/Tint.js) |
 | 2048×2048 textures are safe everywhere | Not confirmed yet; query `MAX_TEXTURE_SIZE` | [Rendering Concepts](https://unpkg.com/phaser@4.2.1/docs/Phaser%204%20Rendering%20Concepts/Phaser%204%20Rendering%20Concepts.md) |
 | A 2048² RGBA page is 16 MiB | Confirmed | [Rendering Concepts](https://unpkg.com/phaser@4.2.1/docs/Phaser%204%20Rendering%20Concepts/Phaser%204%20Rendering%20Concepts.md) |
 | iOS Safari reloads texture-heavy pages, with no published limit | Confirmed (a user bug report, not Apple policy) | [WebKit bug 300782](https://bugs.webkit.org/show_bug.cgi?id=300782) |
 | `navigator.deviceMemory` is Chromium-only | Not confirmed yet; written as "2 or less" | none |
-| Pocket City 1 used Phaser; SimCity 4 used pre-rendered sprites | Not confirmed yet; used for mood only | none |
+| Pocket City 1 used Phaser; SimCity 4 used pre-rendered sprites | Corrected: Pocket City 1 used Phaser (developer's own post); Pocket City 2 moved to Unity; SimCity 4's buildings and props are pre-rendered, but its landscape, vehicles, roads and rail are real-time 3D | [Developer post (html5gamedevs)](https://www.html5gamedevs.com/topic/33199-wipphaser-pocket-city-a-mobile-city-building-game), [TouchArcade interview on Pocket City 2](https://toucharcade.com/2023/04/11/pocket-city-2-mobile-interview-price-legend-of-zelda-city-builder-game-future-codebrew-games/), [Wikipedia: SimCity 4](https://en.wikipedia.org/wiki/SimCity_4) |
+| Pocket City (first game) was made with Phaser, like ours | Confirmed: the developer said in 2017 he had used Phaser for a year and a half; the sequel uses Unity | [Developer post (html5gamedevs)](https://www.html5gamedevs.com/topic/33199-wipphaser-pocket-city-a-mobile-city-building-game), [TouchArcade interview on Pocket City 2](https://toucharcade.com/2023/04/11/pocket-city-2-mobile-interview-price-legend-of-zelda-city-builder-game-future-codebrew-games/) |
 | Parkitect and Dorfromantik palette techniques | Not confirmed yet; now cited for mood only | none |
 | Baloo 2 is OFL; Baloo Tammudu 2 covers Telugu | Confirmed | [Baloo2 on GitHub](https://github.com/EkType/Baloo2), [Fontsource](https://fontsource.org/fonts/baloo-tammudu-2/about) |
-| Kenney has CC0 UI icons | Not confirmed yet | none |
+| Kenney has CC0 UI icons | Confirmed: Game Icons (105 icons, vector sources), Game Icons Expansion and Board Game Icons are CC0 (from search summaries; direct fetches blocked). Coverage of our exact icons not checked | [Kenney Game Icons](https://www.kenney.nl/assets/game-icons), [Kenney Game Icons Expansion](https://www.kenney.nl/assets/game-icons-expansion), [Kenney Board Game Icons (itch.io)](https://kenney-assets.itch.io/board-game-icons), [Game Icons on OpenGameArt](https://opengameart.org/content/game-icons) |
 | Charminar: 20 m square, arch per side, four fluted minarets, clocks from 1889; Osman-era stone colours | Corrected: Charminar and Qutb Shahi tiles confirmed; Arts College is granite but "pink" not confirmed; High Court not checked | [Charminar](https://en.wikipedia.org/wiki/Charminar), [Architecture of Hyderabad](https://en.wikipedia.org/wiki/Architecture_of_Hyderabad), [Telangana Today](https://telanganatoday.com/tomb-of-muhammed-qutb-shah-adorned-with-green-glazed-tiles-after-centuries), [Deccan Chronicle](https://www.pressreader.com/india/deccan-chronicle/20170329/282179355919512) |
 | Hyderabad Metro is fully elevated with 3-car trains | Confirmed | [Hyderabad Metro](https://en.wikipedia.org/wiki/Hyderabad_Metro), [L&T Metro Rail](https://www.ltmetro.com/?p=7) |
-| Phaser 4.3.0 came out 10 December 2026 | Confirmed | [npm release](https://newreleases.io/project/npm/phaser/release/4.3.0), [GitHub release](https://newreleases.io/project/github/phaserjs/phaser/release/v4.3.0) |
+| Phaser 4.3.0 came out 10 December 2026 | Confirmed by the official release page. The World3D 3D feature comes only from secondary coverage; the release also has a breaking change (WebGL Graphics and Shape objects now drawn with signed distance fields) | [Phaser v4.3.0 GitHub release](https://github.com/phaserjs/phaser/releases/tag/v4.3.0), [newreleases.io: npm phaser 4.3.0](https://newreleases.io/project/npm/phaser/release/4.3.0), [Secondary coverage: Phaser 4.3 World3D](https://app.cinevva.com/news/2026-12-12-phaser-4-3-world3d) |
 
 ## Review notes
 

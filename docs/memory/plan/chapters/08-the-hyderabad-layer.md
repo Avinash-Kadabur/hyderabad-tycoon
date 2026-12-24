@@ -68,7 +68,7 @@ Opens at Village tier, and at least 15 game months after HC1 opened (about 0:25 
 - **Stars** (same as chapter 1): build a bangle and pearl bazaar with 6 shops; build Chowmahalla, the clock-tower palace; keep 20 homes at level 2.
 - **Unlocks:**
   - Chowmahalla Palace and Nizam-era trims, when the chapter opens (a star needs the palace).
-  - After its first star, all together: the Mecca Masjid, the Ujjaini Mahankali Temple and St. Mary's Basilica, so no faith arrives before another. The Secunderabad Clock Tower and the Parade Ground come with them.
+  - After its first star, all together: the Mecca Masjid, the Ujjaini Mahankali Temple and St. Mary's Basilica, so none of the three arrives before the others. The Secunderabad Clock Tower and the Parade Ground come with them.
   - The Cantonment style comes later, with era homes (chapter 3).
 
 ### History chapter 3: After the Great Rain

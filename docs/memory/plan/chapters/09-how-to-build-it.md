@@ -18,7 +18,7 @@ Words used below:
 - **Atlas page:** one big picture holding many small ones, which phones draw quickly. A **pass** is an automatic extra render of a model, such as its lit windows or its shadow.
 - **Contact sheet:** one image showing many pictures side by side, for a quick review.
 - **Draw call:** one separate drawing job for the phone; fewer is faster.
-- **Sting:** a musical signal of 2 to 5 seconds. A **sound bed** is a quiet background loop, such as birds.
+- **Sting:** a musical signal of 1.5 to 5 seconds. A **sound bed** is a quiet background loop, such as birds.
 - **Playtest:** someone plays while you watch, without helping.
 
 ## 1. The plain picture
@@ -33,7 +33,7 @@ After step 1 come 28 more steps, in five phases. Each is playable and nicer than
 
 At the end of every step you play it on the cheap Android phone and the borrowed iPhone, look at the new pictures and listen to the new sounds on their test pages, and answer the questions the step raises.
 
-**How long it takes.** About **235 to 385 sessions** in all: about 40% art, about 15% sound and music, and the rest code. Your own time comes on top: about 110 to 165 hours over the whole project (reviewing pictures, listening, playtests, talking to the reviewers), about 75 to 110 of them before 1.0.
+**How long it takes.** About **234 to 385 sessions** in all: about 40% art, about 15% sound and music, and the rest code. Your own time comes on top: about 110 to 165 hours over the whole project (reviewing pictures, listening, playtests, talking to the reviewers), about 75 to 110 of them before 1.0.
 
 | Milestone | Sessions | 1 session a week | 2 a week | 3 a week |
 |---|---|---|---|---|
@@ -543,7 +543,7 @@ Ordered by what you see most: ground, roads and homes first, then what the tutor
 | 25–26 | Underground, planes, fireworks | **Batch 4** (~5 min): Modern ×2, chapter 5's theme | About 30 minutes |
 | 27 | – | **Batch 5** (~12 min): each style's third piece | About 1 hour |
 
-- Each batch ships only after you approve every piece by ear, the likeness check is recorded and the reviewers have ticked it (chapter 6). About 46 minutes of music in all.
+- Each batch ships only after you approve every piece by ear, the likeness check is recorded and the reviewers have ticked it (chapter 6). About 46 minutes of music in all (chapter 6's total; the batch sizes above are rounded).
 - **Writing time:** roughly one session per 2 minutes of finished music, including two rounds of changes (not measured yet; re-estimated after batch 1): about 23 of the sound sessions.
 - **If a style is dropped at the sketches,** its pieces leave their batch (chapter 6's "If a style doesn't pass your ear"): without Folk, batch 2 is Heritage only; without Heritage, it is Folk only; without Café or Cosy, the next kept style in chapter 6's order (Folk, then Heritage) starts in batch 1 instead; and a dropped style's history themes are rewritten for Cosy, then Café, then Heritage, so history cards fall back to the neutral card music only while their style isn't built yet. At least three styles stay.
 
@@ -715,7 +715,7 @@ The Blender scripts, the `.blend` scene, the catalog and `docs/perf.md` all live
 
 ## Review notes
 
-- The draft's 21 steps became 29 smaller ones, each with the same template, sizes split into code, art and sound, and your own hours. The total stays about 235 to 385 sessions, now shown at 1, 2 and 3 sessions a week, with 1.0 named as the finish line and two go or no-go checkpoints.
+- The draft's 21 steps became 29 smaller ones, each with the same template, sizes split into code, art and sound, and your own hours. The total stays about 234 to 385 sessions, now shown at 1, 2 and 3 sessions a week, with 1.0 named as the finish line and two go or no-go checkpoints.
 - Saves are safe from the first save: migrations, validation, fixtures, a backup and quarantine come with autosave in step 2; the format changes once per release; the rail corridor, reservoir band and height map are in the first save; rollback after the service worker is covered.
 - The first ten minutes now end as chapter 1 designs them, with history chapter 1's cards in step 7; Village comes before people and music, and the biryani restaurant left the festival step.
 - Step 0 separates must-pass checks from measurements, measures memory and speed on the right build and quality, and tests sorting, page batching, the sky layer and the pipeline early. Each step has budgets and bot checks.

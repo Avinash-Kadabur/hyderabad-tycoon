@@ -1,6 +1,7 @@
 # Hyderabad Tycoon
 
-A cute, cozy city-builder set in Hyderabad. The design and roadmap are in [docs/GAME_DESIGN.md](docs/GAME_DESIGN.md).
+A cute, cozy city-builder set in Hyderabad. Step 1's design is in [docs/GAME_DESIGN.md](docs/GAME_DESIGN.md); the full plan and
+roadmap for what comes next are in [docs/memory/plan/PLAN.md](docs/memory/plan/PLAN.md).
 
 ## Project memory
 
@@ -31,3 +32,8 @@ GitHub Pages: https://avinash-kadabur.github.io/hyderabad-tycoon/
 - Keep it free: ask before adding any paid service or asset.
 - Dependency versions are pinned exactly in `package.json`. There is no lockfile yet.
 - Avinash is new to game development. Explain things simply, start with the plain picture, and give at most two decisions at a time, each with a recommended default.
+- End every reply with the exact next step.
+- Ask before starting a big multi-agent run (a workflow), and say roughly how much of the usage limit it takes.
+- No AI attribution lines in commits (no "Co-Authored-By: Claude"); commit with GitHub's private noreply email address.
+- The repo is public: keep personal details (email addresses, phone numbers, home addresses, private names, local folder paths) out of every file and commit message.
+- No AI image, 3D, music, voice or sound generators. Claude's own Blender scripts and the music Claude writes as notes are fine.

@@ -21,7 +21,8 @@ lists of earlier chapters it hands to each writer) and run it with
 
 ## Chapters
 
-Status on 24 December 2026: all 9 written, reviewed, fact-checked and checked against each other.
+Status on 24 December 2026: all 9 written, reviewed, fact-checked and checked against each other, and joined
+into one plan, [PLAN.md](PLAN.md).
 
 | # | Chapter | Status |
 |---|---|---|
@@ -35,9 +36,18 @@ Status on 24 December 2026: all 9 written, reviewed, fact-checked and checked ag
 | 8 | [The Hyderabad layer](chapters/08-the-hyderabad-layer.md) | Written |
 | 9 | [How to build it step by step](chapters/09-how-to-build-it.md) | Written; decisions made |
 
-The chapters are long (about 8,500 to 14,000 words each, and chapter 6 about 20,000 since the music became
+The chapters are long (about 9,000 to 16,500 words each, and chapter 6 about 21,500 since the music became
 five styles). Each starts with the plain picture, and the exact details sit in subsections titled "For the
 builder".
+
+## The whole plan in one file
+
+[PLAN.md](PLAN.md) (about 13,000 words) joins the nine chapters into one plan: the game in one page, how you
+play, the money, the look, the controls and sound, the Hyderabad layer, the tech, the roadmap and every
+decision. Two reviewers read it (an owner's advocate and a buildability critic), its 48 key facts were checked
+against official sources, and the chapters were corrected where the checks found them wrong. When `PLAN.md` and
+a chapter differ, the chapter wins for the exact details. Its section "Proposed by the reviews, waiting for
+your OK" lists the reviewers' suggestions, which change nothing until the owner says yes.
 
 ## Decisions
 
@@ -60,14 +70,15 @@ Waiting for the owner. Until then, the plan uses the recommended default:
 | 3 | How realistic should the city look? | A detailed miniature; the owner picks from real test pictures in chapter 3's art test |
 | 2 | The top tier (Mahanagar) needs 60,000 people, but the map holds only about 57,700. What now? | Lower Mahanagar to 50,000 people |
 | 2 | How tight should the city budget feel from Town tier on? | Balanced: taxes about 1.3 times upkeep |
-| 7 | Should we buy test phones? | Buy one cheap Android phone with 2 to 3 GB of memory (roughly ₹6,000 to 8,000, not confirmed) and borrow an older iPhone |
+| 7 | Should we buy test phones? | Buy one cheap Android phone with 3 GB of memory (about ₹8,000 to ₹10,000 new, or ₹6,000 to ₹8,000 for an older or refurbished one; not confirmed yet) and borrow an older iPhone |
 | 7 | What licence should the game's own code and art have? | All rights reserved for now (no licence file); the free kits keep their own licences |
 | 8 | How do places of worship come into the game? | Five real ones that you choose to build, with the same cost and effect for each: protected, never earning money and never needed for a star |
 | 8 | Who checks the Hyderabad content before it ships? | Two Hyderabadi reviewers the owner knows (ideally a Telugu speaker and a Dakhni or Urdu speaker, from more than one faith, with at least one woman) |
 | 4 | What is the myna advisor called? | **Maina**, the bird's own name in Indian English, Hindi and Urdu, once the Hyderabadi reviewers agree |
-| 4 | Should ordinary citizens wear faith-specific dress? | Everyday clothes for the first 8 looks. In chapter 3's art test, the reviewers then compare two street scenes: everyday clothes only, and a mix where each person's name and look stay consistent and visible markers are rare |
+| 4 | Should ordinary citizens wear faith-specific dress? | Everyday clothes for the first 8 looks. In step 12's people mini-spike (chapter 9), before the 8 looks are rendered, the reviewers compare two street scenes: everyday clothes only, and a mix where each person's name and look stay consistent and visible markers are rare |
 | 5 | Should every build wait for a ✓ tap? | Yes, always; a switch in Settings can later let small strokes build as soon as you lift your finger |
 | 5 | What happens when a phone is turned sideways? | A simple sideways layout from the first loop (one top row, the tools in a column on the right), the same one computers and tablets use |
+| 9 | Hospitals and fire stations come after 1.0, in step 22, though they are part of must-have feature 3. Is that OK? | Yes, as chapter 9 plans; fires start only 6 game months after the fire station unlocks |
 | 9 | May changes nobody can see, hear or touch (tests, tools, notes) go live once their checks pass, without the owner playing them first? | Yes, with a short note for the owner; chapter 7's "you play every change" then means every change you can see, hear or touch |
 
 Settled on 24 December 2026 by the plan's rule that the chapter owning a topic wins. The owner can reverse
@@ -83,7 +94,12 @@ Smaller clashes between chapters 4, 5 and 6 were settled the same way: the Tips 
 advisor's button follow chapter 5, the advisor's tune follows chapter 6, and the Sankranti traffic drop follows
 chapter 4.
 
-Settled by chapter 9: city buses come inside the first complete loop, at Town tier (its step 17).
+Settled by chapter 9 (its section 11):
+
+- City buses come inside the first complete loop, at Town tier (its step 17).
+- The Rain map arrives with the storm drain, in the May before the first monsoon at Village tier or above.
+- The advisor's tune waits at least 45 real seconds between plays; budget-in-the-red and Great Rain warnings
+  always play it, and with Tips Off plain warning cards play chapter 6's heads-up notes.
 
 Left to later work:
 
@@ -96,12 +112,12 @@ The decided ones are also recorded in [../decisions.md](../decisions.md).
 ## Still to do
 
 1. Bring chapters 3 and 4 in line with the lean version 1.0 (two palettes, one model plus add-on props for every
-   business but the chai stall, festival crowds just after 1.0). This can happen in the `PLAN.md` step's chapter
-   fixes.
-2. Fact-check the 24 game notes in [../research/games/](../research/games/). This is optional, because each
+   business but the chai stall, festival crowds just after 1.0). Until then, the lean decision and chapter 9
+   win.
+2. Check the rest of the facts the chapters mark "not confirmed yet". `PLAN.md`'s check covered the 48 that the
+   plan relies on most.
+3. Fact-check the 24 game notes in [../research/games/](../research/games/). This is optional, because each
    chapter already checks the facts it relies on.
-3. Join the chapters into `PLAN.md`, critique it from two sides, fix it, and check every fact it relies on,
-   including every fact the chapters mark "not confirmed yet".
 
 ## Notes for the next chapters
 
@@ -131,19 +147,17 @@ The decided ones are also recorded in [../decisions.md](../decisions.md).
   5 and 7).
 - There are no emergency vehicles: fire, police and clinics work through their reach (chapters 2 and 4).
 - Chapter 9 holds the build order: its steps merge every chapter's order of work.
-- Facts marked "not confirmed yet" in the chapters should be checked when the chapter that needs them is
-  written, and all of them in the final check of `PLAN.md`.
+- Facts marked "not confirmed yet" in the chapters should be checked before the step that needs them. The 48
+  that `PLAN.md` relies on most were checked for it.
 
 ## Small open points
 
-The cross-checks left these for the final check of `PLAN.md`, or for the step that needs them:
+These are left for the step that needs them, or for the owner:
 
-- Chapter 5 shows the Rain map only from the first waterlogged street, but chapter 2 wants it for laying drains
-  before the rain, so the first flood always comes as a surprise.
-- Chapter 6's advisor tune plays on every card, which in the tutorial means every 30 to 60 seconds, so it may
-  need a minimum gap. Chapter 6 also doesn't say whether plain warning cards play it when Tips is Off.
 - Chapter 4 keeps "the odd kite stuck on a rooftop all year", a Sankranti sign that never goes away. Recommended:
   show it only in January, so no festival owns anything all year (chapter 8's rule).
 - About 11 of chapter 3's pictures have no step yet: 6 of the 8 trees, 3 of the 4 boulder piles (including the
   balancing rock), the dry-grass tile and the big garden. Chapter 3's seasons (summer gulmohars and dry grass,
   winter haze) have no step either.
+- The whole game's art is roughly 230 to 520 hours in chapter 3 but 270 to 490 in chapter 9, and chapter 3 plans
+  3 or 4 landmarks at first, while chapters 8 and 9 ship 3 in 1.0.
