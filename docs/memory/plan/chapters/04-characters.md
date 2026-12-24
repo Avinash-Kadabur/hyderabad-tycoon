@@ -59,7 +59,7 @@ Skin tones are **baked into the pictures in 3 shades**, because chapter 3 alread
 
 ### The daily rhythm
 
-No written chapter sets how long a day of light lasts, and chapter 2's 2-second game day is far too quick for a sunrise. This chapter assumes **one day of light per game month** (60 seconds at normal speed), starting at 6 a.m., so payday lands at dawn. Chapter 3 owns day and night and can change this. **In a festival month the evening lingers:** 6 p.m. to midnight takes half the month (30 seconds), so lit processions and the night bazaar get time to be seen.
+Chapter 2's 2-second game day is far too quick for a sunrise, so a day of light lasts **one game month** (60 seconds at normal speed), starting at 6 a.m., so payday lands at dawn. Chapter 9 settled this; chapter 3 owns how day and night look. **In a festival month the evening lingers:** 6 p.m. to midnight takes half the month (30 seconds), so lit processions and the night bazaar get time to be seen.
 
 | Time | Walker level | Who you see |
 |---|---|---|
@@ -302,7 +302,7 @@ Her rules, in order:
 
 Chapter 3 draws 9 vehicles in 4 directions. One of them, the express bus, moves like the city bus but in your company's colours.
 
-**A change to chapter 3, proposed openly: add a 10th vehicle, a scooter or motorbike with a helmeted rider.** Two-wheelers are the most common vehicle on Hyderabad's roads (about three-quarters of registered vehicles, not confirmed yet), and a road with no bikes is the first thing a local would notice. It is tiny and cheap: one model, 4 directions, 2 colour sets, sometimes with a helmeted pillion rider. It never carries a family of four, and delivery boxes carry no brand colours. Until chapter 3 agrees, the scooter's share goes to autos and cars.
+**A change to chapter 3, proposed openly: add a 10th vehicle, a scooter or motorbike with a helmeted rider.** Two-wheelers are about 70% of Hyderabad's registered vehicles (checked in chapter 9; registrations aren't traffic), and a road with no bikes is the first thing a local would notice. It is tiny and cheap: one model, 4 directions, 2 colour sets, sometimes with a helmeted pillion rider. It never carries a family of four, and delivery boxes carry no brand colours. Until chapter 3 agrees, the scooter's share goes to autos and cars.
 
 | Vehicle | Most on screen (High / Low) | Where |
 |---|---|---|
@@ -383,7 +383,7 @@ If its venue isn't built, a festival gathers on the busiest street and in the ne
 - Kids playing street cricket on empty lots.
 - Umbrellas in the rain, and paper boats on harmless puddles (only where no home is flooded).
 - Builders at building sites.
-- Later: women drawing muggulu at doorsteps at dawn in Sankranti, and a palm squirrel on big trees.
+- Later: a palm squirrel on big trees. Women drawing muggulu at doorsteps at dawn in Sankranti is dropped unless every festival gets a matching touch in the same step (chapter 9), so the festivals stay equal.
 
 **Leave out:**
 - Cows, elephants, monkeys and snakes: "exotic India" clichés, and cows carry religious meaning.
@@ -520,7 +520,7 @@ Step 1 has no people or vehicles, so most of this chapter is new.
 - (B) Hijabs, skullcaps, turbans and bindis in an equal mix everywhere. This doesn't work as it stands, because names are random and a mismatched name and look would read as a mistake.
 - (C) The reviewers decide look by look.
 - (D) `residentIdentity` first picks a hidden "dress tradition", used only to keep a person's name and look consistent. It is never shown or saved as a label, and it is spread equally city-wide; the name test checks its spread too. Visible markers stay rare and always mix with everyday clothes.
-- *Recommended: A for the first 8 looks, then show the reviewers one street scene in A and one in D during chapter 3's art test, before the full set is rendered.* A is safe to build first. But Old City streets and the Ramzan bazaar with no visible faith markers at all would not look like Hyderabad, so D deserves a real look.
+- *Recommended: A for the first 8 looks, then show the reviewers one street scene in A and one in D at the people mini-spike (chapter 9's step 12, because the art test has no people yet), before the full set is rendered.* A is safe to build first. But Old City streets and the Ramzan bazaar with no visible faith markers at all would not look like Hyderabad, so D deserves a real look.
 
 ## 14. Risks and how we avoid them
 
@@ -564,7 +564,7 @@ Step 1 has no people or vehicles, so most of this chapter is new.
 | Parkitect seeds guests' looks from their names | Confirmed; the claim about finding guests behind summarised thoughts was dropped | [Texel Raptor devlog](https://www.texelraptor.com/blog/page:60) |
 | Real MMTS trains are longer than 3 cars | Not confirmed yet; our 3-car train is a simplification | — |
 | Ganesh immersion includes walking lanterns to the water | Not confirmed yet; the bubble now says "Lamps on the pond tonight" | — |
-| Two-wheelers are about three-quarters of Hyderabad's registered vehicles | Not confirmed yet | — |
+| Two-wheelers are about three-quarters of Hyderabad's registered vehicles | Corrected in chapter 9: about 70% (about 73% in Greater Hyderabad in 2023, about 70% statewide in 2025, from news reports) | Chapter 9's checked facts |
 | The Indian roller is Telangana's state bird; "Chinni" and "Maina" as names | Not confirmed yet; reviewers check | — |
 
 ## Review notes

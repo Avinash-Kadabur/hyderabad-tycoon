@@ -21,8 +21,7 @@ lists of earlier chapters it hands to each writer) and run it with
 
 ## Chapters
 
-Status on 24 December 2026: 9 of 9 written. Chapter 9's cross-check against the other chapters isn't finished
-yet.
+Status on 24 December 2026: all 9 written, reviewed, fact-checked and checked against each other.
 
 | # | Chapter | Status |
 |---|---|---|
@@ -34,7 +33,7 @@ yet.
 | 6 | [Sound](chapters/06-sound.md) | Written; music decisions made |
 | 7 | [Engine and tech](chapters/07-engine-and-tech.md) | Written |
 | 8 | [The Hyderabad layer](chapters/08-the-hyderabad-layer.md) | Written |
-| 9 | [How to build it step by step](chapters/09-how-to-build-it.md) | Written; cross-check not finished |
+| 9 | [How to build it step by step](chapters/09-how-to-build-it.md) | Written; two decisions waiting |
 
 The chapters are long (about 8,500 to 14,000 words each, and chapter 6 about 20,000 since the music became
 five styles). Each starts with the plain picture, and the exact details sit in subsections titled "For the
@@ -67,6 +66,9 @@ Waiting for the owner. Until then, the plan uses the recommended default:
 | 4 | Should ordinary citizens wear faith-specific dress? | Everyday clothes for the first 8 looks. In chapter 3's art test, the reviewers then compare two street scenes: everyday clothes only, and a mix where each person's name and look stay consistent and visible markers are rare |
 | 5 | Should every build wait for a ✓ tap? | Yes, always; a switch in Settings can later let small strokes build as soon as you lift your finger |
 | 5 | What happens when a phone is turned sideways? | A simple sideways layout from the first loop (one top row, the tools in a column on the right), the same one computers and tablets use |
+| 9 | How full should version 1.0 (the first complete loop) be? | Lean: two palettes; three models for the chai stall, and add-on props for the other businesses' upgrades; the festival crowds arrive just after 1.0. About 10 to 20 sessions sooner. Chapters 3 and 4 get updated once the owner chooses |
+| 9 | Should the game become phone apps, and when? | Web only until after version 1.1; decide again when real players ask |
+| 9 | May changes nobody can see, hear or touch (tests, tools, notes) go live once their checks pass, without the owner playing them first? | Yes, with a short note for the owner; chapter 7's "you play every change" then means every change you can see, hear or touch |
 
 Settled on 24 December 2026 by the plan's rule that the chapter owning a topic wins. The owner can reverse
 either:
@@ -81,11 +83,10 @@ Smaller clashes between chapters 4, 5 and 6 were settled the same way: the Tips 
 advisor's button follow chapter 5, the advisor's tune follows chapter 6, and the Sankranti traffic drop follows
 chapter 4.
 
+Settled by chapter 9: city buses come inside the first complete loop, at Town tier (its step 17).
+
 Left to later work:
 
-- **City buses in the first complete loop.** Chapter 1 promises city buses at Town tier and a level-4 tower
-  inside the first loop, but also says that loop has no transport lines. Chapter 9 decides; recommended: a
-  simple city bus in the first loop.
 - **How tall landmarks are drawn.** Chapter 3 draws landmarks bigger than life; chapter 8 draws the tallest at
   60 to 70% of their true height so they don't hide whole neighbourhoods. The art test (step 0) tries both,
   and the owner picks.
@@ -94,11 +95,9 @@ The decided ones are also recorded in [../decisions.md](../decisions.md).
 
 ## Still to do
 
-1. Finish chapter 9's cross-check against chapters 1, 2, 7 and 8, apply the fixes from all four checks, and
-   bring chapter 9's decisions to the owner.
-2. Fact-check the 24 game notes in [../research/games/](../research/games/). This is optional, because each
+1. Fact-check the 24 game notes in [../research/games/](../research/games/). This is optional, because each
    chapter already checks the facts it relies on.
-3. Join the chapters into `PLAN.md`, critique it from two sides, fix it, and check every fact it relies on,
+2. Join the chapters into `PLAN.md`, critique it from two sides, fix it, and check every fact it relies on,
    including every fact the chapters mark "not confirmed yet".
 
 ## Notes for the next chapters
@@ -128,28 +127,20 @@ The decided ones are also recorded in [../decisions.md](../decisions.md).
   carries a small `ui` record outside `State`, for the advisor's lines and the tutorial's progress (chapters 4,
   5 and 7).
 - There are no emergency vehicles: fire, police and clinics work through their reach (chapters 2 and 4).
-- For chapter 9: the first complete loop ends at the mall and uses only the Mohalla, Village and Town tiers
-  (chapter 1); chapter 2 tags every system "first loop" or "later"; chapter 3's art test (step 0) comes first;
-  and the city-bus question above is chapter 9's to settle. Chapter 3's count for the first full version
-  (about 200 pictures) doesn't yet include the highway, substation and borewell tank needed from minute one, or
-  chapter 8's small pieces for the first loop: chapter 9 sets that count when it orders the art.
-- Also for chapter 9: chapter 6's list of sound work and chapter 7's "When each piece arrives" table need
-  merging into one order (with the music in five batches, each after the owner approves its pieces by ear), and chapter 4's `movers` page and chapter 5's icon sheet join chapter 3's art plan.
+- Chapter 9 holds the build order: its steps merge every chapter's order of work.
 - Facts marked "not confirmed yet" in the chapters should be checked when the chapter that needs them is
   written, and all of them in the final check of `PLAN.md`.
 
 ## Small open points
 
-The cross-checks of chapters 4, 5 and 6, and of the music rework, left these for chapter 9 or the final check
-of `PLAN.md`:
+The cross-checks left these for the final check of `PLAN.md`, or for the step that needs them:
 
-- How long a day of light lasts. Chapters 4 and 6 assume one per game month (60 seconds), with night about a
-  third of it; chapter 3 doesn't say. Chapter 6's night arrangement waits for the next section of the music
-  (every 20 to 40 seconds), so it can lag a 20-second night; check it when the day length is settled.
 - Chapter 5 shows the Rain map only from the first waterlogged street, but chapter 2 wants it for laying drains
   before the rain, so the first flood always comes as a surprise.
 - Chapter 6's advisor tune plays on every card, which in the tutorial means every 30 to 60 seconds, so it may
   need a minimum gap. Chapter 6 also doesn't say whether plain warning cards play it when Tips is Off.
-- Chapter 5's HTML icon sheet (one 1024² WebP picture) isn't counted in chapter 3's memory table yet.
-- Folk's piece "Kite rooftops" recalls Sankranti's kite flyers all year. The Hyderabadi reviewers may prefer a
-  title that no festival owns, so the five festivals stay equal (chapter 8).
+- Chapter 4 keeps "the odd kite stuck on a rooftop all year", a Sankranti sign that never goes away. Recommended:
+  show it only in January, so no festival owns anything all year (chapter 8's rule).
+- About 11 of chapter 3's pictures have no step yet: 6 of the 8 trees, 3 of the 4 boulder piles (including the
+  balancing rock), the dry-grass tile and the big garden. Chapter 3's seasons (summer gulmohars and dry grass,
+  winter haze) have no step either.

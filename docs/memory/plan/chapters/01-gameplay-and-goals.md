@@ -178,7 +178,7 @@ The owner's starting ladder had gaps of an hour or more, and research suggests a
 
 This table is the only place joint unlocks are defined; other sections refer back to it. The times are balancing targets, not promises. Early businesses pay for themselves in about 10 to 12 game months so the start feels quick; later ones take 15 to 20 once the city has grown enough to fill them. When its rung first opens, a later business pays back more slowly (chapter 2). Each extra business of the same type costs a little more (the second chai stall costs ₹42,800), so it pays to spread into new types rather than build 40 chai stalls.
 
-**The first complete loop ends at the mall.** Everything up to ₹1 crore uses only the Mohalla, Village and Town tiers, with no transport lines, so it can be built, played and balanced first. Each later rung arrives together with its system (chapter 9). Until then it shows as "coming in a later update", never as a goal you can't reach.
+**The first complete loop ends at the mall.** Everything up to ₹1 crore uses only the Mohalla, Village and Town tiers, with simple city buses as its only transport (one mode, no route editing; chapter 9), so it can be built, played and balanced first. Each later rung arrives together with its system (chapter 9). Until then it shows as "coming in a later update", never as a goal you can't reach.
 
 **Heritage landmarks are never owned by the player.** Charminar, Golconda, the cable bridge and every religious site are built with city money, belong to the city and can't be bulldozed. The ₹100 crore projects are made-up modern places you pay for yourself.
 
@@ -382,7 +382,7 @@ The **‹** and **›** buttons show the next two problems (chapter 5; a swipe m
 
 **Challenge (feature 20, built later):**
 - A **Challenge setting** for a new career city: half the starting money, tighter loans and stronger monsoons.
-- **Short challenges** of 20 to 40 minutes, each with a clear win and loss. They reuse the normal map maker with a fixed starting map and money, so they're mostly data. Examples: "Keep 90% of homes dry through one monsoon with ₹30 lakh"; "Halve traffic on the IT corridor in 2 game years"; "Host Bonalu with no unhappy visitors". Losing just means trying again, and wins unlock decorations for every city.
+- **Short challenges** of 20 to 40 minutes, each with a clear win and loss. They reuse the normal map maker with a fixed starting map and money, so they're mostly data. Examples: "Keep 90% of homes dry through one monsoon with ₹30 lakh"; "Halve traffic on the IT corridor in 2 game years"; "Host the year's featured festival with every visitor happy", which rotates fairly through all five (chapter 9). Losing just means trying again, and wins unlock decorations for every city.
 
 **Free-build (feature 18, built later, before challenges because it's mostly switches):** a separate kind of city chosen at "New city". It has unlimited money, everything unlocked and no build timers. Goals and milestones are off, and a "Free-build" badge shows in the top bar. It can never become a career city, so career milestones keep their meaning.
 
@@ -399,7 +399,7 @@ The **‹** and **›** buttons show the next two problems (chapter 5; a swipe m
 |---|---|---|---|---|
 | 1 | Homes, offices, factories growing, demand bars, pollution | Minute 1; factories at Town | The base loop; factories trade money for happiness | Core |
 | 2 | Power and water carried by roads | Minute 1 (power), 4:30 (water) | Depth without laying pipes | Core |
-| 3 | Schools, hospitals, police, fire along roads | Village, then Town | A placement puzzle feeding upgrades | Core |
+| 3 | Schools, hospitals, police, fire along roads | Village, then Town | A placement puzzle feeding upgrades | Core; hospitals and fire stations come after 1.0, in step 22 (chapter 9) |
 | 4 | Homes upgrade when needs are met | Minute 6; gates businesses | Makes "nicer" the reward | Core |
 | 5 | Two wallets, loans, net-worth milestones | Minute 2; bonds at Town | The get-rich fantasy | Core |
 | 6 | Goals | Minute 0, always pinned | Always a next step | Core |
@@ -472,7 +472,7 @@ The save must hold: `formatVersion`, `mode`, `difficulty`, calendar month, rando
 | Away earnings breaking the balance | 1.5 months per hour, capped at 8 hours, clamped clock, frame-step cap |
 | Timers that feel like a paywall | Every build under 30 s except landmarks (2 minutes at most); free fast-forward; no skip button exists |
 | History art taking over the project | Two styles on landmarks and public buildings only; story cards from in-game pictures |
-| Big systems (transport, tourism) stall the project | The first complete loop ends at the mall and needs neither |
+| Big systems (transport, tourism) stall the project | The first complete loop ends at the mall and keeps both small: simple city buses and tourists from two landmarks; every other mode comes after 1.0 (chapter 9) |
 | Upsetting people | Heritage and religious sites are never owned, harmed or bulldozable; all five festivals treated equally; neutral captions; made-up brand and title names (chapter 8) |
 | The money numbers are guesses | Model the ladder in a free spreadsheet, then let a test bot play 3 hours with no screen and check ₹1 crore lands at 2.5 to 3 hours |
 

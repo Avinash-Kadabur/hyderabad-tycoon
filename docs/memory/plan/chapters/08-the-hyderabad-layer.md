@@ -34,7 +34,7 @@ The tone is affection, like a postcard from someone who loves the city.
 
 ## 2. The five history chapters
 
-Chapter 1's setup stays. A history chapter opens when the city reaches its tier **and** the previous one has at least one star. The advisor tells its story on 3 cards of about 40 words each. Each card's picture uses the game's own art: the chapter's landmark on a plain background in the game's colours, with small touches such as boats or rain. There are no photos and no portraits of real people. You can reread the cards in a "City story" book. They tell the real Hyderabad's story in the past tense; the goals are about your city.
+Chapter 1's setup stays. A history chapter opens when the city reaches its tier **and** the previous one has at least one star. The advisor tells its story on 3 cards of about 40 words each. Each card's picture uses the game's own art: the chapter's landmark on a plain background in the game's colours, with small touches such as boats or rain. Until a landmark's real model exists, its card shows a marked stand-in rendered from a rough block model, never a photo (chapter 9: history chapter 1's cards arrive in its step 7, before the Charminar in step 13). There are no photos and no portraits of real people. You can reread the cards in a "City story" book. They tell the real Hyderabad's story in the past tense; the goals are about your city.
 
 Each landmark unlocks with a named goal, not with "the first star", because stars can be earned in any order.
 
@@ -121,7 +121,7 @@ Opens at Big City tier (about 8:00). Story years 1998 to today.
 3. **HC2 waits 15 game months after HC1.** "Reach 300 people" is an HC1 star, so chapter 1's own rule could open HC2 at about 0:15, in the busy tutorial stretch, not at 0:35 as its bump table says.
 4. **MMTS left HC4's story.** The real MMTS began in 2003, so HC5's card gives the date. The trains still unlock at City tier.
 5. **Seven landmarks were added** (the Qutb Shahi Tombs, Mecca Masjid, Ujjaini Mahankali Temple, St. Mary's Basilica, High Court, Birla Mandir and Buddha statue), making the 12 that chapter 3 counts. They are spread across goals, so no single stretch of play gets them all.
-6. **Year 1's Sankranti is a welcome only** (kites, no goal). Chapter 1 names Sankranti as year 1's featured festival, but its own first-hour and bump tables make Bonalu (year 2) the first real one, and we follow the tables. Sankranti's first featured goal comes in year 6.
+6. **Year 1's Sankranti is a welcome only** (kites, no goal; until all five festivals ship together in chapter 9's step 15, the year-1 kites fly without Sankranti's name, so no festival arrives alone). Chapter 1 names Sankranti as year 1's featured festival, but its own first-hour and bump tables make Bonalu (year 2) the first real one, and we follow the tables. Sankranti's first featured goal comes in year 6.
 7. **Ganesh immersion never dirties the lake.** Goal 10 stays "build an immersion pond", but the pond earns a "sparkling lake" bonus instead of preventing harm, so devotees are never shown as polluters.
 8. **One shared festival reward** replaces the different rewards of chapter 1's goals 10, 11, 14 and 17 (section 5).
 9. **The lake promenade becomes a park from Mohalla tier** (chapter 3 already lists it) instead of goal 17's reward, so Bathukamma's year-5 goal can use it.
@@ -228,7 +228,7 @@ Only the 1908 part ever appears in the game, on HC3's cards.
 ### For the builder
 
 - Lakes get default names from real Hyderabad lakes, biggest first: Hussain Sagar, Durgam Cheruvu, Mir Alam, Saroornagar. The player can rename them.
-- The reservoirs are always Osman Sagar and Himayat Sagar, side by side at the west edge, where the Musi enters the map. Step 1's map stays as it is (chapters 2 and 7 keep `generateTerrain` unchanged), so the Esi stream is not drawn; the plaque mentions it.
+- The reservoirs are always Osman Sagar and Himayat Sagar, side by side at the west edge, where the Musi enters the map, on a band kept free of building from the moment a city is made (chapter 9's step 2), so they never displace a player's homes. Step 1's map stays as it is (chapters 2 and 7 keep `generateTerrain` unchanged), so the Esi stream is not drawn; the plaque mentions it.
 
 ## 5. Festivals
 
@@ -421,7 +421,7 @@ Use official or expert sources first: Telangana Tourism, the ASI and the Ministr
 - **Recommended: A.** It is true to the city, equal for every faith, and keeps faith away from money.
 
 **Decision 2: Who checks the Hyderabad content?**
-- (A) **Two Hyderabadi reviewers you know,** ideally one Telugu speaker and one Dakhni or Urdu speaker, from more than one faith, with at least one woman (Bonalu and Bathukamma are led by women). They check each batch before it ships. If only one can be found, ship with one and add the second later.
+- (A) **Two Hyderabadi reviewers you know,** ideally one Telugu speaker and one Dakhni or Urdu speaker, from more than one faith, with at least one woman (Bonalu and Bathukamma are led by women). They check each batch before it ships. If only one can be found, ship with one and add the second later, except for the pieces chapter 6 says both must hear (Café, Folk and Heritage pieces, festival pieces and history themes), which wait as drafts behind their flags (chapter 9).
 - (B) **One reviewer you know.**
 - (C) **You plus one reviewer found through a local community,** such as a Hyderabad heritage or gaming group.
 - **Recommended: A.** Claude can check dates, but only people from the city can tell whether a word, a festival scene or a joke feels right, and a mistake about faith is hard to undo once it has shipped. Every option keeps a review: "no reviewer" isn't offered, because chapter 3 requires one.

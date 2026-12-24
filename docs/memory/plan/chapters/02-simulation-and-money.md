@@ -27,7 +27,7 @@ The classic SimCity worked this way: its open version, Micropolis, scans one eig
 
 | First loop (build first) | Later (with its own step) |
 |---|---|
-| Clock and tick, number maps, demand and growth, power and water, schools, clinics and police, happiness, your businesses and payday, fix card, lakes, waterlogging and floods, tourists from Charminar and Golconda, a simple traffic count | Buses, MMTS, trams, Metro, airport, fires, hospital, college, stadium, a separate crime map (police coverage stands in for crime at first), a separate noise map (folded into pollution at first) |
+| Clock and tick, number maps, demand and growth, power and water, schools, clinics and police, happiness, your businesses and payday, fix card, lakes, waterlogging and floods, tourists from Charminar and Golconda, a simple traffic count, simple city buses (one mode, no route editing; chapter 9 settled this) | Bus line editing, express buses, MMTS, trams, Metro, airport, fires, hospital, college, stadium, a separate crime map (police coverage stands in for crime at first), a separate noise map (folded into pollution at first) |
 
 ## 2. The clock and the tick
 
@@ -152,7 +152,7 @@ Lakes and drainage blocks are small records, not grids (section 7).
 | Hospital, 3×3 (also a clinic) | City | ₹20 lakh | ₹80,000 | 20 road tiles | 15,000 residents |
 | College, 3×3 | City | ₹50 lakh | ₹1.5 lakh | 20 road tiles | 10,000 residents; education ×1.2 for offices in reach |
 | Sewage plant, 2×2 | City | ₹1 crore | ₹2 lakh | Its network | Stops sewage reaching lakes from 30,000 residents |
-| Storm drain (under a road) | Year 2 (minute 20) | ₹3,000 a tile + ₹20,000 outfall | ₹30 a tile | Must connect to a lake or river outfall | See section 7; trunk drains at City |
+| Storm drain (under a road) | With the Rain map, in the May before the first monsoon at Village tier (about minute 17), or at once if Village comes during one (chapter 9) | ₹3,000 a tile + ₹20,000 outfall | ₹30 a tile | Must connect to a lake or river outfall | See section 7; trunk drains at City |
 | Park | Start | ₹15,000 | ₹300 | Leisure within 6 tiles | – |
 | Wetland park (on a lake edge) | Village | ₹1 lakh | ₹1,000 | Leisure within 6 tiles | +2 lake cleanliness a month |
 | Lake promenade (on shore and lake-edge tiles) | Start | ₹20,000 a tile | ₹300 a tile | Leisure within 6 tiles | A park; Bathukamma's helper (section 7) |
@@ -170,7 +170,7 @@ Lakes and drainage blocks are small records, not grids (section 7).
 | Water | New homes manage for 3 months ("we brought water cans"), then lose 15 happiness. Homes zoned at 1:00 run out of grace at the 4:00 payday. The card, which refreshes at mid-month, shows "8 homes have no water" at about 4:30, as in chapter 1. |
 | School or clinic | No level 3; −5 happiness each for level-2 and higher homes; without schools, IT demand falls. |
 | Police | Crime rises: up to −10 happiness, and businesses in high-crime blocks earn up to 20% less. |
-| Fire station (Town on) | Fires can start: 0.2% per building a month, or 0.02% with fire cover. The building is "being repaired" for a month (no tax, residents still counted for tiers), then reopens at the same level. Nothing is destroyed. Religious sites and landmarks never catch fire. |
+| Fire station (Town on) | After 6 game months of grace from when the fire station unlocks, with an advisor task and a fix-card heads-up first (chapter 9), fires can start: 0.2% per building a month, or 0.02% with fire cover. The building is "being repaired" for a month (no tax, residents still counted for tiers), then reopens at the same level. Nothing is destroyed. Religious sites and landmarks never catch fire. |
 
 ### For the builder
 

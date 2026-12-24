@@ -97,6 +97,7 @@ Where every module named in chapters 1 and 3 goes:
 | `maps.ts`, `environment.ts`, `happiness.ts`, `fixcard.ts`, `events.ts` | sim | ch 2, 8 | The number maps; pollution, noise, crime and pleasantness; happiness and its "why" parts; ranking the fix card; scripted events such as the Great Rain |
 | `transit.ts`, `landmarks.ts`, `tourism.ts`, `businesses.ts` | sim | ch 1, 2 | Bus, MMTS, tram and Metro lines and ridership; landmark building; tourists and their spending; your businesses |
 | `rng.ts`, `terrain.ts`, `format.ts` | sim | step 1 | Kept; the random generator's state becomes saveable, with one stream, `rngSim`, for the rules; looks use `lookHash` (see the determinism rules) |
+| `corridors.ts` | sim | ch 9 | The map's fixed parts, placed from the seed with whole-number maths when a city is made: the highway and its substation, the rail corridor and the reservoir band; `generateTerrain` stays unchanged |
 | `milestones.ts`, `tiers.ts`, `chapters.ts`, `goalDefs.ts`, `challenges.ts`, `businessDefs.ts`, `flags.ts`, `config.ts` | data | ch 1, step 1 | Tables, plus step 1's sim constants |
 | `balance.ts`, `zones.ts`, `services.ts`, `problems.ts` | data | ch 2 | Every number in chapter 2's rules and business tuning; zone levels with their people, jobs and needs; service reach and capacity; fix-card weights |
 | `festivals.ts`, `smallDays.ts`, `words.ts`, `landmarkDefs.ts` | data | ch 8 | Festivals with their venues, boosts and goals; small-day greetings with no boost; checked local words; landmark footprints, placement and plaques |
@@ -237,8 +238,8 @@ interface SaveFile {
   state: State;           // plain data with typed arrays
 }
 ```
-- `migrations[n]` turns version n into n + 1 as a pure, tested function. Loading runs them in order, then `validate.ts` checks array lengths, whole-rupee wallets and known ids. A save newer than the game (from an old cached version) is refused and never overwritten.
-- A pull request that changes `State` bumps `formatVersion`, adds a migration, and commits a fixture from a real played city, `src/save/fixtures/v<N>.citysave`.
+- `migrations[n]` turns version n into n + 1 as a pure, tested function. Loading runs them in order, then `validate.ts` checks array lengths, whole-rupee wallets and known ids. A save newer than the game (from an old cached version) is refused and never overwritten. Before running a migration, the game keeps the old save as a `slot:premigration` backup, so a rolled-back game loads it while the newer save waits untouched; when the fix returns, the save with the newest `lastSeenAt` loads and the other is offered under Load a copy (chapter 9).
+- Between releases, a pull request may change `State` only by adding fields with deterministic defaults, which loading fills in, so `formatVersion` stays the same. Each release bumps `formatVersion` once, adds one migration, and commits one fixture from a real played city, `src/save/fixtures/v<N>.citysave`. A change that can't be additive waits behind its flag until the release pull request (chapter 9).
 - Load order: the main save, the newest valid backup, "Load a copy", a new city. Say which one was used, and move broken saves to `quarantine`.
 - **Test scenes never save over your city.** `?demo`, `?stress`, `?dusk` and `?rain` keep their save in memory only and show a "Test mode: not saved" badge. `?perf` and `?simprof` are only overlays, so they work on the real city. A unit test covers the boot logic.
 - **One tab at a time**, if the browser has Web Locks: `navigator.locks.request('city', { ifAvailable: true }, ...)`. If another tab holds it, show "Your city is open in another tab" with **Play here instead**, which takes the lock with `{ steal: true }`. The tab that loses the lock stops saving at once and shows "Your city was opened somewhere else. Tap to reload." Release the lock on `pagehide`, because an old tab asleep in the background would otherwise hold it for ever.
@@ -301,7 +302,7 @@ Two things can go wrong on a phone. It can stutter, or iPhone Safari can run sho
 | Frame time | 33 ms (30 fps) on Low on the cheap Android; 20 ms (50 fps) on High on the oldest iPhone (chapter 3) | | |
 | HTML updates | 2 ms; panels refresh at most 4 times a second | | |
 | JavaScript memory | 100 MB; the sim's own state under 2 MB | | |
-| Textures, sprites, draw calls, movers, rain | Chapter 3's table (about 72 MiB of textures on High, 18 MiB on Low, with chapter 4's `movers` and sky pages) | | |
+| Textures, sprites, draw calls, movers, rain | Chapter 3's table (about 76 MiB of textures on High, 22 MiB on Low, with chapter 4's `movers` and sky pages and chapter 5's 1024² icon sheet, which chapter 9 counts as 4 MiB on both) | | |
 
 The gap between 3 and 4 ms is room to optimise (slicing, caching) before taking on a worker. Chapter 2 may tighten the sim numbers.
 
@@ -319,7 +320,7 @@ The gap between 3 and 4 ms is room to optimise (slicing, caching) before taking 
 - `?simprof` (chapter 2) shows the milliseconds each of the 20 day slots takes, so you can see which job is slow when the sim budget is over. It averages over many game days, because Safari's timer is too coarse to time one slot.
 - `crashGuard.ts` writes `{ since, quality }` to `localStorage` while the page is visible and clears it on hide and `pagehide`. If it is still there at start-up, the page died while visible.
 - On Android, use Chrome's remote debugging over USB (`chrome://inspect`). On iPhone, Safari's Web Inspector needs a Mac; without one, `?perf` is enough.
-- No step ships if `?stress` fails chapter 3's pass rules on either test phone.
+- From chapter 9's step 3 (the new look) on, no step ships if `?stress` fails chapter 3's pass rules on either test phone. Step 0's spike and step 2 only measure, with step 1's own numbers as the floor.
 
 ## 9. Testing and CI
 
@@ -336,7 +337,7 @@ CI runs on every pull request and every push to `main`:
    - a stored `golden.hash`, checked only on pull requests labelled `refactor`, where it must not change (on feature work it changes every time, so it would be updated by reflex);
    - **respect test:** on the 6,000-tick run's final state and on small maps, every bulldoze, zone and build on a protected tile is refused, and no flood, fire or decline has changed one;
    - every save fixture migrates, validates and runs 600 ticks; test scenes never write to IndexedDB;
-   - chapter 1's `settleMonth` money check, the folder-rule scan, IndexedDB code on `fake-indexeddb`, and a Telugu and Hindi coverage report (never a failure).
+   - chapter 1's `settleMonth` money check, the folder-rule scan, chapter 8's banned-terms scan over every language file (from chapter 9's step 2), IndexedDB code on `fake-indexeddb`, and a Telugu and Hindi coverage report (never a failure).
 4. `npm run balance:short`, once chapter 2's economy exists: chapter 2's scripted balance bot (`src/sim/balance.test.ts`) plays the first game hour (36,000 ticks) on seed 1591 and runs chapter 2's first-hour checks, such as ₹1 lakh before 12 minutes. The 3-hour run (`npm run balance`, 108,000 ticks, all of chapter 2's checks, including ₹1 crore between 2.5 and 3 hours) is started by hand from the Actions tab, and always before a roadmap step ships.
 5. Licence checks:
    - `check:art`: chapter 3's manifest and licence checks;
@@ -355,7 +356,7 @@ CI runs on every pull request and every push to `main`:
 | Feature | Phone over home Wi-Fi (`http://192.168…`) | Published site (`https://`) |
 |---|---|---|
 | The game, IndexedDB saves, settings | Works | Works |
-| Web Locks, `persist()`, Share, Clipboard, service worker | Missing (fallbacks run) | Works |
+| Web Locks, `persist()`, Share, Clipboard, `navigator.deviceMemory`, service worker | Missing (fallbacks run; set the quality by hand with `?quality=`, chapter 9) | Works (`deviceMemory` only in Chromium browsers) |
 
 - After each merge that touches these, a short checklist on the published site, on both phones: Save a copy, Copy city code, Bring my city, two tabs, the `persist()` result, and an update arriving. (`@vitejs/plugin-basic-ssl` gives HTTPS at home if needed, but iPhones refuse service workers on its self-made certificate.)
 - Unfinished features hide behind `src/data/flags.ts` and show as "coming in a later update" (chapter 1). Missing art falls back to step-1 pictures. Old saves always load.
@@ -366,7 +367,7 @@ CI runs on every pull request and every push to `main`:
 
 | Kind | We support | We test on |
 |---|---|---|
-| iPhone | iOS 17 or later: iPhone XS and XR (2018) and newer | The oldest: an iPhone XR (it stops at iOS 18), or an iPhone SE (2nd generation) as a stand-in. Both are widely reported to have 3 GB (not confirmed yet). Plus any recent iPhone |
+| iPhone | iOS 17 or later: iPhone XS and XR (2018) and newer | The oldest: an iPhone XR (it stops at iOS 18, so it also tests an older Safari). An iPhone SE (2nd generation) runs iOS 26 and 27, so it can stand in for memory but not for the older Safari. Both have 3 GB (chapter 9's checked facts). Plus any recent iPhone |
 | Android | Android 10 or later with an up-to-date Chrome (120 or later); Samsung Internet and Xiaomi's own browser checked once per step, because cheap Redmi and Galaxy phones are common in Hyderabad | A 2 to 3 GB phone, for example a Redmi A-series or Samsung Galaxy A0-series model |
 | Desktop | The current and previous versions of Chrome, Edge, Firefox and Safari | Your computer |
 | Tablets | They work, but aren't specially tuned | Now and then |
@@ -391,8 +392,8 @@ CI runs on every pull request and every push to `main`:
 ### The plain picture
 Capacitor, a free open-source tool, can wrap this same game into store apps. We wait, because:
 - the web link already reaches every phone, for free, with instant updates;
-- **Google Play** charges a one-time US$25 (about ₹2,100). A new personal account must also run a closed test with at least 12 testers, opted in for 14 days in a row, before it can publish, and new apps must target Android 16 (API level 36). Google's newer Android Developer Console also has a free, limited tier for up to 50 devices, which could help testing before paying;
-- **Apple** charges US$99 a year (about ₹8,500; not confirmed yet in our check) and needs a Mac, because Xcode runs only on macOS. GitHub's cloud Mac machines may be free for public repositories (not confirmed yet), but a Mac, borrowed if need be, still helps with signing and debugging. Apple also requires a privacy-policy link, and its review can reject an app that is no more than "a repackaged website";
+- **Google Play** charges a one-time US$25 (about ₹2,300 at about ₹92 to the dollar, chapter 9's check). A new personal account must also run a closed test with at least 12 testers, opted in for 14 days in a row, before it can publish, and new apps must target Android 16 (API level 36). Google's newer Android Developer Console also has a free, limited tier for up to 50 devices, which could help testing before paying;
+- **Apple** charges US$99 a year (about ₹9,100; confirmed in chapter 9's check) and needs a Mac, because Xcode runs only on macOS. GitHub's cloud Mac machines may be free for public repositories (not confirmed yet), but a Mac, borrowed if need be, still helps with signing and debugging. Apple also requires a privacy-policy link, and its review can reject an app that is no more than "a repackaged website";
 - each app doubles the testing.
 
 **When:** after the first complete loop (up to the mall) is fun and stable on the web, with saving and offline play done. Start gathering the 12 Android testers (family, friends, a WhatsApp group) a month before.
@@ -424,7 +425,7 @@ From the next step on, every new piece of text goes through a string table, even
 - `t(key, vars?)` fills `{name}` placeholders and uses `Intl.PluralRules` for counts.
 - Money: chapter 1's `formatShort()` with the unit word per language (L and Cr; లక్ష and కోటి; लाख and करोड़; chapter 8 checks the wording). Western digits in every language.
 - Before creating any Telugu or Hindi Phaser Text, `await document.fonts.load('600 20px "Baloo Tammudu 2"')`. Put tall and deep marks in `testString` and add `padding: { top: 4, bottom: 4 }`. Typewriter effects step by letter cluster with `Intl.Segmenter`.
-- `<html lang>` follows the language, and changing language saves and reloads. Chapter 8 decides who translates.
+- `<html lang>` follows the language, and changing language saves and reloads. Chapter 9's step 29 names the translators: a Telangana Telugu speaker and a Hindi speaker who knows Hyderabadi usage.
 
 ## 13. Privacy and safety
 
@@ -455,7 +456,7 @@ The game has no accounts, no sign-in, no ads, no analytics, no tracking, no cook
 
 ## 15. When each piece arrives
 
-Chapter 9 sets the exact roadmap; this is the technical order, so the next step isn't buried in plumbing.
+Chapter 9 sets the exact roadmap; this is the technical order, so the next step isn't buried in plumbing. Chapter 9's merged order (its section 8) moves two pieces: format versions, migrations, validation, fixtures, one backup and quarantine come with the first autosave in its step 2, because autosave goes live then; and the cold-start away card waits for its step 4, when businesses first earn.
 
 | When | Tech pieces |
 |---|---|
@@ -469,7 +470,7 @@ Chapter 9 sets the exact roadmap; this is the technical order, so the next step 
 
 **Decision 1: Should we buy test phones?**
 - (A) Borrow only: phones from family and friends, plus free tools. It costs nothing, but a weekly test on a cheap Android phone is hard to arrange.
-- (B) Buy one cheap 2 to 3 GB Android phone (roughly ₹6,000 to ₹8,000 new; not confirmed yet), and borrow an older iPhone for the checks at each step.
+- (B) Buy one cheap Android phone with 3 GB (about ₹8,000 to ₹10,000 new, or ₹6,000 to ₹8,000 for an older or refurbished Redmi A-series; chapter 9's check, not yet on a retailer's page), and borrow an older iPhone, ideally an XR, for the checks at each step.
 - (C) Buy both: that Android phone and a used 3 GB iPhone, an XR or an SE (2nd generation), for roughly ₹10,000 to ₹15,000 more (not confirmed yet).
 
 *Recommended: B.* The cheap Android phone is the hardest target and gets tested every week. The iPhone check is needed only at steps that add art or systems, and borrowing covers that. This is the only money the plan asks for until the app stores (section 11).

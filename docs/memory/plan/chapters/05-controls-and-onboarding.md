@@ -139,7 +139,7 @@ There are six tabs at most, about 56 px each on a 360 px phone. Bulldoze sits in
 |---|---|---|
 | Roads | Lane; main road (Village); bridge (history chapter 1); flyover (Big City); ring road (Mahanagar) | City |
 | Zones | Homes, shops, IT offices; factories (Town). Demand bars sit at the tray's end, and the tab's icon has three tiny bars | City |
-| Services | Lakeside or borewell water tank; school, clinic, police post (Village); storm drain (first waterlogged street); power station (when the substation fills); fire station (Town); hospital, college, sewage plant (City); stadium (Big City). A **Parks** group: park and lake promenade; wetland park (Village); immersion pond (year 3); free decorations from goals | City, or a gift |
+| Services | Lakeside or borewell water tank; school, clinic, police post (Village); storm drain (the May before the first monsoon at Village tier; chapter 9); power station (when the substation fills); fire station (Town); hospital, college, sewage plant (City); stadium (Big City). A **Parks** group: park and lake promenade; wetland park (Village); immersion pond (year 3); free decorations from goals | City, or a gift |
 | Transit (Town) | City bus line and depot, auto stand; MMTS station (City); your trams or express buses (₹5 crore); Metro (₹10 crore); airport stage 1 and the underground view (Big City) | City; your own lines wear a gold coin and frame |
 | Business | Tijori and net worth on top; your businesses by rung; the greyed next rung ("Tiffin centre at ₹1 lakh net worth") | Tijori |
 | Landmarks (bridge goal) | Monuments; small heritage pieces; one **Places of worship** group, every card the same size, in alphabetical order of their English names | City |
@@ -275,7 +275,7 @@ Each colour map paints one of chapter 2's number maps, so what you see is what t
 | Power, Happiness, Traffic, Looks (tired, normal, lovely) | One number each | Village |
 | Services | School, clinic and police reach along roads (fire from Town) | Village, or with their tools |
 | Needs | Food, Leisure and Transport reach | With a business, park or stop tool |
-| Rain | Where water would stand on a 100 mm day; when it rains, where it stands now | First waterlogged street |
+| Rain | Where water would stand on a 100 mm day; when it rains, where it stands now | With the storm drain, in the May before the first monsoon at Village tier (chapter 9) |
 | Pollution | Smoke and noise | Town |
 
 - **Switching:** the colour-map button (Village) opens a strip of chips with icons and words. The legend sits in the strip ("No water · Short · OK"). One map shows at a time; tap the button again for the normal view. Picking a tool turns on its map.
@@ -369,7 +369,7 @@ The advisor gives one small task at a time.
 |---|---|---|
 | Village (300 people, ~15 min) | School, clinic, police, main road, wetland park, colour-map button, tax sliders | "Pick Happiness on the maps, then move home tax" |
 | ₹3 lakh | Irani café; personal loans | – |
-| First waterlogged street (year 2) | Storm drain, Rain map | "Lay a drain along the wet street" |
+| The May before the first monsoon at Village tier (year 2; at once if Village comes during a monsoon) | Storm drain, Rain map | "The monsoon is coming. The Rain map shows where water will stand." Then "Lay a drain where water would stand" |
 | Bridge goal (~22 min) | Landmarks tab, Charminar | "Place Charminar on the glow" |
 | Town (2,000) | Fire station, factories, Transit with buses and the auto stand, bonds, Pollution map | "Tap out a bus line"; take and repay a bond (goal 12) |
 | City (8,000) | Hospital, college, MMTS | "Tap two stations on the rail line" |
@@ -520,8 +520,8 @@ Chapter 7 saves after every ✓, at payday and when you leave. What you see:
 |---|---|
 | **First: a controls spike** (1 to 2 sessions, on both test phones, before any panel is built) | `gestures.ts` and its tests; look mode; the ghost and ✓ for roads and zones; freezing on a second finger; the back stack; the height budget at 360×640 and 375×550 |
 | **The next step** | Two wallet pills; the date pill before the calendar starts; pause and speed; undo with its count, ring and Redo; `pick()` and a basic card; toasts; keys |
-| **The first loop** | Tabs and trays; demand bars; businesses and gifts; the budget, business and goals panels; the fix card; the Water, Power, Happiness, Services and Rain maps with "why" tips; the tutorial and reveals; basic settings; the save screens (with chapter 7's saving step); the wide layout; protected-site controls |
-| **Later** | Lines, depots and the underground view; line editing; photo mode; free-build and challenges; left-handed layout; "only for big things"; swipe-down sheets; Telugu and Hindi, with `?pseudo` |
+| **The first loop** | Tabs and trays; demand bars; businesses and gifts; the budget, business and goals panels; the fix card; the Water, Power, Happiness, Services and Rain maps with "why" tips; the tutorial and reveals; basic settings; the save screens (with chapter 7's saving step); the wide layout; protected-site controls; one city bus line with its depot (chapter 9's step 17) |
+| **Later** | Other lines and depots, and the underground view; line editing; photo mode; free-build and challenges; left-handed layout; "only for big things"; swipe-down sheets; Telugu and Hindi, with `?pseudo` |
 
 ## 14. What we keep and what changes from step 1's controls
 

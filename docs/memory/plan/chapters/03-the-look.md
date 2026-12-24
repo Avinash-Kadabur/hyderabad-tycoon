@@ -176,7 +176,7 @@ Counts are base pictures; lit and shadow passes are made automatically.
 | Era homes (later, optional) | Homes 1 to 3 and one shop for four older eras: 16 models, 2 facings, 2 palettes, plus 12 era parts | 76 |
 | Your businesses | Chai stall, tiffin centre, Irani café, biryani restaurant, cinema hall, hotel and mall, 3 looks each; pennant, company tower in 3 stages, livery stripes. The film studio, tech park and ₹100 crore projects come later, made like landmarks | about 50 |
 | Services | School, clinic, hospital, college, police, fire, gas power station, substation, lakeside water tank, borewell tank, sewage plant, drain outfall, stadium (4×4, made like a landmark) | 26 |
-| Transport | Metro deck (8), 2 stations, underground entrance, bus stop, depot, rail kit (8) and MMTS station, tram tracks (6), tram stop, tram depot, wire pole, express-bus stop and depot, auto stand, airport (12), 9 vehicles × 4 directions | 93 |
+| Transport | Metro deck (8), 2 stations, underground entrance, bus stop, depot, rail kit (8) and MMTS station, tram tracks (6), tram stop, tram depot, wire pole, express-bus stop and depot, auto stand, airport (12), 10 vehicles × 4 directions, with the scooter in 2 colour sets | 101 |
 | Parks | Lawn, park with fountain, playground, big garden; lake promenade pieces for shore tiles, with lamps, benches and trees but no statues of people (a park from Mohalla tier, chapter 8); wetland park on a lake edge | about 14 |
 | Landmarks | About 12 over the game | 12 |
 | Small heritage pieces (chapter 8) | Secunderabad Clock Tower in its park, Parade Ground, tamarind tree with railing and plaque, the two reservoir dams, immersion pond, boat jetty | 7 |
@@ -204,7 +204,7 @@ Counts are base pictures; lit and shadow passes are made automatically.
   - The Metro is an elevated deck on single pillars down the road's median, with straight, curve and station pieces. Underground lines show on the surface only as 1×1 entrances (a canopy and steps); the underground view is a dark tint with glowing lines drawn in code.
   - MMTS trains run on a rail kit in the ground atlas (straight, curve, junction, level crossing) with a platform station.
   - Trams run on track pieces laid over roads, with stops and optional wire poles.
-  - The 9 vehicles: Metro car, MMTS car, tram, bus, express bus, auto, car, truck and plane. City buses get a made-up livery and your express buses your company's; the auto is modelled from reference photos, since it is a vehicle type, not a brand. Movement is chapter 4.
+  - The 10 vehicles: Metro car, MMTS car, tram, bus, express bus, auto, scooter with a helmeted rider (chapter 4's proposal, accepted in chapter 9), car, truck and plane. City buses get a made-up livery and your express buses your company's; the auto is modelled from reference photos, since it is a vehicle type, not a brand. Movement is chapter 4.
 - **Landmarks** are built from simple shapes. The Charminar: a square block about 20 m a side with one big arch per side, four fluted minarets with small domes, and a clock on each face, on a 2×2 footprint. Claude makes these models with Blender scripts, and you review every picture (decision 2, made on 23 December 2026). No AI image or AI 3D generator is ever used.
 - **Small heritage pieces** (chapter 8's list) are cheap models of 1 to 3 hours each: the Secunderabad Clock Tower in its park, the Parade Ground, the tamarind tree with its railing and plaque, the two reservoir dams, the immersion pond and a boat jetty for the lake promenade. Like landmarks, they are protected and never shown tired.
 - **Construction** for the short build timers: a plot with string lines and bricks; bamboo scaffolding with green shade net; then the building revealed from the bottom up. One set covers every building of a size.
@@ -237,7 +237,7 @@ Each tile gets a "pleasantness" number from 0 to 100 from the simulation (chapte
 
 - **No camera filter.** Day and night use per-sprite multiply tint on both qualities, updated every 250 ms for visible chunks only (a chunk coming into view takes the current tint). Bluish night tints stand in for lower saturation. Phaser's `ColorMatrix.night()` is a "night vision" look, and a camera filter would also darken the glows.
 - **Lit overlays** use NORMAL blending, sit at slot 2 right after their building, and fade with alpha. Additive blending is only for at most 40 lamp glows in the top layer (none on Low), because a change of blend mode starts a new batch.
-- `src/render/daynight.ts`: `dayCurve(t)` returns the tint. `setTimeOfDay(t)` applies it. How long a day of light lasts is still open: chapters 4 and 6 assume one per game month (60 seconds), with night about a third of it. Chapter 9 settles it.
+- `src/render/daynight.ts`: `dayCurve(t)` returns the tint. `setTimeOfDay(t)` applies it. A day of light lasts one game month (60 seconds at ×1), as chapter 9 settles: dawn at payday, night from 10 p.m. to 6 a.m. (about 20 seconds at ×1), and festival months keep chapter 4's long evening.
 - `src/render/weather.ts`: rain, and puddle decals in their own small layer.
 - `src/render/condition.ts`: pleasantness to band. Hysteresis (a band changes only 10 points past the boundary, held for one game month) stops flicker; changes cross-fade over 1 s. Tired = tint `0xE8DED2` plus shared decals, not an extra palette. Lovely props: at most 150 per screen, hidden below zoom 0.45.
 - Construction: `setCrop` reveals the finished sprite bottom-up, tied to the build timer (chapter 1).
@@ -309,7 +309,7 @@ How the controls work is chapter 5.
 | Art pack | 0.75× (96-px tiles) | 0.5× (64-px tiles) |
 | Max zoom | 1.5 | 1.0 |
 | Atlas pages resident | 4 × 2048² + 1 × 1024² shadow page, plus chapter 4's 1024² `movers` page and 256² sky page | 4 × 1024² + 1 × 512², plus a 512² `movers` page and the 256² sky page |
-| GPU texture memory | about 72 MiB | about 18 MiB |
+| GPU texture memory, counting chapter 5's 1024² icon sheet at 4 MiB on both (chapter 9) | about 76 MiB | about 22 MiB |
 | Object sprites on screen (ground not counted) | at most 3,000 | at most 2,000, props hidden |
 | Moving sprites (chapter 4) | at most 150 | at most 50 |
 | Draw calls per frame, at night | at most 25 | at most 15 |
@@ -317,7 +317,7 @@ How the controls work is chapter 5.
 | Frame rate | 60 fps while touching or with movement in the last 3 s, else 30 | 30 cap |
 | Art download | at most 8 MB | at most 3 MB |
 
-- **Page estimate.** At 0.75×, the whole game's art is about 6.6 million pixels of trimmed pictures: about 2 pages packed tightly, 4 when split by group. The slice fits one page. Count GPU memory twice to allow for decoded image copies the browser may keep (about 144 MiB worst case on High). The research cites Safari's warning at 384 MB of canvas memory (not confirmed yet). `?stress` reports pages resident.
+- **Page estimate.** At 0.75×, the whole game's art is about 6.6 million pixels of trimmed pictures: about 2 pages packed tightly, 4 when split by group. The slice fits one page. Count GPU memory twice to allow for decoded image copies the browser may keep (about 152 MiB worst case on High). The research cites Safari's warning at 384 MB of canvas memory (not confirmed yet). `?stress` reports pages resident.
 - **Batching.** The object layer mixes `town`, `civic` and `landmarks`. Staying under 25 calls relies on Phaser batching several textures together, which Phaser's guide says is slow on some mobile devices. `?stress` measures it; the fallback merges groups into fewer pages.
 - **Worst case covered:** zoom 0.45, portrait, a dense city at night: about 1,600 ground and 3,000 object sprites. Below 0.45, props and lit overlays hide, leaving about one sprite per tile. Walkers, road vehicles and bubbles hide below 0.40 instead (chapter 4, because the default zoom on a 360-point phone is exactly 0.45), and Metro and MMTS trains and planes stay at every zoom (at most 17 on High and 7 on Low), so `?stress` also runs at 0.40. If Low fails at 0.3, Low raises its minimum zoom to 0.4.
 - **Ground:** plain images, culled by chunk. TilemapGPULayer can't be used (orthographic maps only). A SpriteGPULayer ground is an experiment in `?stress`, not the plan: it needs all ground on one single-image page, and changing members rewrites its whole buffer, while roads, zones, lake fill and puddles change often.
@@ -340,7 +340,7 @@ Before building the pipeline, Claude hand-sets the Blender camera and renders ab
 - The home once more with light from the left, to compare shadows.
 - A rough Charminar stand-in (plain boxes and four posts) beside level-3 homes, at both heights from style rule 2, so you can pick one.
 
-They load as loose PNGs under step 1's own keys (`grass-0`, `road-5`, `homes`), with their anchors added to the `origins` map; step 1's `bake()` already skips keys that exist. You see `?demo` on your phone, give a quick verdict, and make decision 1. Only then do we build the pipeline.
+They load as loose PNGs under step 1's own keys (`grass-0`, `road-5`, `homes`) in a new `preload()`, only behind `?spike` and `?demo`, so the live game keeps step 1's drawings until the slice ships in chapter 9's step 3. Step 1's `bake()` skips keys that exist, but `flat()` and `tall()` write their own anchor into the `origins` map before that check, so the PNGs' anchors are set after `createTextures()` runs, or those two return early for existing keys (chapter 9). You see `?demo` on your phone, give a quick verdict, and make decision 1. Only then do we build the pipeline.
 
 ### The slice
 
