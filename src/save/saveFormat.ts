@@ -8,8 +8,8 @@ import type { Clock, State } from '../sim/state';
 /** The format this game writes. Bump once per release and add a migration (migrations.ts). */
 export const CURRENT_FORMAT_VERSION = 1;
 
-/** The four tile layers, in a fixed order. */
-export const LAYERS = ['kind', 'level', 'owner', 'flags'] as const;
+/** The five tile layers, in a fixed order. */
+export const LAYERS = ['kind', 'level', 'owner', 'flags', 'height'] as const;
 export type LayerName = (typeof LAYERS)[number];
 
 export interface SavedState {
@@ -68,6 +68,7 @@ export function encodeState(state: State, now: number = Date.now()): SaveRecord 
         level: bytesToBase64(state.level),
         owner: bytesToBase64(state.owner),
         flags: bytesToBase64(state.flags),
+        height: bytesToBase64(state.height),
       },
     },
   };
@@ -86,5 +87,6 @@ export function decodeState(record: SaveRecord): State {
     level: base64ToBytes(s.layers.level),
     owner: base64ToBytes(s.layers.owner),
     flags: base64ToBytes(s.layers.flags),
+    height: base64ToBytes(s.layers.height),
   };
 }

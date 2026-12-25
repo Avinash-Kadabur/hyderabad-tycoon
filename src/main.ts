@@ -7,6 +7,7 @@ import { City } from './sim/city';
 import { Hud } from './ui/hud';
 import { Screens2 } from './ui/screens2';
 import { startPerf } from './debug/perf';
+import { startSimProf } from './debug/simprof';
 import { startSaveProbe } from './debug/saveProbe';
 import { startSoundProbe } from './debug/soundProbe';
 import { perfExtra } from './debug/perf';
@@ -22,6 +23,7 @@ function pixelRatio(): number {
 const flags = new URLSearchParams(window.location.search);
 const hud = new Hud({ engine2: featureFlags.engine2() && !flags.has('stress') && !flags.has('memprobe') });
 if (flags.has('demo')) hud.hideWelcome();
+if (flags.has('simprof')) startSimProf(); // an overlay only: milliseconds the sim takes per tick
 
 /** A positive number from the address, such as ?objects=2000, or undefined when it's missing or not a number. */
 function numberFlag(name: string): number | undefined {

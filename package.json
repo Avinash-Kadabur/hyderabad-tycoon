@@ -13,6 +13,7 @@
     "check:sim": "node scripts/check-sim.mjs",
     "check:licences": "node scripts/check-licences.mjs",
     "check:terms": "node scripts/check-terms.mjs",
+    "smoke": "node scripts/smoke.mjs",
     "check": "npm run typecheck && npm test && npm run check:sim && npm run check:licences && npm run check:terms"
   },
   "dependencies": {
@@ -20,6 +21,7 @@
     "phaser": "4.2.1"
   },
   "devDependencies": {
+    "playwright-core": "1.66.1",
     "typescript": "7.0.2",
     "vite": "8.3.6",
     "vitest": "5.1.0"

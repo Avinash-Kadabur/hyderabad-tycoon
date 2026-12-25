@@ -2,6 +2,7 @@
 import { MAP_SEED, MAP_SIZE, START_MONEY } from '../config';
 import { placeFixedParts } from './corridors';
 import { generateTerrain } from './terrain';
+import { generateHeight } from './water';
 
 /** Tile kind codes, stored in `State.kind`. 0 to 7 are step 1's kinds; 8 and up are the fixed parts. */
 export const KIND = {
@@ -59,6 +60,8 @@ export interface State {
   level: Uint8Array;
   owner: Uint8Array;
   flags: Uint8Array;
+  /** How high the ground is, 0 to 255 (hidden; made once, used from step 11). */
+  height: Uint8Array;
 }
 
 const KIND_BY_NAME: Record<string, KindCode> = {
@@ -104,6 +107,7 @@ export function createState(seed: number = MAP_SEED, size: number = MAP_SIZE): S
     level: new Uint8Array(count),
     owner: new Uint8Array(count),
     flags,
+    height: generateHeight(seed, size),
   };
 }
 
@@ -116,5 +120,6 @@ export function cloneState(state: State): State {
     level: state.level.slice(),
     owner: state.owner.slice(),
     flags: state.flags.slice(),
+    height: state.height.slice(),
   };
 }

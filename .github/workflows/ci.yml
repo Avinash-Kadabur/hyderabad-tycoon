@@ -29,6 +29,8 @@ jobs:
       - run: npm run check:licences
       - run: npm run check:terms
       - run: npm run build
+      # A robot browser plays the built game for about a minute, using the Chrome already on the runner.
+      - run: npm run smoke
       - if: github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v5
         with:

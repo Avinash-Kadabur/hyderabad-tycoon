@@ -3,6 +3,7 @@ import { applyUndo, createCommand, type Preview, type SimEvent, type Tool } from
 import { fingerprint } from '../sim/hash';
 import { createState, type State } from '../sim/state';
 import { tick } from '../sim/tick';
+import { getTickTimer } from './simTiming';
 import { createClock, type Clock, type Speed, type TimeSource } from './clock';
 import { createUndoStack, MAX_UNDO } from './undo';
 
@@ -51,6 +52,8 @@ export function createSimHost(options: SimHostOptions = {}): SimHost {
     const c = state.clock;
     const before = [c.calendarStarted, c.day, c.month, c.year];
     const events: HostEvent[] = [];
+    const timer = ticks > 0 ? getTickTimer() : null;
+    const started = timer ? performance.now() : 0;
     for (let n = 0; n < ticks; n++) {
       const out: SimEvent[] = [];
       tick(state, out);
@@ -58,6 +61,7 @@ export function createSimHost(options: SimHostOptions = {}): SimHost {
       if (out.some((e) => e.t === 'monthStarted')) undoStack.clear();
       events.push(...out);
     }
+    if (timer) timer(performance.now() - started, ticks);
     if ([c.calendarStarted, c.day, c.month, c.year].some((v, i) => v !== before[i])) events.push({ t: 'dateChanged' });
     emit(events);
     return ticks;

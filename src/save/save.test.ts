@@ -8,7 +8,7 @@ import { validateRecord } from './validate';
 import fixture from './fixtures/v1-small.json';
 
 /** The fingerprint of the fixture's city. If this changes, an old save no longer loads the same. */
-const FIXTURE_FINGERPRINT = 1851542580;
+const FIXTURE_FINGERPRINT = 3030796995;
 
 function city(seed = 1591, size = 8) {
   const s = createState(seed, size);

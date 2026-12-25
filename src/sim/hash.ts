@@ -36,7 +36,7 @@ export function fingerprint(state: State): number {
   ]) {
     h = addNumber(h, n);
   }
-  for (const layer of [state.kind, state.level, state.owner, state.flags]) {
+  for (const layer of [state.kind, state.level, state.owner, state.flags, state.height]) {
     h = addNumber(h, layer.length);
     for (let i = 0; i < layer.length; i++) h = addByte(h, layer[i]!);
   }
