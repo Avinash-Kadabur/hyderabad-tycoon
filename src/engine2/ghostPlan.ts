@@ -28,6 +28,8 @@ export interface PlanSummary {
 export class GhostPlan {
   tool: BuildTool | null = null;
   private planned: Point[] = [];
+  /** How many new tiles each stroke added, newest last, so Remove last can take the newest stroke back. */
+  private strokes: number[] = [];
 
   constructor(private readonly city: CityView) {}
 
@@ -51,8 +53,12 @@ export class GhostPlan {
 
   /** Adds a finished stroke to the plan (a new stroke adds to it: one plan, one total, one ✓). */
   add(tool: BuildTool, tiles: readonly Point[]): void {
-    if (this.tool !== tool) this.planned = [];
+    if (this.tool !== tool) {
+      this.planned = [];
+      this.strokes = [];
+    }
     this.tool = tool;
+    const before = this.planned.length;
     const seen = new Set(this.planned.map((p) => p.y * this.city.size + p.x));
     for (const tile of tiles) {
       const key = tile.y * this.city.size + tile.x;
@@ -60,10 +66,26 @@ export class GhostPlan {
       seen.add(key);
       this.planned.push({ x: tile.x, y: tile.y });
     }
+    if (this.planned.length > before) this.strokes.push(this.planned.length - before);
+  }
+
+  /** How many strokes make up the plan. */
+  get strokeCount(): number {
+    return this.strokes.length;
+  }
+
+  /** Takes the newest stroke back out of the plan. Returns false if there was nothing to remove. */
+  removeLast(): boolean {
+    const n = this.strokes.pop();
+    if (n === undefined) return false;
+    this.planned.length -= n;
+    if (this.planned.length === 0) this.tool = null;
+    return true;
   }
 
   clear(): void {
     this.planned = [];
+    this.strokes = [];
     this.tool = null;
   }
 

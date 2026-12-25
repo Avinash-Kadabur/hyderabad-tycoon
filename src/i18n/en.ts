@@ -26,6 +26,7 @@ export const en = {
   'confirm.short': 'City budget short by {price}',
   'confirm.yes': 'Build these',
   'confirm.no': 'Drop this plan',
+  'confirm.removeLast': 'Remove last',
   'confirm.dropped': 'Plan dropped',
   'confirm.pulse': 'Build these first, or tap ✗.',
 

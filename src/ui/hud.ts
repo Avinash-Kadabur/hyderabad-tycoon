@@ -104,6 +104,11 @@ export class Hud {
     this.onToolChange(tool);
   }
 
+  /** Shows which tool is really picked (the scene may refuse a change while a plan waits). */
+  showPicked(tool: Tool): void {
+    this.markPressed(tool);
+  }
+
   setMoney(amount: number): void {
     this.money.textContent = formatRupees(amount);
     if (this.shownMoney !== null && amount !== this.shownMoney) {

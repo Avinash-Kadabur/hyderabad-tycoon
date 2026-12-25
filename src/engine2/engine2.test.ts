@@ -18,6 +18,21 @@ function grassRow(engine: Engine2, n: number, startAt = 2000): { x: number; y: n
 }
 
 describe('engine2', () => {
+  it('Remove last takes the newest stroke out of the plan', () => {
+    const engine = new Engine2();
+    const row = grassRow(engine, 6);
+    engine.addStroke('road', row.slice(0, 3));
+    engine.addStroke('road', row.slice(2)); // overlaps one tile: only 3 new ones
+    expect(engine.plan.strokeCount).toBe(2);
+    expect(engine.plan.tiles).toHaveLength(6);
+    expect(engine.plan.removeLast()).toBe(true);
+    expect(engine.plan.tiles).toHaveLength(3);
+    expect(engine.plan.removeLast()).toBe(true);
+    expect(engine.plan.isEmpty).toBe(true);
+    expect(engine.plan.tool).toBeNull();
+    expect(engine.plan.removeLast()).toBe(false);
+  });
+
   it('builds nothing until the plan is confirmed, then builds it as one undoable step', () => {
     const engine = new Engine2();
     const fp = engine.host.fingerprint();

@@ -11,6 +11,7 @@ import { formatRupees } from '../sim/format';
 export interface ScreenActions {
   confirm(): void;
   cancel(): void;
+  removeLast(): void;
   undo(): void;
 }
 
@@ -22,10 +23,11 @@ export class Screens2 {
   private readonly budget = document.getElementById('money');
   private readonly date: HTMLElement;
   private readonly pause: HTMLButtonElement;
-  private readonly speedButtons = new Map<Speed, HTMLButtonElement>();
+  private readonly speedButton: HTMLButtonElement;
   private readonly bar: HTMLElement;
   private readonly barText: HTMLElement;
   private readonly yes: HTMLButtonElement;
+  private readonly removeButton: HTMLButtonElement;
   private readonly undoButton: HTMLButtonElement;
   private readonly undoCount: HTMLElement;
   /** The speed to go back to when pause is tapped again. */
@@ -45,12 +47,10 @@ export class Screens2 {
     row.id = 'clockbar';
     this.date = div('pill date');
     this.pause = button('⏸', t('speed.pause'), () => this.togglePause());
-    row.append(this.date, this.pause);
-    for (const speed of SPEEDS) {
-      const b = button(`×${speed}`, t('speed.set', { n: speed }), () => this.setSpeed(speed));
-      this.speedButtons.set(speed, b);
-      row.append(b);
-    }
+    // One button cycles ×1, ×2, ×3 (chapter 5); the keys 0 to 3 still pick a speed directly.
+    this.speedButton = button('×1', t('speed.set', { n: 1 }), () => this.cycleSpeed());
+    this.speedButton.classList.add('speed');
+    row.append(this.date, this.pause, this.speedButton);
     document.body.append(row);
 
     // The confirm bar: ✗ on the left, the price in the middle, ✓ on the right.
@@ -63,7 +63,10 @@ export class Screens2 {
     this.barText.setAttribute('aria-live', 'polite');
     this.yes = button('✓', t('confirm.yes'), () => this.actions?.confirm());
     this.yes.classList.add('yes');
-    this.bar.append(no, this.barText, this.yes);
+    this.removeButton = button('↶', t('confirm.removeLast'), () => this.actions?.removeLast());
+    this.removeButton.classList.add('remove');
+    this.removeButton.textContent = `↶ ${t('confirm.removeLast')}`;
+    this.bar.append(no, this.barText, this.yes, this.removeButton);
     document.body.append(this.bar);
 
     // Undo, bottom-left, with the number of steps it can undo.
@@ -108,6 +111,7 @@ export class Screens2 {
   showPlan(summary: PlanSummary | null): void {
     this.bar.classList.toggle('show', summary !== null);
     if (!summary) return;
+    this.removeButton.hidden = this.engine.plan.strokeCount < 2;
     const price = formatRupees(summary.total);
     let words = summary.count === 1 ? t('confirm.one', { price }) : t('confirm.many', { count: summary.count, price });
     if (summary.count === 0) words = summary.reason ?? t('confirm.dropped');
@@ -136,7 +140,15 @@ export class Screens2 {
   private showSpeed(): void {
     const speed = this.engine.host.getSpeed();
     this.pause.setAttribute('aria-pressed', String(speed === 0));
-    for (const [s, b] of this.speedButtons) b.setAttribute('aria-pressed', String(s === speed));
+    const shown = speed > 0 ? speed : this.resumeSpeed;
+    this.speedButton.textContent = `×${shown}`;
+    this.speedButton.setAttribute('aria-label', t('speed.set', { n: shown }));
+    this.speedButton.title = t('speed.set', { n: shown });
+  }
+
+  private cycleSpeed(): void {
+    const current = this.engine.host.getSpeed() === 0 ? this.resumeSpeed : (this.engine.host.getSpeed() as Speed);
+    this.setSpeed(SPEEDS[(SPEEDS.indexOf(current) + 1) % SPEEDS.length]);
   }
 
   private setSpeed(speed: Speed): void {

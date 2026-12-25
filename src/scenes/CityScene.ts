@@ -99,6 +99,7 @@ export class CityScene extends Phaser.Scene {
       this.e2.screens.bind({
         confirm: () => this.confirmPlan(),
         cancel: () => this.dropPlan(),
+        removeLast: () => this.removeLastStroke(),
         undo: () => this.undoLast(),
       });
     }
@@ -122,8 +123,13 @@ export class CityScene extends Phaser.Scene {
   }
 
   private setTool(tool: Tool): void {
-    // A waiting plan never vanishes without a word.
-    if (this.e2 && !this.e2.engine.plan.isEmpty && tool !== this.e2.engine.plan.tool) this.dropPlan();
+    // A waiting plan never vanishes without a word: the bar pulses until the player taps ✓ or ✗. Look mode is always allowed.
+    if (this.e2 && !this.e2.engine.plan.isEmpty && tool !== 'pan' && tool !== this.e2.engine.plan.tool) {
+      this.hud.showPicked(this.tool);
+      this.e2.screens.pulseBar();
+      this.hud.toast(t('confirm.pulse'));
+      return;
+    }
     this.tool = tool;
     this.cursor.setVisible(false);
   }
@@ -574,6 +580,14 @@ export class CityScene extends Phaser.Scene {
     this.ghostDirty = true;
     this.updateBar();
     this.e2.screens.showUndo();
+  }
+
+  /** Remove last: takes the newest stroke out of the waiting plan. */
+  private removeLastStroke(): void {
+    if (!this.e2) return;
+    this.e2.engine.plan.removeLast();
+    this.ghostDirty = true;
+    this.updateBar();
   }
 
   /** ✗: drops the plan. */
