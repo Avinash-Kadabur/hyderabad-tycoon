@@ -568,3 +568,31 @@ body.engine2 #toast {
     display: none;
   }
 }
+
+/* No WebGL: only the friendly card shows. */
+body.cant-run #topbar,
+body.cant-run #clockbar,
+body.cant-run #toolbar,
+body.cant-run #toast,
+body.cant-run #welcome {
+  display: none;
+}
+
+/* Engine 2's six tools share the bar's width, so they fit a 360 px phone with no sideways scrolling. */
+@media (max-width: 480px) {
+  body.engine2 #toolbar {
+    gap: 2px;
+    padding: 6px;
+    max-width: calc(100vw - 8px);
+    overflow-x: hidden;
+  }
+  body.engine2 .tool {
+    flex: 1 1 0;
+    min-width: 44px;
+    width: auto;
+    padding: 6px 0 5px;
+  }
+  body.engine2 .tool .label {
+    font-size: 10.5px;
+  }
+}

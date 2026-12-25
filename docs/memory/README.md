@@ -35,8 +35,8 @@ Last updated: 24 December 2026.
   WebGL), and `?engine=2` plays step 1's game on it with ✓ to build, Remove last, undo, the money and date pills,
   pause and speed, and look mode (add `&save` to keep the city). `?simprof`, the hidden height map and a CI smoke
   test (a robot plays a minute) are in. The default game is unchanged until the owner has played `?engine=2` on
-  both phones; then it becomes the default as 0.2.0. Small gaps: the toolbar still scrolls sideways at 360 px;
-  the city name is hidden in engine 2; chapter 7's "can't run" card for browsers without WebGL comes later.
+  both phones; then it becomes the default as 0.2.0. Browsers without WebGL get a friendly
+  "can't run" card. Small gap: the city name is hidden in engine 2, as chapter 5's top bar has no place for it.
 - New to game development: explain things simply, plain picture first, and give at most two decisions at a
   time, each with a recommended default.
 - Free tools and free assets only; ask before anything paid.

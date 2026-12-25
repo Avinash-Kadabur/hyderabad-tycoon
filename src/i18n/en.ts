@@ -59,6 +59,10 @@ export const en = {
   'save.loaded': 'Welcome back! Your city is here.',
   'save.tooNew': 'That save is from a newer game, so it was left alone and nothing will be saved.',
   'save.broken': "Saving isn't available here, so this city won't be kept.",
+
+  'device.noWebglTitle': 'Oh no!',
+  'device.noWebglText': "This browser can't run the game.",
+  'device.noWebglHint': 'Try Chrome or Safari, and Hyderabad will be waiting for you!',
 } as const;
 
 export type TKey = keyof typeof en;

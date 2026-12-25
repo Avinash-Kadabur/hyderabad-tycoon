@@ -3,6 +3,7 @@ import { CityScene } from './scenes/CityScene';
 import { flags as featureFlags } from './data/flags';
 import { createEngine2 } from './engine2/saving';
 import { t } from './i18n/en';
+import { hasWebGL, showCantRunCard } from './platform/device';
 import { City } from './sim/city';
 import { Hud } from './ui/hud';
 import { Screens2 } from './ui/screens2';
@@ -81,7 +82,10 @@ function startGame(scene: Phaser.Scene): void {
   window.addEventListener('resize', fitToWindow);
 }
 
-if (featureFlags.engine2() && !testScene) {
+const canRun = hasWebGL();
+if (!canRun) {
+  showCantRunCard(); // Phaser.WEBGL would throw here, so the game never starts
+} else if (featureFlags.engine2() && !testScene) {
   // The step 2 engine (?engine=2): the same scene, driven by SimHost. Loads a saved city first when ?save is on too.
   void createEngine2(featureFlags.saving()).then(({ engine, notice }) => {
     const screens = new Screens2(engine);
