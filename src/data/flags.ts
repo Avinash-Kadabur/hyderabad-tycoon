@@ -42,7 +42,16 @@ export function isSavingEnabled(env: FlagEnv = browserEnv()): boolean {
   }
 }
 
+/**
+ * The step 2 engine (State, commands, SimHost, ✓ to build, undo, the new pills) is on only with `?engine=2`.
+ * Without it the game is exactly step 1's.
+ */
+export function isEngine2Enabled(env: FlagEnv = browserEnv()): boolean {
+  return /[?&]engine=2(?:&|$)/.test(env.search);
+}
+
 /** All flags in one place, so the rest of the game asks `flags.saving()` and never reads the address itself. */
 export const flags = {
   saving: (env?: FlagEnv): boolean => isSavingEnabled(env),
+  engine2: (env?: FlagEnv): boolean => isEngine2Enabled(env),
 };

@@ -15,7 +15,17 @@ interface ToolInfo {
   swatch?: number;
 }
 
-const TOOLS: ToolInfo[] = [
+/** With the step 2 engine, the Move tool becomes Look mode, and the number keys are for speeds, so tools use letters. */
+const ENGINE2_TOOLS: Partial<Record<Tool, Pick<ToolInfo, 'icon' | 'labelKey' | 'key'>>> = {
+  pan: { icon: '👀', labelKey: 'tool.look', key: 'l' },
+  road: { icon: '🛣️', labelKey: 'tool.road', key: 'r' },
+  homes: { icon: '🏠', labelKey: 'tool.homes', key: 'h' },
+  shops: { icon: '🛍️', labelKey: 'tool.shops', key: 's' },
+  offices: { icon: '💻', labelKey: 'tool.offices', key: 'o' },
+  bulldoze: { icon: '🚜', labelKey: 'tool.bulldoze', key: 'x' },
+};
+
+const STEP1_TOOLS: ToolInfo[] = [
   { tool: 'pan', icon: '✋', labelKey: 'tool.move', key: '1' },
   { tool: 'road', icon: '🛣️', labelKey: 'tool.road', key: '2', cost: COSTS.road },
   { tool: 'homes', icon: '🏠', labelKey: 'tool.homes', key: '3', cost: COSTS.zone, swatch: COLORS.homes },
@@ -23,6 +33,9 @@ const TOOLS: ToolInfo[] = [
   { tool: 'offices', icon: '💻', labelKey: 'tool.offices', key: '5', cost: COSTS.zone, swatch: COLORS.offices },
   { tool: 'bulldoze', icon: '🚜', labelKey: 'tool.bulldoze', key: '6', cost: COSTS.bulldoze },
 ];
+
+const TOOLS_FOR = (engine2: boolean): ToolInfo[] =>
+  engine2 ? STEP1_TOOLS.map((info) => ({ ...info, ...ENGINE2_TOOLS[info.tool] })) : STEP1_TOOLS;
 
 /** The HTML around the map: money, the toolbar, little messages and the welcome card. */
 export class Hud {
@@ -35,7 +48,8 @@ export class Hud {
   private toastTimer = 0;
   private shownMoney: number | null = null;
 
-  constructor() {
+  constructor(options: { engine2?: boolean } = {}) {
+    const TOOLS = TOOLS_FOR(options.engine2 === true);
     const toolbar = byId('toolbar');
     for (const info of TOOLS) {
       const button = document.createElement('button');
@@ -61,7 +75,7 @@ export class Hud {
 
     document.addEventListener('keydown', (event) => {
       if (event.ctrlKey || event.metaKey || event.altKey) return;
-      const match = TOOLS.find((info) => info.key === event.key);
+      const match = TOOLS.find((info) => info.key === event.key || info.key === event.key.toLowerCase());
       if (match) this.selectTool(match.tool);
       else if (event.key === 'Escape') this.selectTool('pan');
     });

@@ -2,10 +2,14 @@ import Phaser from 'phaser';
 import { sfx } from '../audio/sfx';
 import { ART_SCALE, COLORS, MAX_ZOOM, MIN_ZOOM } from '../config';
 import { mapCorners, tileLine, tileToWorld, worldToTile, type Point } from '../render/iso';
-import { createTextures, textureOriginY, tileTexture } from '../render/textures';
-import type { City, Tool } from '../sim/city';
+import { createFixedTextures, createTextures, textureOriginY, tileTexture } from '../render/textures';
+import type { CityView } from '../engine2/cityView';
+import type { Engine2 } from '../engine2/engine2';
+import { t } from '../i18n/en';
+import type { Tool } from '../sim/city';
 import { formatRupees } from '../sim/format';
 import type { Hud } from '../ui/hud';
+import type { Screens2 } from '../ui/screens2';
 
 /** How far (in CSS pixels) a finger has to move before a tap turns into a drag. */
 const DRAG_THRESHOLD = 10;
@@ -24,6 +28,14 @@ interface PaintStroke {
   built: number;
   /** Only one "you can't do that" message per stroke. */
   warned: boolean;
+  /** Step 2 engine only: the tiles this stroke has drawn so far (a ghost, until ✓). */
+  tiles: Point[];
+}
+
+/** The step 2 engine and its screens. Only given to the scene with ?engine=2. */
+export interface Engine2Parts {
+  engine: Engine2;
+  screens: Screens2;
 }
 
 type Gesture =
@@ -40,8 +52,13 @@ interface Cloud {
 }
 
 export class CityScene extends Phaser.Scene {
-  private readonly city: City;
+  private readonly city: CityView;
   private readonly hud: Hud;
+  /** Set only with ?engine=2. Every new path below checks it, so without it the scene is step 1's. */
+  private readonly e2: Engine2Parts | undefined;
+  private readonly ghostSprites: Phaser.GameObjects.Image[] = [];
+  private ghostDirty = false;
+  private liveStroke: Point[] = [];
   private tool: Tool = 'pan';
   private gesture: Gesture = { kind: 'none' };
   private readonly tiles: Phaser.GameObjects.Image[] = [];
@@ -53,14 +70,16 @@ export class CityScene extends Phaser.Scene {
   private bounds = { left: 0, right: 0, top: 0, bottom: 0 };
   private lastSoundAt = 0;
 
-  constructor(city: City, hud: Hud) {
+  constructor(city: CityView, hud: Hud, e2?: Engine2Parts) {
     super('city');
     this.city = city;
     this.hud = hud;
+    this.e2 = e2;
   }
 
   create(): void {
     createTextures(this);
+    if (this.e2) createFixedTextures(this);
     this.drawIsland();
     this.createTiles();
     this.createClouds();
@@ -76,10 +95,22 @@ export class CityScene extends Phaser.Scene {
     this.hud.onToolChange = (tool) => this.setTool(tool);
     this.hud.setMoney(this.city.money);
 
+    if (this.e2) {
+      this.e2.screens.bind({
+        confirm: () => this.confirmPlan(),
+        cancel: () => this.dropPlan(),
+        undo: () => this.undoLast(),
+      });
+    }
+
     if (new URLSearchParams(window.location.search).has('demo')) this.buildDemo();
   }
 
   update(_time: number, delta: number): void {
+    if (this.e2) {
+      this.e2.engine.host.update(); // the sim's ticks run here, at the speed the player chose
+      if (this.ghostDirty) this.drawGhost();
+    }
     // Clouds drift slowly east, and fade away when you zoom in close.
     const fade = Phaser.Math.Clamp((1.4 - this.userZoom) / 0.6, 0, 1);
     for (const c of this.clouds) {
@@ -91,6 +122,8 @@ export class CityScene extends Phaser.Scene {
   }
 
   private setTool(tool: Tool): void {
+    // A waiting plan never vanishes without a word.
+    if (this.e2 && !this.e2.engine.plan.isEmpty && tool !== this.e2.engine.plan.tool) this.dropPlan();
     this.tool = tool;
     this.cursor.setVisible(false);
   }
@@ -269,6 +302,7 @@ export class CityScene extends Phaser.Scene {
         spent: 0,
         built: 0,
         warned: false,
+        tiles: [],
       };
     }
     this.cursor.setVisible(false);
@@ -361,6 +395,13 @@ export class CityScene extends Phaser.Scene {
   private build(stroke: PaintStroke, tile: Point): void {
     const tool = this.tool;
     if (tool === 'pan') return;
+    if (this.e2) {
+      // With the step 2 engine a stroke only draws a ghost; nothing is built until ✓.
+      stroke.tiles.push(tile);
+      this.liveStroke = stroke.tiles;
+      this.ghostDirty = true;
+      return;
+    }
     const attempt = this.city.apply(tool, tile.x, tile.y);
     if (attempt.ok) {
       stroke.spent += attempt.cost;
@@ -378,6 +419,14 @@ export class CityScene extends Phaser.Scene {
   }
 
   private finishStroke(stroke: PaintStroke): void {
+    if (this.e2) {
+      // The stroke (or a second finger arriving) freezes it as part of the ghost.
+      if (this.tool !== 'pan' && stroke.tiles.length > 0) this.e2.engine.addStroke(this.tool, stroke.tiles);
+      this.liveStroke = [];
+      this.ghostDirty = true;
+      this.updateBar();
+      return;
+    }
     if (!stroke.lastBuilt || stroke.spent === 0) return;
     this.floatText(stroke.lastBuilt, `-${formatRupees(stroke.spent)}`);
     sfx.coin();
@@ -459,6 +508,97 @@ export class CityScene extends Phaser.Scene {
     });
   }
 
+  // ---- the step 2 engine: ghost, ✓ / ✗ and undo ----
+
+  private updateBar(): void {
+    if (!this.e2) return;
+    const { plan } = this.e2.engine;
+    this.e2.screens.showPlan(plan.isEmpty ? null : plan.summary());
+  }
+
+  /** Draws the plan, plus the stroke still being drawn, as see-through tiles (red where the tool can't go). */
+  private drawGhost(): void {
+    this.ghostDirty = false;
+    if (!this.e2) return;
+    const { plan } = this.e2.engine;
+    const tool = this.tool === 'pan' ? plan.tool : this.tool;
+    const tiles = tool ? plan.evaluate(tool, dedupe([...plan.tiles, ...this.liveStroke], this.city.size)) : [];
+    const roads = new Set(tiles.filter((tile) => tile.ok).map((tile) => tile.y * this.city.size + tile.x));
+    const near = (x: number, y: number) => (this.city.inBounds(x, y) && roads.has(y * this.city.size + x) ? 1 : 0);
+
+    tiles.forEach((tile, n) => {
+      let sprite = this.ghostSprites[n];
+      if (!sprite) {
+        sprite = this.add.image(0, 0, 'cursor');
+        this.ghostSprites.push(sprite);
+      }
+      let key: string = 'cursor-bad';
+      if (tile.ok) {
+        if (tool === 'road') {
+          // Joins up with neighbouring road tiles, built or planned.
+          const mask =
+            this.city.neighbourMask(tile.x, tile.y, (k) => k === 'road') |
+            (near(tile.x, tile.y - 1) ? 1 : 0) |
+            (near(tile.x + 1, tile.y) ? 2 : 0) |
+            (near(tile.x, tile.y + 1) ? 4 : 0) |
+            (near(tile.x - 1, tile.y) ? 8 : 0);
+          key = `road-${mask}`;
+        } else {
+          key = tool === 'bulldoze' ? 'grass-0' : (tool ?? 'cursor');
+        }
+      }
+      const p = tileToWorld(tile.x, tile.y);
+      sprite
+        .setTexture(key)
+        .setOrigin(0.5, textureOriginY(key))
+        .setPosition(p.x, p.y)
+        .setDepth(tile.x + tile.y + 0.4)
+        .setAlpha(tile.ok ? 0.6 : tile.reason === null ? 0 : 0.9)
+        .setTint(tile.ok && tool === 'bulldoze' ? 0xffd0c0 : 0xffffff)
+        .setVisible(true);
+    });
+    for (let n = tiles.length; n < this.ghostSprites.length; n++) this.ghostSprites[n].setVisible(false);
+  }
+
+  /** ✓: builds the whole plan as one step, with step 1's pops, puffs and sounds. */
+  private confirmPlan(): void {
+    if (!this.e2) return;
+    const done = this.e2.engine.confirmPlan();
+    if (!done) {
+      this.updateBar();
+      return;
+    }
+    done.built.slice(0, 30).forEach((tile, n) => (done.tool === 'bulldoze' ? this.puff(tile) : this.sparkle(tile, n + 1)));
+    this.floatText(done.built[done.built.length - 1], `-${formatRupees(done.spent)}`);
+    sfx.coin();
+    this.ghostDirty = true;
+    this.updateBar();
+    this.e2.screens.showUndo();
+  }
+
+  /** ✗: drops the plan. */
+  private dropPlan(): void {
+    if (!this.e2) return;
+    this.e2.engine.plan.clear();
+    this.liveStroke = [];
+    this.ghostDirty = true;
+    this.updateBar();
+    this.hud.toast(t('confirm.dropped'));
+  }
+
+  private undoLast(): void {
+    if (!this.e2) return;
+    const undone = this.e2.engine.undo();
+    this.e2.screens.showUndo();
+    if (!undone) {
+      this.hud.toast(t('undo.nothing'));
+      return;
+    }
+    this.hud.toast(t('undo.done', { count: undone.tiles, price: formatRupees(undone.refund) }));
+    sfx.poof();
+    this.hud.setMoney(this.city.money);
+  }
+
   /** Plays a sound unless one just played, so fast drags don't turn into noise. */
   private playThrottled(play: () => void): void {
     if (this.time.now - this.lastSoundAt < 45) return;
@@ -478,6 +618,11 @@ export class CityScene extends Phaser.Scene {
       this.city.apply('homes', c + 6 + i, c + 3);
     }
   }
+}
+
+function dedupe(tiles: Point[], size: number): Point[] {
+  const seen = new Set<number>();
+  return tiles.filter((tile) => !seen.has(tile.y * size + tile.x) && seen.add(tile.y * size + tile.x));
 }
 
 function distance(a: Point, b: Point): number {

@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { COLORS, TILE_H, TILE_TALL, TILE_W } from '../config';
-import { DIR, type City } from '../sim/city';
+import type { CityView } from '../engine2/cityView';
+import { DIR } from '../sim/city';
 import { createRng } from '../sim/rng';
 
 type G = Phaser.GameObjects.Graphics;
@@ -28,7 +29,7 @@ export function textureOriginY(key: string): number {
 }
 
 /** The texture to show for tile (x, y), picked from what's there and what's next to it. */
-export function tileTexture(city: City, x: number, y: number): string {
+export function tileTexture(city: CityView, x: number, y: number): string {
   const kind = city.get(x, y);
   switch (kind) {
     case undefined:
@@ -71,6 +72,13 @@ export function createTextures(scene: Phaser.Scene): void {
     g.fillCircle(16, 16, 15);
   });
   bake(scene, 'cloud', 240, 120, drawCloud);
+}
+
+/** The map's fixed parts (the step 2 engine's highway, substation and rail corridor), drawn the same code-drawn way. */
+export function createFixedTextures(scene: Phaser.Scene): void {
+  flat(scene, 'highway', drawHighway);
+  flat(scene, 'rail', drawRail);
+  tall(scene, 'substation', drawSubstation);
 }
 
 // ---- baking ----
@@ -297,6 +305,52 @@ function drawOffice(g: G, x: number, y: number, detail: number): void {
   for (let row = 0; row < 3; row++) {
     for (let col = 0; col < 2; col++) g.fillRect(x - 5 + col * 6, y - 12 + row * 6, 4, 3);
   }
+}
+
+// ---- the map's fixed parts ----
+
+/** A wide road running north to south, with a dashed middle line. */
+function drawHighway(g: G, cy: number): void {
+  ground(g, cy, COLORS.grass[0]);
+  patch(g, cy, -0.42, 0.42, -0.5, 0.5, COLORS.roadEdge, 1, GROW);
+  patch(g, cy, -0.36, 0.36, -0.5, 0.5, shade(COLORS.road, 0.85), 1, GROW);
+  g.lineStyle(3, COLORS.roadLine, 0.95);
+  line(g, cy, 0, -0.35, 0, -0.15);
+  line(g, cy, 0, 0.15, 0, 0.35);
+}
+
+/** Two steel rails on sleepers and a bed of stones, running west to east. */
+function drawRail(g: G, cy: number): void {
+  ground(g, cy, COLORS.grass[0]);
+  patch(g, cy, -0.5, 0.5, -0.22, 0.22, COLORS.rockDark, 1, GROW);
+  g.lineStyle(5, COLORS.trunk, 1);
+  for (let i = 0; i < 5; i++) line(g, cy, -0.4 + i * 0.2, -0.17, -0.4 + i * 0.2, 0.17);
+  g.lineStyle(3, 0xf4f4f8, 1);
+  line(g, cy, -0.55, -0.08, 0.55, -0.08);
+  line(g, cy, -0.55, 0.08, 0.55, 0.08);
+}
+
+/** A little fenced yard with two power boxes and a pylon. */
+function drawSubstation(g: G, cy: number): void {
+  ground(g, cy, COLORS.grass[0]);
+  patch(g, cy, -0.4, 0.4, -0.4, 0.4, COLORS.roadEdge, 0.95);
+  g.lineStyle(3, COLORS.rockDark, 1);
+  g.strokePoints([at(cy, -0.4, -0.4), at(cy, 0.4, -0.4), at(cy, 0.4, 0.4), at(cy, -0.4, 0.4)], true, true);
+  const box = (u: number, v: number, color: number) => {
+    const p = at(cy, u, v);
+    g.fillStyle(shade(color, 0.8), 1);
+    g.fillRoundedRect(p.x - 13, p.y - 18, 26, 22, 5);
+    g.fillStyle(color, 1);
+    g.fillRoundedRect(p.x - 13, p.y - 24, 26, 20, 5);
+  };
+  box(-0.15, 0.1, 0xffe08a);
+  box(0.18, -0.12, 0xffc9d6);
+  const pylon = at(cy, 0.05, 0.28);
+  g.lineStyle(4, 0x8b8fa8, 1);
+  g.lineBetween(pylon.x - 12, pylon.y, pylon.x, pylon.y - 54);
+  g.lineBetween(pylon.x + 12, pylon.y, pylon.x, pylon.y - 54);
+  g.lineBetween(pylon.x - 14, pylon.y - 38, pylon.x + 14, pylon.y - 38);
+  g.lineBetween(pylon.x - 9, pylon.y - 24, pylon.x + 9, pylon.y - 24);
 }
 
 // ---- effects ----

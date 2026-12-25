@@ -30,6 +30,12 @@ Last updated: 24 December 2026.
   iPhone's 2× run), `?saveprobe` and `?soundprobe`. The game itself still looks like step 1. Still to do in step
   0: the Blender pictures (the art test and the three art-risk pictures), the picture pipeline test, and the exit
   tests on the two test phones, recorded in [../perf.md](../perf.md).
+- **Step 2 has started (25 December 2026).** The new engine is built and tested underneath the game (the rules
+  core in `src/sim`, the clock and undo in `src/host`, saving in `src/save`), and `?engine=2` plays step 1's game
+  on it with ✓ to build, undo, the money and date pills, speeds and look mode (add `&save` to keep the city). The
+  default game is unchanged until the owner has played `?engine=2` on both phones. Known gaps: the top bar is
+  crowded on a 360-pixel-wide phone (the city budget pill is cut off); no "Remove last" button; Redo waits for
+  step 5; the smoke test, `?simprof` and the hidden height map aren't built yet.
 
 ## Next steps
 
@@ -37,9 +43,11 @@ Last updated: 24 December 2026.
    chapter 9's order. Step 0 is an art and phone test that decides the look, now with the early art-risk test (one auto, one walking person and a
    quick Charminar). The owner's part: buy the cheap Android test phone, borrow an older iPhone, and pick the look
    and the landmark height from the test pictures.
-2. **Before each step,** check again any of its facts still marked "Still not confirmed" (17 across the
+2. **Finish step 2:** play `?engine=2` on both phones, fix the crowded top bar at 360 px, add the smoke test,
+   `?simprof` and the hidden height map, then make the new engine the default as version 0.2.0.
+3. **Before each step,** check again any of its facts still marked "Still not confirmed" (17 across the
    chapters).
-3. **Optional:** fact-check the 24 game notes (see [plan/README.md](plan/README.md)).
+4. **Optional:** fact-check the 24 game notes (see [plan/README.md](plan/README.md)).
 
 ## Starting on a new computer
 

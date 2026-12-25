@@ -1,7 +1,11 @@
 import Phaser from 'phaser';
 import { CityScene } from './scenes/CityScene';
+import { flags as featureFlags } from './data/flags';
+import { createEngine2 } from './engine2/saving';
+import { t } from './i18n/en';
 import { City } from './sim/city';
 import { Hud } from './ui/hud';
+import { Screens2 } from './ui/screens2';
 import { startPerf } from './debug/perf';
 import { startSaveProbe } from './debug/saveProbe';
 import { startSoundProbe } from './debug/soundProbe';
@@ -15,9 +19,8 @@ function pixelRatio(): number {
   return Math.min(window.devicePixelRatio || 1, 2);
 }
 
-const city = City.create();
-const hud = new Hud();
 const flags = new URLSearchParams(window.location.search);
+const hud = new Hud({ engine2: featureFlags.engine2() && !flags.has('stress') && !flags.has('memprobe') });
 if (flags.has('demo')) hud.hideWelcome();
 
 /** A positive number from the address, such as ?objects=2000, or undefined when it's missing or not a number. */
@@ -42,36 +45,50 @@ if (testScene) {
   document.body.classList.add('test-page');
 }
 
-const ratio = pixelRatio();
-const game = new Phaser.Game({
-  type: Phaser.AUTO,
-  parent: 'game',
-  transparent: true,
-  disableContextMenu: true,
-  input: { activePointers: 2 }, // two fingers, for pinch-zoom
-  scale: {
-    mode: Phaser.Scale.ScaleModes.NONE,
-    width: Math.round(window.innerWidth * ratio),
-    height: Math.round(window.innerHeight * ratio),
-    zoom: 1 / ratio,
-  },
-  scene: testScene ?? new CityScene(city, hud),
-});
+/** Starts Phaser with the given scene, then the test pages and the resize handling. */
+function startGame(scene: Phaser.Scene): void {
+  const ratio = pixelRatio();
+  const game = new Phaser.Game({
+    type: Phaser.AUTO,
+    parent: 'game',
+    transparent: true,
+    disableContextMenu: true,
+    input: { activePointers: 2 }, // two fingers, for pinch-zoom
+    scale: {
+      mode: Phaser.Scale.ScaleModes.NONE,
+      width: Math.round(window.innerWidth * ratio),
+      height: Math.round(window.innerHeight * ratio),
+      zoom: 1 / ratio,
+    },
+    scene,
+  });
 
-// Step 0's test pages. Each is off unless its flag is in the address. ?quality=low|high is read inside ?perf.
-if (flags.has('perf')) {
-  startPerf(game);
-  if (testScene) perfExtra(() => testScene.stats());
-}
-if (flags.has('saveprobe')) void startSaveProbe();
-if (flags.has('soundprobe')) startSoundProbe();
+  // Step 0's test pages. Each is off unless its flag is in the address. ?quality=low|high is read inside ?perf.
+  if (flags.has('perf')) {
+    startPerf(game);
+    if (testScene) perfExtra(() => testScene.stats());
+  }
+  if (flags.has('saveprobe')) void startSaveProbe();
+  if (flags.has('soundprobe')) startSoundProbe();
 
-function fitToWindow(): void {
-  const r = pixelRatio();
-  game.scale.setZoom(1 / r);
-  game.scale.resize(Math.round(window.innerWidth * r), Math.round(window.innerHeight * r));
+  function fitToWindow(): void {
+    const r = pixelRatio();
+    game.scale.setZoom(1 / r);
+    game.scale.resize(Math.round(window.innerWidth * r), Math.round(window.innerHeight * r));
+  }
+  window.addEventListener('resize', fitToWindow);
 }
-window.addEventListener('resize', fitToWindow);
+
+if (featureFlags.engine2() && !testScene) {
+  // The step 2 engine (?engine=2): the same scene, driven by SimHost. Loads a saved city first when ?save is on too.
+  void createEngine2(featureFlags.saving()).then(({ engine, notice }) => {
+    const screens = new Screens2(engine);
+    startGame(new CityScene(engine.city, hud, { engine, screens }));
+    if (notice) hud.toast(t(notice));
+  });
+} else {
+  startGame(testScene ?? new CityScene(City.create(), hud));
+}
 
 // Stop iPhone Safari from zooming the whole page when you pinch the map.
 document.addEventListener('gesturestart', (event) => event.preventDefault());

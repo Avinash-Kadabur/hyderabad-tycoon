@@ -331,3 +331,151 @@ body.test-page #toolbar,
 body.test-page #toast {
   display: none;
 }
+
+/* ---- step 2 engine (?engine=2): only the new screens use these ---- */
+
+.money.gold {
+  color: #8a5a00;
+  background: #fff4cf;
+}
+
+#clockbar {
+  position: fixed;
+  top: calc(env(safe-area-inset-top) + 58px);
+  left: calc(env(safe-area-inset-left) + 12px);
+  right: calc(env(safe-area-inset-right) + 12px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.pill.date {
+  font-size: 16px;
+}
+
+.round {
+  pointer-events: auto;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 4px 10px;
+  border: 2px solid var(--card-border);
+  border-radius: 999px;
+  background: var(--card);
+  font-size: 18px;
+  font-weight: 800;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.round:active {
+  transform: scale(0.94);
+}
+
+.round[aria-pressed='true'] {
+  background: #fff1e0;
+  border-color: var(--accent);
+}
+
+.round:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+#undo {
+  position: fixed;
+  left: calc(env(safe-area-inset-left) + 12px);
+  bottom: calc(env(safe-area-inset-bottom) + 118px);
+  width: 56px;
+  height: 56px;
+  font-size: 24px;
+  line-height: 1;
+}
+
+#undo .count {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  min-width: 22px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 13px;
+  line-height: 22px;
+}
+
+#undo.empty {
+  opacity: 0.5;
+}
+
+#confirmbar {
+  position: fixed;
+  left: 50%;
+  bottom: calc(env(safe-area-inset-bottom) + 118px);
+  transform: translate(-50%, 12px);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: min(420px, calc(100vw - 88px));
+  margin-left: 36px;
+  padding: 6px;
+  background: var(--card);
+  border: 2px solid var(--card-border);
+  border-radius: 999px;
+  box-shadow: var(--shadow);
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity 0.18s ease,
+    transform 0.18s ease;
+}
+
+#confirmbar.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+  pointer-events: auto;
+}
+
+#confirmbar .words {
+  flex: 1;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+#confirmbar .words.red {
+  color: #c0392b;
+}
+
+#confirmbar .round {
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  font-size: 24px;
+  flex: 0 0 auto;
+}
+
+#confirmbar .yes {
+  background: #8fd694;
+  border-color: #5fb866;
+  color: #fff;
+}
+
+#confirmbar.pulse {
+  animation: wobble 0.4s ease-out 2;
+}
+
+@keyframes wobble {
+  35% {
+    transform: translate(-50%, 0) scale(1.06);
+  }
+}
+
+/* The toast moves up so it never sits on the confirm bar. */
+body.engine2 #toast {
+  bottom: calc(env(safe-area-inset-bottom) + 184px);
+}
