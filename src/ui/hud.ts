@@ -1,12 +1,13 @@
 import { isMuted, setMuted, sfx } from '../audio/sfx';
 import { COLORS } from '../config';
+import { t, type TKey } from '../i18n/en';
 import { COSTS, type Tool } from '../sim/city';
 import { formatRupees } from '../sim/format';
 
 interface ToolInfo {
   tool: Tool;
   icon: string;
-  label: string;
+  labelKey: TKey;
   /** Keyboard shortcut. */
   key: string;
   cost?: number;
@@ -15,12 +16,12 @@ interface ToolInfo {
 }
 
 const TOOLS: ToolInfo[] = [
-  { tool: 'pan', icon: '✋', label: 'Move', key: '1' },
-  { tool: 'road', icon: '🛣️', label: 'Road', key: '2', cost: COSTS.road },
-  { tool: 'homes', icon: '🏠', label: 'Homes', key: '3', cost: COSTS.zone, swatch: COLORS.homes },
-  { tool: 'shops', icon: '🛍️', label: 'Shops', key: '4', cost: COSTS.zone, swatch: COLORS.shops },
-  { tool: 'offices', icon: '💻', label: 'IT Offices', key: '5', cost: COSTS.zone, swatch: COLORS.offices },
-  { tool: 'bulldoze', icon: '🚜', label: 'Bulldoze', key: '6', cost: COSTS.bulldoze },
+  { tool: 'pan', icon: '✋', labelKey: 'tool.move', key: '1' },
+  { tool: 'road', icon: '🛣️', labelKey: 'tool.road', key: '2', cost: COSTS.road },
+  { tool: 'homes', icon: '🏠', labelKey: 'tool.homes', key: '3', cost: COSTS.zone, swatch: COLORS.homes },
+  { tool: 'shops', icon: '🛍️', labelKey: 'tool.shops', key: '4', cost: COSTS.zone, swatch: COLORS.shops },
+  { tool: 'offices', icon: '💻', labelKey: 'tool.offices', key: '5', cost: COSTS.zone, swatch: COLORS.offices },
+  { tool: 'bulldoze', icon: '🚜', labelKey: 'tool.bulldoze', key: '6', cost: COSTS.bulldoze },
 ];
 
 /** The HTML around the map: money, the toolbar, little messages and the welcome card. */
@@ -40,8 +41,9 @@ export class Hud {
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'tool';
-      button.title = `${info.label} (${info.key})`;
-      button.append(span('icon', info.icon), span('label', info.label));
+      const label = t(info.labelKey);
+      button.title = t('tool.tooltip', { label, key: info.key });
+      button.append(span('icon', info.icon), span('label', label));
       if (info.cost !== undefined) button.append(span('cost', formatRupees(info.cost)));
       if (info.swatch !== undefined) {
         const swatch = span('swatch', '');
@@ -67,7 +69,7 @@ export class Hud {
     const sound = byId('sound');
     const showSound = () => {
       sound.textContent = isMuted() ? '🔇' : '🔊';
-      sound.setAttribute('aria-label', isMuted() ? 'Turn sound on' : 'Turn sound off');
+      sound.setAttribute('aria-label', isMuted() ? t('sound.on') : t('sound.off'));
     };
     sound.addEventListener('click', () => {
       setMuted(!isMuted());
@@ -112,7 +114,7 @@ export class Hud {
   }
 
   private markPressed(tool: Tool): void {
-    for (const [t, button] of this.buttons) button.setAttribute('aria-pressed', String(t === tool));
+    for (const [name, button] of this.buttons) button.setAttribute('aria-pressed', String(name === tool));
   }
 }
 

@@ -8,8 +8,12 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.sim.json",
+    "test": "vitest run",
+    "check:sim": "node scripts/check-sim.mjs",
+    "check:licences": "node scripts/check-licences.mjs",
+    "check:terms": "node scripts/check-terms.mjs",
+    "check": "npm run typecheck && npm test && npm run check:sim && npm run check:licences && npm run check:terms"
   },
   "dependencies": {
     "@fontsource/baloo-2": "5.3.0",
