@@ -30,39 +30,13 @@ Last updated: 24 December 2026.
   iPhone's 2× run), `?saveprobe` and `?soundprobe`. The game itself still looks like step 1. Still to do in step
   0: the Blender pictures (the art test and the three art-risk pictures), the picture pipeline test, and the exit
   tests on the two test phones, recorded in [../perf.md](../perf.md).
-- **Step 2 has started (25 December 2026).** The new engine is built and tested underneath the game (the rules
-  core in `src/sim`, the clock and undo in `src/host`, saving in `src/save`), and `?engine=2` plays step 1's game
-  on it with ✓ to build, undo, the money and date pills, speeds and look mode (add `&save` to keep the city). The
-  default game is unchanged until the owner has played `?engine=2` on both phones. Known gaps: the top bar is
-  crowded on a 360-pixel-wide phone (the city budget pill is cut off); no "Remove last" button; Redo waits for
-  step 5; the smoke test, `?simprof` and the hidden height map aren't built yet.
-
-## Next steps
-
-1. **Finish step 0,** the spike (its test pages are built), then keep building one playable step at a time, in
-   chapter 9's order. Step 0 is an art and phone test that decides the look, now with the early art-risk test (one auto, one walking person and a
-   quick Charminar). The owner's part: buy the cheap Android test phone, borrow an older iPhone, and pick the look
-   and the landmark height from the test pictures.
-2. **Finish step 2:** play `?engine=2` on both phones, fix the crowded top bar at 360 px, add the smoke test,
-   `?simprof` and the hidden height map, then make the new engine the default as version 0.2.0.
-3. **Before each step,** check again any of its facts still marked "Still not confirmed" (17 across the
-   chapters).
-4. **Optional:** fact-check the 24 game notes (see [plan/README.md](plan/README.md)).
-
-## Starting on a new computer
-
-The repo holds the whole project, including this memory, so nothing else needs copying.
-
-1. Install [Git](https://git-scm.com/), the [GitHub CLI](https://cli.github.com/),
-   [Node.js](https://nodejs.org/) (its LTS version), [Claude Code](https://claude.com/claude-code) and
-   [Blender](https://www.blender.org/) (free; Claude's Blender scripts make the art from step 0).
-2. In a terminal: `gh auth login`, then
-   `gh repo clone Avinash-Kadabur/hyderabad-tycoon`, `cd hyderabad-tycoon`, `npm install`.
-3. Check the game runs: `npm run dev`, then open the address it prints.
-4. Start Claude Code in that folder (`claude`) and say: **"Read docs/memory/README.md and start step 0"**.
-
-## Working with the owner
-
+- **Step 2's code is done (25 December 2026).** The new engine is built and tested underneath the game (the
+  rules core in `src/sim`, the clock and undo in `src/host`, saving in `src/save`, one shared sound channel,
+  WebGL), and `?engine=2` plays step 1's game on it with ✓ to build, Remove last, undo, the money and date pills,
+  pause and speed, and look mode (add `&save` to keep the city). `?simprof`, the hidden height map and a CI smoke
+  test (a robot plays a minute) are in. The default game is unchanged until the owner has played `?engine=2` on
+  both phones; then it becomes the default as 0.2.0. Small gaps: the toolbar still scrolls sideways at 360 px;
+  the city name is hidden in engine 2; chapter 7's "can't run" card for browsers without WebGL comes later.
 - New to game development: explain things simply, plain picture first, and give at most two decisions at a
   time, each with a recommended default.
 - Free tools and free assets only; ask before anything paid.

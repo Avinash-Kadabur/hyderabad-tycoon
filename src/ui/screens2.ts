@@ -1,11 +1,13 @@
 // The extra screens the step 2 engine adds: your money pill, the date and speed row, the ✓ / ✗ confirm bar
 // and the undo button. They are built here, so with the flag off the page is exactly step 1's.
-import { sfx } from '../audio/sfx';
 import type { Speed } from '../host/clock';
 import { t, type TKey } from '../i18n/en';
 import type { Engine2 } from '../engine2/engine2';
 import type { PlanSummary } from '../engine2/ghostPlan';
 import { formatRupees } from '../sim/format';
+import { ConfirmBar, UndoButton } from './confirmBar';
+import { div, roundButton } from './el';
+import { bindEngineKeys } from './keys';
 
 /** What the scene does when a button is tapped. */
 export interface ScreenActions {
@@ -24,12 +26,8 @@ export class Screens2 {
   private readonly date: HTMLElement;
   private readonly pause: HTMLButtonElement;
   private readonly speedButton: HTMLButtonElement;
-  private readonly bar: HTMLElement;
-  private readonly barText: HTMLElement;
-  private readonly yes: HTMLButtonElement;
-  private readonly removeButton: HTMLButtonElement;
-  private readonly undoButton: HTMLButtonElement;
-  private readonly undoCount: HTMLElement;
+  private readonly bar: ConfirmBar;
+  private readonly undoButton: UndoButton;
   /** The speed to go back to when pause is tapped again. */
   private resumeSpeed: Speed = 1;
 
@@ -46,38 +44,28 @@ export class Screens2 {
     const row = div('');
     row.id = 'clockbar';
     this.date = div('pill date');
-    this.pause = button('⏸', t('speed.pause'), () => this.togglePause());
+    this.pause = roundButton('⏸', t('speed.pause'), () => this.togglePause());
     // One button cycles ×1, ×2, ×3 (chapter 5); the keys 0 to 3 still pick a speed directly.
-    this.speedButton = button('×1', t('speed.set', { n: 1 }), () => this.cycleSpeed());
+    this.speedButton = roundButton('×1', t('speed.set', { n: 1 }), () => this.cycleSpeed());
     this.speedButton.classList.add('speed');
     row.append(this.date, this.pause, this.speedButton);
     document.body.append(row);
 
-    // The confirm bar: ✗ on the left, the price in the middle, ✓ on the right.
-    this.bar = div('');
-    this.bar.id = 'confirmbar';
-    this.bar.setAttribute('role', 'group');
-    const no = button('✗', t('confirm.no'), () => this.actions?.cancel());
-    no.classList.add('no');
-    this.barText = div('words');
-    this.barText.setAttribute('aria-live', 'polite');
-    this.yes = button('✓', t('confirm.yes'), () => this.actions?.confirm());
-    this.yes.classList.add('yes');
-    this.removeButton = button('↶', t('confirm.removeLast'), () => this.actions?.removeLast());
-    this.removeButton.classList.add('remove');
-    this.removeButton.textContent = `↶ ${t('confirm.removeLast')}`;
-    this.bar.append(no, this.barText, this.yes, this.removeButton);
-    document.body.append(this.bar);
+    this.bar = new ConfirmBar(
+      () => this.actions,
+      () => this.engine.plan.strokeCount,
+    );
+    this.undoButton = new UndoButton(() => this.actions?.undo());
 
-    // Undo, bottom-left, with the number of steps it can undo.
-    this.undoButton = button('↩', t('undo.button'), () => this.actions?.undo());
-    this.undoButton.id = 'undo';
-    this.undoButton.title = t('undo.tooltip', { key: 'Ctrl+Z' });
-    this.undoCount = span('count');
-    this.undoButton.append(this.undoCount);
-    document.body.append(this.undoButton);
-
-    document.addEventListener('keydown', (event) => this.onKey(event));
+    bindEngineKeys({
+      undo: () => this.actions?.undo(),
+      confirm: () => this.actions?.confirm(),
+      cancel: () => this.actions?.cancel(),
+      setSpeed: (speed) => this.setSpeed(speed),
+      togglePause: () => this.togglePause(),
+      barShown: () => this.bar.isShown(),
+      canConfirm: () => this.bar.canConfirm(),
+    });
 
     engine.host.subscribe((e) => {
       if (e.t === 'walletChanged') this.showMoney();
@@ -101,32 +89,17 @@ export class Screens2 {
   }
 
   showUndo(): void {
-    const n = this.engine.undoCount();
-    this.undoCount.textContent = String(n);
-    this.undoButton.classList.toggle('empty', n === 0);
-    this.undoButton.setAttribute('aria-label', `${t('undo.button')} (${n})`);
+    this.undoButton.show(this.engine.undoCount());
   }
 
   /** Shows the plan's price in the confirm bar, or hides the bar when there is no plan. */
   showPlan(summary: PlanSummary | null): void {
-    this.bar.classList.toggle('show', summary !== null);
-    if (!summary) return;
-    this.removeButton.hidden = this.engine.plan.strokeCount < 2;
-    const price = formatRupees(summary.total);
-    let words = summary.count === 1 ? t('confirm.one', { price }) : t('confirm.many', { count: summary.count, price });
-    if (summary.count === 0) words = summary.reason ?? t('confirm.dropped');
-    else if (summary.leftOut > 0) words += ` · ${t('confirm.leftOut', { count: summary.leftOut })}`;
-    if (summary.short) words = t('confirm.short', { price: formatRupees(summary.shortBy) });
-    this.barText.textContent = words;
-    this.barText.classList.toggle('red', summary.short);
-    this.yes.disabled = summary.count === 0 || summary.short;
+    this.bar.showPlan(summary);
   }
 
   /** A little wobble to say "deal with this first". */
   pulseBar(): void {
-    this.bar.classList.remove('pulse');
-    void this.bar.offsetWidth;
-    this.bar.classList.add('pulse');
+    this.bar.pulse();
   }
 
   private showDate(): void {
@@ -160,51 +133,4 @@ export class Screens2 {
   private togglePause(): void {
     this.setSpeed(this.engine.host.getSpeed() === 0 ? this.resumeSpeed : 0);
   }
-
-  private onKey(event: KeyboardEvent): void {
-    if (event.altKey) return;
-    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'z') {
-      event.preventDefault();
-      this.actions?.undo();
-      return;
-    }
-    if (event.ctrlKey || event.metaKey) return;
-    if (event.key >= '0' && event.key <= '3') {
-      this.setSpeed(Number(event.key) as Speed);
-      sfx.click();
-    } else if (event.key === ' ') {
-      event.preventDefault();
-      this.togglePause();
-    } else if (event.key === 'Enter' && !this.yes.disabled && this.bar.classList.contains('show')) {
-      this.actions?.confirm();
-    } else if (event.key === 'Escape' && this.bar.classList.contains('show')) {
-      this.actions?.cancel();
-    }
-  }
-}
-
-function div(className: string): HTMLDivElement {
-  const element = document.createElement('div');
-  element.className = className;
-  return element;
-}
-
-function span(className: string): HTMLSpanElement {
-  const element = document.createElement('span');
-  element.className = className;
-  return element;
-}
-
-function button(text: string, label: string, onClick: () => void): HTMLButtonElement {
-  const element = document.createElement('button');
-  element.type = 'button';
-  element.className = 'round';
-  element.textContent = text;
-  element.setAttribute('aria-label', label);
-  element.title = label;
-  element.addEventListener('click', () => {
-    sfx.click();
-    onClick();
-  });
-  return element;
 }

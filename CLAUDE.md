@@ -23,13 +23,23 @@ GitHub Pages: https://avinash-kadabur.github.io/hyderabad-tycoon/
 
 ## Code layout
 
-- `src/sim/`: game rules in plain TypeScript, with no Phaser. Everything here has unit tests.
-- `src/render/`: isometric maths and the art, which is drawn in code at start-up (no image files yet).
-- `src/scenes/`: the Phaser scene. It draws the city and handles touch, mouse, zoom and effects.
-- `src/ui/`: the HTML toolbar, money pill, messages and welcome card.
-- `src/i18n/`: the string table (`en.ts`) and `t(key, vars?)`. Every user-facing word in code goes through `t()`; add the key to `en.ts` first.
-- `scripts/`: the check scripts (plain Node).
-- `src/audio/`: small sound effects made with the Web Audio API (no audio files).
+- `src/sim/`: game rules in plain TypeScript, with no Phaser or DOM (checked by `npm run check:sim`). Everything
+  here has unit tests. The step 2 engine is `state.ts`, `commands.ts`, `tick.ts`, `hash.ts`, `corridors.ts` and
+  `water.ts`; `city.ts` is step 1's rules, still used by the default game.
+- `src/host/`: the clock (pause, ×1 to ×3), undo and `simHost.ts`, which runs the rules for the screen.
+- `src/save/`, `src/platform/lifecycle.ts`, `src/data/flags.ts`: saving (format 1, backup, premigration copy,
+  quarantine), when to save, and feature flags.
+- `src/engine2/`: plays the game on the step 2 engine behind `?engine=2` (add `&save` to keep the city).
+- `src/render/`: isometric maths, the ghost preview and the art, which is drawn in code at start-up (no image
+  files yet).
+- `src/scenes/city/`: the Phaser scene, split into camera, gestures, effects and `pick()` for taps.
+- `src/ui/`: the HTML top bar, toolbar, confirm bar, keys, messages and welcome card.
+- `src/i18n/`: the string table (`en.ts`) and `t(key, vars?)`. Every user-facing word in code goes through `t()`;
+  add the key to `en.ts` first.
+- `src/audio/`: small sound effects made with the Web Audio API (no audio files), through one shared effects
+  channel.
+- `src/debug/`: step 0's test pages (`?perf`, `?stress`, `?memprobe`, `?saveprobe`, `?soundprobe`) and `?simprof`.
+- `scripts/`: the check scripts and the smoke test (plain Node).
 
 ## Working rules
 
