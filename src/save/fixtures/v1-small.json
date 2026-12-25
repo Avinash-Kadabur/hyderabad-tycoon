@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "savedAt": 1700000000000,
+  "lastSeenAt": 1700000000000,
+  "state": {
+    "size": 8,
+    "seed": 1591,
+    "treasury": 987654,
+    "tijori": 51000,
+    "clock": {
+      "tick": 345,
+      "calendarStarted": 1,
+      "dayTick": 5,
+      "day": 18,
+      "month": 2,
+      "year": 1
+    },
+    "layers": {
+      "kind": "AgICAgIIAgICBAUCCQgCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICCgoKCgoKCgoBAQEBAgICAg==",
+      "level": "AAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+      "owner": "AAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+      "flags": "AQEAAAABAAABAQAAAQEAAAEBAAAAAAAAAQEAAAAAAAABAQAAAAAAAAEBAAAAAAAAAQEBAQEBAQEBAQAAAAAAAA=="
+    }
+  }
+}
