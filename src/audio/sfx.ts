@@ -1,8 +1,13 @@
 // Tiny sound effects made on the fly with the Web Audio API, so there are no audio files to download.
+import { createEffectsChannel } from './effects';
 
 const STORAGE_KEY = 'hyderabad-tycoon:muted';
 
-let context: AudioContext | null = null;
+const effects = createEffectsChannel<AudioContext>(() => {
+  const Context =
+    window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+  return Context ? new Context() : null;
+});
 let muted = readMuted();
 
 function readMuted(): boolean {
@@ -26,16 +31,14 @@ export function setMuted(value: boolean): void {
   }
 }
 
+/** The shared context, or null while muted. The first tap unlocks it (see effects.ts). */
 function audio(): AudioContext | null {
-  if (muted) return null;
-  if (!context) {
-    const Context =
-      window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
-    if (!Context) return null;
-    context = new Context();
-  }
-  if (context.state === 'suspended') void context.resume();
-  return context;
+  return muted ? null : effects.context();
+}
+
+/** Every sound connects here, so they all share one effects channel. */
+function channel(): AudioNode {
+  return effects.output() as AudioNode;
 }
 
 function tone(from: number, to: number, seconds: number, type: OscillatorType, volume: number, delay = 0): void {
@@ -50,7 +53,7 @@ function tone(from: number, to: number, seconds: number, type: OscillatorType, v
   gain.gain.setValueAtTime(0.0001, start);
   gain.gain.exponentialRampToValueAtTime(volume, start + 0.015);
   gain.gain.exponentialRampToValueAtTime(0.0001, start + seconds);
-  osc.connect(gain).connect(ac.destination);
+  osc.connect(gain).connect(channel());
   osc.start(start);
   osc.stop(start + seconds + 0.05);
 }
@@ -79,7 +82,7 @@ export const sfx = {
     const gain = ac.createGain();
     gain.gain.setValueAtTime(0.22, start);
     gain.gain.exponentialRampToValueAtTime(0.0001, start + 0.25);
-    source.connect(filter).connect(gain).connect(ac.destination);
+    source.connect(filter).connect(gain).connect(channel());
     source.start(start);
   },
   /** A gentle "bonk" when something isn't allowed. */

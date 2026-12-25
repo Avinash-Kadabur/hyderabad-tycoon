@@ -51,7 +51,7 @@ if (testScene) {
 function startGame(scene: Phaser.Scene): void {
   const ratio = pixelRatio();
   const game = new Phaser.Game({
-    type: Phaser.AUTO,
+    type: Phaser.WEBGL,
     parent: 'game',
     transparent: true,
     disableContextMenu: true,
