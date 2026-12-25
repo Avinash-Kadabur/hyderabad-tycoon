@@ -25,12 +25,16 @@ Last updated: 24 December 2026.
 - **Since then (25 December 2026):** the six accepted proposals are in chapter 9, so the whole game is now
   about 239 to 400 sessions and version 1.0 about 145 to 239; and every fact the chapters marked "not confirmed
   yet" has been checked (17 still have no reliable source online).
-- **Nothing new is built yet.** The game on the site is still step 1. Building starts with chapter 9's step 0.
+- **Step 0 has started (25 December 2026).** Version 0.1.1 adds step 0's code-only test pages: `?perf` (speed,
+  memory and draw calls, with Copy results), `?quality=low|high`, `?stress`, `?memprobe` (add `&double` for the
+  iPhone's 2× run), `?saveprobe` and `?soundprobe`. The game itself still looks like step 1. Still to do in step
+  0: the Blender pictures (the art test and the three art-risk pictures), the picture pipeline test, and the exit
+  tests on the two test phones, recorded in [../perf.md](../perf.md).
 
 ## Next steps
 
-1. **Start building,** one playable step at a time, in chapter 9's order. The first is step 0, the spike: an art
-   and phone test that decides the look, now with the early art-risk test (one auto, one walking person and a
+1. **Finish step 0,** the spike (its test pages are built), then keep building one playable step at a time, in
+   chapter 9's order. Step 0 is an art and phone test that decides the look, now with the early art-risk test (one auto, one walking person and a
    quick Charminar). The owner's part: buy the cheap Android test phone, borrow an older iPhone, and pick the look
    and the landmark height from the test pictures.
 2. **Before each step,** check again any of its facts still marked "Still not confirmed" (17 across the

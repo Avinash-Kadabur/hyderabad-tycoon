@@ -324,3 +324,10 @@ button {
     transition: none !important;
   }
 }
+
+/* Step 0's test pages (?stress, ?memprobe) hide the game's own buttons. */
+body.test-page #topbar,
+body.test-page #toolbar,
+body.test-page #toast {
+  display: none;
+}

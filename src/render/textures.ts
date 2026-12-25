@@ -77,6 +77,7 @@ export function createTextures(scene: Phaser.Scene): void {
 
 /** A tile picture that lies flat on the ground. */
 function flat(scene: Phaser.Scene, key: string, draw: Draw): void {
+  if (scene.textures.exists(key)) return; // a loaded picture keeps its own anchor
   const height = TILE_H + PAD * 2;
   const cy = PAD + HALF_H;
   origins.set(key, cy / height);
@@ -85,6 +86,7 @@ function flat(scene: Phaser.Scene, key: string, draw: Draw): void {
 
 /** A tile picture with room above the ground for things that stick up. */
 function tall(scene: Phaser.Scene, key: string, draw: Draw): void {
+  if (scene.textures.exists(key)) return; // a loaded picture keeps its own anchor
   const height = TILE_TALL + TILE_H + PAD * 2;
   const cy = PAD + TILE_TALL + HALF_H;
   origins.set(key, cy / height);
